@@ -34,16 +34,16 @@ async function checkForm(browser, width) {
     await page.keyboard.press("Tab");
     await focused("note");
     await note.fill("Dichtung zuerst prüfen.");
-    await page.locator("#scope summary").press("Enter");
+    await page.locator("#scope > summary").press("Enter");
     await duration.fill("1");
     assert.equal(await duration.getAttribute("aria-invalid"), null);
-    await page.locator("#scope summary").press("Enter");
+    await page.locator("#scope > summary").press("Enter");
     await save.press("Enter");
     await focused("issues-title");
     assert.match(await summary.ariaSnapshot(), /2 Fehler beim Speichern/);
     assert.match(await status.innerText(), /noch nicht gespeichert/);
     assert.equal(await scope.getAttribute("open"), null);
-    assert.match(await page.locator("#scope summary").innerText(), /1 Fehler/);
+    assert.match(await page.locator("#scope > summary").innerText(), /1 Fehler/);
     await fits();
 
     await page.keyboard.press("Tab");
@@ -74,7 +74,35 @@ async function checkForm(browser, width) {
     }
     await fits();
     assert.deepEqual(errors, []);
+    await page.goto("about:blank");
+    await page.setContent(source);
+    await page.locator("#scope > summary").press("Enter");
+    await duration.focus();
+    await page.keyboard.press("Tab");
+    await focused("");
+    assert.match(await page.evaluate(() => document.activeElement.textContent), /Hilfe und Vorschlag/);
+    await page.keyboard.press("Enter");
+    assert.equal(await duration.inputValue(), "");
+    assert.match(await page.locator("#duration-help").ariaSnapshot(), /Mustervorlage.*30 Minuten/);
+    await page.keyboard.press("Tab");
+    await focused("apply-duration");
+    await page.keyboard.press("Enter");
+    assert.equal(await duration.inputValue(), "30");
+    await focused("duration");
+    assert.match(await status.innerText(), /Ungespeicherte Eingaben/);
+    await duration.fill("45");
+    const help = page.locator("#duration-help > summary");
+    await help.press("Enter");
+    await help.press("Enter");
+    assert.equal(await duration.inputValue(), "45");
+    await note.fill("Manuelle Notiz beibehalten.");
+    await page.getByRole("button", { name: "Eingabe durch 30 Minuten ersetzen" }).press("Enter");
+    assert.equal(await duration.inputValue(), "30");
+    assert.equal(await note.inputValue(), "Manuelle Notiz beibehalten.");
+    await focused("duration");
+    await fits();
     console.log(`PASS form lifecycle, keyboard, collapsed error and range at ${width} CSS px`);
+    console.log(`PASS keyboard help, explicit suggestion adoption and replacement at ${width} CSS px`);
   } finally {
     await page.close();
   }

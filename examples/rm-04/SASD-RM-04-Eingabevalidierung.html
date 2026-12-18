@@ -55,6 +55,12 @@
           <p class="hint" id="duration-hint">Ganze Zahl von 15 bis 120.</p>
           <input id="duration" inputmode="numeric" required aria-describedby="duration-hint">
           <p class="error" id="duration-error" hidden></p>
+          <details id="duration-help">
+            <summary>Hilfe und Vorschlag zur Dauer</summary>
+            <p>Plane die Zeit für die Prüfung ein. Die Dauer wird erst beim Speichern Teil des Prüfauftrags.</p>
+            <p id="duration-source">Vorschlag aus der Mustervorlage „Standardprüfung“ · 30 Minuten</p>
+            <button type="button" id="apply-duration" aria-describedby="duration-source">30 Minuten übernehmen</button>
+          </details>
         </details>
 
         <button type="submit">Prüfauftrag speichern</button>
@@ -71,6 +77,23 @@
     const scope = element("scope");
     const status = element("status");
     const errors = new Map();
+    const applyDuration = element("apply-duration");
+    const suggestedDuration = "30";
+
+    function updateDurationAction() {
+      const current = duration.value.trim();
+      applyDuration.textContent = current && current !== suggestedDuration
+        ? "Eingabe durch 30 Minuten ersetzen"
+        : "30 Minuten übernehmen";
+      applyDuration.disabled = current === suggestedDuration;
+    }
+
+    applyDuration.addEventListener("click", () => {
+      duration.value = suggestedDuration;
+      duration.dispatchEvent(new Event("input", { bubbles: true }));
+      duration.focus();
+    });
+    duration.addEventListener("input", updateDurationAction);
 
     function problem(field) {
       const value = field.value.trim();

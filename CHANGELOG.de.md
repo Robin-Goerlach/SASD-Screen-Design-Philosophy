@@ -3,6 +3,7 @@
 ## In Arbeit — RM-04
 
 - [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung für Fehlersprung, Entwurfserhalt und Speicherstatus ergänzt.
+- Tastaturzugängliche Zusatzhilfe und einen ausdrücklich übernehmbaren Vorlagenwert ergänzt und im Browser geprüft.
 
 ## In Arbeit — Vorbereitung zu RM-03
 

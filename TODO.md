@@ -164,4 +164,4 @@ RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOAR
 
 ## RM-04 progress — 2026-12-19
 
-SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked in the browser prototype. Spoken screen-reader feedback and workload comparison remain open. SDP-021 to SDP-023 are pending.
+SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked in the browser prototype. Spoken screen-reader feedback and workload comparison remain open. For SDP-021 and SDP-022, the mock form exercises keyboard-accessible help with a visible template source and explicit adoption. SDP-023 remains open for additional command paths and keyboard checks.

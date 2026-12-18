@@ -139,7 +139,7 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Tastaturkürzel, Fokusreihenfolge, alternative Bedienwege und auffindbare Befehle sinnvoll unterstützen. Keine automatische Umbelegung etablierter Kürzel.
 - Barrierefreiheit und individuelle Bedürfnisse als Querschnitt: visuelle, motorische und kognitive Anforderungen, Kontrast, lesbare Schrift, Zielgrößen, OS-Einstellungen und assistive Technik, Tastatur sowie nichtfarbliche Signale. Keine Diagnose voraussetzen und Rot-Grün-Schwäche nicht als einzigen Fall betrachten.
 
-**Arbeitsstand:** [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung ausgearbeitet. Zugängliche Hilfe, Vorschläge und praktische Vergleichsbefunde stehen aus.
+**Arbeitsstand:** [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung ausgearbeitet. Zugängliche Hilfe und die ausdrückliche Übernahme eines Vorschlagswerts sind im selben Formular geprüft. Alternative Befehlswege und praktische Vergleichsbefunde stehen aus.
 
 **Ergebnisse:** Guideline für unterstützende Eingaben, Beispiele für Rückmeldungs-/Validierungszustände, Review alternativer Bedienwege, Beispielaufgaben und begrenzter Vergleich eines Interaktionsdetails.
 

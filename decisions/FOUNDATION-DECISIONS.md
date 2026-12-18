@@ -42,6 +42,8 @@ D-21, progress. The five cases passed in a local browser prototype. The [observa
 
 Proposed working decision D-22 (RM-04). [The mock form](../guidelines/INPUT-VALIDATION.md) first validates on save and then updates errors on fields already flagged. Comparison with earlier feedback remains open.
 
+Proposed working decision D-23 (RM-04). [Input help](../guidelines/INPUT-VALIDATION.md) keeps required information alongside the field and names the source of an optional suggestion. Adoption or replacement requires an explicit action. The browser check confirms this behavior in the mock form. Its value in real workflows remains open.
+
 ## Open organizational decisions
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?

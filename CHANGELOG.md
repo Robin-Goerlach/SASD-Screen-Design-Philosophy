@@ -3,6 +3,7 @@
 ## Unreleased — RM-04
 
 - Added [input validation](guidelines/INPUT-VALIDATION.md) with a mock form and browser checks for error recovery, draft preservation and save status.
+- Added and browser-tested optional keyboard-accessible help and explicit adoption of a template value.
 
 ## Unreleased — RM-03 preparation
 
