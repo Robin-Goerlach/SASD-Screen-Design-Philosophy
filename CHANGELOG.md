@@ -3,6 +3,7 @@
 ## Unreleased — RM-03 preparation
 
 - Added a [design aid](guidelines/DASHBOARD-SCOPE.md) covering entry views and verifiable dashboard counts, with a synthetic case for filters and archive.
+- Added [task-specific views](guidelines/TASK-VIEWS.md) with walkthrough cases for draft continuity, error recovery, return, access and separate tabs.
 
 ## Unreleased — proposed 0.2 iteration
 

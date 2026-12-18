@@ -102,6 +102,8 @@ Die Expertenschaltung der FRITZ!Box ist eine Inspiration. Mögliche Ebenen: Guid
 
 Informationsmenge, Informationstiefe, Funktionsangebot, Dichte, Führung und Fensterorganisation voneinander trennen. Standardansicht soll keine künstlich minderwertige Anwendung sein; erweiterte Funktionen bleiben auffindbar. Moduswechsel sichtbar, reversibel und ohne Rechteänderung; bevorzugten Modus gegebenenfalls speichern. Kritische Zustände nicht verstecken. Focus, Compact, Presentation und Custom Workspace sind unabhängige optionale Ausprägungen, keine verpflichtenden Modi.
 
+Die [Gestaltungshilfe zu aufgabenbezogenen Ansichten](TASK-VIEWS.de.md) konkretisiert den Wechsel zwischen Standardansicht und Diagnose mit getrennten Tab-Zuständen, unveränderten Berechtigungen und einem direkt erreichbaren Fehler.
+
 ## 7. Eingabeergonomie, Farbe und Validierung
 
 | Zustand | Vorschlag |

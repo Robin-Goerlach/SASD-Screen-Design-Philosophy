@@ -122,7 +122,7 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Informationstiefe, Dichte, Führung, fachliche Rolle und Expertise getrennt untersuchen. Guided, Standard, Advanced, Expert, Diagnostic als mögliche Ebenen oder aufgabenbezogene Ansichten erkunden, nicht als Pflichtauswahl oder Berechtigungshierarchie. Standard muss ohne Konfiguration nützlich sein. Wechselzustand und Folgen müssen vorhersehbar und reversibel bleiben; keine Warnungen oder bedeutenden Funktionen verstecken.
 - Wo zutreffend Desktop-, Web- und Mobilkontexte vergleichen: Menüs, Baumnavigation, Kontextmenüs, Docking, Panels, responsive Anordnung und kleine Bildschirme; Verbreitung oder Nutzen eines Patterns nicht ohne Daten unterstellen.
 
-**Arbeitsstand:** [Gestaltungshilfe mit synthetischem Prüffall](guidelines/DASHBOARD-SCOPE.de.md) für Einstieg, Dashboard-Zähler und gefilterten Detailzugriff ausgearbeitet. Prüfung in einer bedienbaren Oberfläche und aufgabenbezogene Expertenansichten bleiben offen.
+**Arbeitsstand:** [Dashboard und Filter](guidelines/DASHBOARD-SCOPE.de.md) sowie [aufgabenbezogene Ansichten](guidelines/TASK-VIEWS.de.md) sind mit synthetischen Prüffällen beschrieben. Der Ansichtswechsel berücksichtigt Entwurf, Fokus, Berechtigungen und getrennte Tabs. Die Prüfung an einer bedienbaren Oberfläche und ein möglicher Vergleich stehen aus.
 
 **Ergebnisse:** Gestaltungshilfe für Dashboard und Informationsskalierung, mögliche Darstellungsprofile, beispielhafte Gegenmuster, Zugänglichkeits-/Auffindbarkeitsreview und kleiner Vergleich bei begründetem Bedarf.
 

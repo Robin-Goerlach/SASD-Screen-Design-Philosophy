@@ -102,6 +102,8 @@ The FRITZ!Box expert switch is an inspiration. Possible levels: Guided (assistan
 
 Separate volume of information, depth, available functions, density, guidance and window organization. The standard view should not be an artificially inferior application; advanced functions remain discoverable. Mode changes should be visible, reversible and independent of permissions; save preferred mode where appropriate. Do not hide critical states. Focus, Compact, Presentation and Custom Workspace are independent optional variants, not mandatory modes.
 
+The [task-specific view design aid](TASK-VIEWS.md) illustrates switching between Standard and Diagnostics with independent tab state, stable permissions and direct error recovery.
+
 ## 7. Input ergonomics, color and validation
 
 | State | Proposal |

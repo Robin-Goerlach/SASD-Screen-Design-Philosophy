@@ -34,6 +34,8 @@ As of 2026-12-16. This register consolidates the discussion of 14–16 December 
 
 Proposed working decision D-20 (RM-03). In the [design aid](../guidelines/DASHBOARD-SCOPE.md), the overview and its filtered destination use the same domain criteria. The example deliberately includes archived and older records. The entry view and the value of expert views remain dependent on the task, product and later evaluation.
 
+Proposed working decision D-21 (RM-03). Evaluate [task-specific views](../guidelines/TASK-VIEWS.md) on concrete tasks. In the example, the selected view belongs to its tab and is independent of density, guidance and permissions. Review draft continuity, visible errors and the route back to Standard. The benefit of a named task view over an inline inspector remains open for comparison.
+
 ## Open organizational decisions
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?

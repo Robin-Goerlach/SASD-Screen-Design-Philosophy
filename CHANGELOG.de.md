@@ -3,6 +3,7 @@
 ## In Arbeit — Vorbereitung zu RM-03
 
 - [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.
+- [Aufgabenbezogene Ansichten](guidelines/TASK-VIEWS.de.md) mit Prüffällen zu Entwurfserhalt, Fehlersprung, Rückkehr, Zugriff und getrennten Tabs ergänzt.
 
 ## In Arbeit — Vorschlag für Iteration 0.2
 
