@@ -35,11 +35,11 @@ Corporate identity, corporate design and visual fashion are not the core of SDP.
 | Repository | Independent public repository with bilingual documentation, verified import and existing MIT license | English .md and complete German .de.md maintained together |
 | Backlog | 74 original open tasks: SDP 29, URT 16, VIS 9, AUI 10, RES 10 | IDs and exact task wording remain authoritative in TODO; no task closed by planning |
 | Research | 22 initial source IDs, nine cross-cutting hypotheses, research briefs and templates | Initial leads, not a systematic literature review or empirical validation |
-| 0.2 work | [SDP PR #1](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/1) open at review commit [0dfbb9c](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0dfbb9ccb6cdc47e10556be0a1d9bbdd8c755fb1) | Expanded guidelines, review and an exploratory desktop expander protocol proposed; mock-up, dry run and participant results still pending |
+| 0.2 work | [Navigation and expander protocol](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/1) merged at [0a666a7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d), immediately following the [roadmap](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/2) | Local mock editor and [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) available. Manual browser walkthrough and participant results are pending |
 | Development Standard | [PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) open and unmerged, canonical bilingual Foundation linked on its feature branch | Informative guidance only. [Quality Gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) failed; [TaskHost reference baseline](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) passed at the checked revision. Resolve and verify in that project; generator integration not demonstrated |
 | Research ethics | Provisional self-commitment; no independent external oversight | Review each study before it starts; no claim of external approval or legal compliance |
 
-This roadmap is based on main, not on the unmerged 0.2 feature branch. Its proposed outputs take account of PR #1 without claiming its contents are released. When merging the two initiatives, retain both sets of documentation changes, reconcile changelogs and references, and do not duplicate or quietly discard existing work. The snapshot above must be refreshed before a subsequent iteration.
+The header preserves the starting point of the planning edition. The table records the reconciled work status after both merges.
 
 ## 3. Planning model
 
@@ -104,7 +104,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 3. Compare permanently visible sections, expanders/accordions, tabs, side panels, context menus, modal/modeless dialogs and separate windows. Choose using importance and frequency, comparison needs, dependencies, error risk, discoverability, focus, space and resumption. A rare but important function cannot disappear merely because it is rare.
 4. Address keyboard/focus behavior, screen-reader exposure of state, visible errors in collapsed areas, contextual links to affected inputs and small display behavior. Maintain feature parity between comparison variants.
 5. Define placing new AI-generated UI controls by intended task rather than default insertion on the dashboard. Consider existing working patterns and explain why a new permanent component is necessary.
-6. Reconcile the existing PR #1 with the roadmap. Its proposed expander protocol uses one fictional record editor and A (details open) versus B (initially collapsed). Read the current branch before reuse, independently evaluate its provisional criteria, and preserve the alternative breadcrumb comparison as future work.
+6. The integrated [protocol](research/DESKTOP-EXPANDER-PILOT.md) uses the same fictional record editor with always-visible or initially collapsed delivery details. The thresholds remain provisional. A breadcrumb comparison remains a later work package.
 
 **Outputs:** versioned extended guidelines, practical pattern selection matrix, short review extension, one exploratory protocol with synthetic data; after authorization, a local minimal mock-up and documented dry run; subsequent optional comparison and design recommendation or revision/negative result.
 
@@ -398,9 +398,9 @@ The [Foundation](PHILOSOPHY.md) with SDP-P01–SDP-P13, the original decisions a
 ## 9. Next concrete work package and handover
 
 1. Review and approve or adjust this roadmap as a planning document. Keep Foundation 0.1 unchanged by the planning decision.
-2. Reconcile with open PR #1 and review its existing documentation and pilot proposal instead of rewriting them. Do not merge unrelated product changes. Address any conflicts in documentation and update the status snapshot after integration.
-3. For the next substantive 0.2 iteration, examine the proposed protocol and choose a single comparison. If authorized, build only the local minimal synthetic editor and perform one dry run of both variants to check parity, instructions, accessibility, state and recording method. No camera, audio, background monitoring or participant research during this step.
-4. Record the dry-run outcome, including defects and limitations; refine the protocol if necessary. Only then consider a separately approved exploratory participant activity after the ethics checks.
+2. Reconciled: the roadmap, guidelines and protocol are now together on main after both merges.
+3. Completed: a local mock editor comparing one detail section. The [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) checked navigation, draft continuity, interruption and validation recovery in both variants with synthetic data.
+4. Next, walk through case X manually in A and B under matching conditions. Check the narrow layout, keyboard-only operation, screen-reader announcements and stopwatch procedure. Then decide whether to approve an exploratory participant session separately.
 5. Return results to the guidelines, review, backlog and decision records. Decide whether a useful 0.2 working edition is ready, with pending evidence clearly visible; otherwise continue one small loop.
 
 **Planning rationale:** make the philosophy usable early, while preserving all future questions and separating research ambition from implementation authorization. The 0.2 comparison remains the proposed first narrow activity because it probes the central concern of complexity displacement directly without depending on specialized hardware. The milestones, ordering and evaluation approach are proposals, not validated or binding decisions. Refresh them from observed outcomes rather than forcing work to satisfy this document.

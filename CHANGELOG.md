@@ -6,6 +6,7 @@
 - Extended the voluntary screen design review and planned an exploratory desktop expander pilot.
 - Reviewed sources on breadcrumbs, expanders and resumption and documented limits to transfer.
 - Updated the backlog and decision register. Results from the planned pilot are pending.
+- Reconciled the roadmap after both merges and documented the local mock editor’s [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18). Manual browser and screen-reader checks are pending.
 
 ## 0.1 — repository initialization and bilingual edition (2026-12-18)
 

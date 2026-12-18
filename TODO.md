@@ -157,5 +157,5 @@ SDP-040: repository and complete English/German documentation established. See [
 
 - SDP-003, SDP-024, SDP-026 and SDP-027: the [guidelines](guidelines/SCREEN-DESIGN.md) now cover choices for orientation, navigation, resumption and component visibility. Product decisions and supporting evidence remain open.
 - SDP-002: the [review](templates/SCREEN-DESIGN-REVIEW.md) includes a short walkthrough from direct entry and after interruption. Application in a product cycle is pending.
-- SDP-004, SDP-005 and SDP-010–012: the [protocol](research/DESKTOP-EXPANDER-PILOT.md) for a single desktop expander is ready for review. The next step is a dry run with synthetic data. Acceptance after habituation (SDP-013) and expert views (SDP-014) remain separate questions.
+- SDP-004, SDP-005 and SDP-010–012: the [protocol](research/DESKTOP-EXPANDER-PILOT.md) for a single desktop expander is ready for review. The [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) with synthetic data is documented. Manual browser, keyboard and screen-reader checks are pending. Acceptance after habituation (SDP-013) and expert views (SDP-014) remain separate questions.
 - SDP-001 remains open for joint review. The original 74 tasks retain their open status.

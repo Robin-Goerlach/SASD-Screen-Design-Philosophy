@@ -6,6 +6,7 @@
 - Den freiwilligen Screen Design Review und einen explorativen Versuchsplan zu einem Desktop-Expander ausgearbeitet.
 - Quellen zu Breadcrumbs, Expandern und Wiederaufnahme geprüft und Grenzen der Übertragbarkeit dokumentiert.
 - Backlog und Entscheidungsregister fortgeschrieben. Ergebnisse aus dem geplanten Versuch stehen aus.
+- Roadmap nach beiden Merges abgeglichen und [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) für den lokalen Mustereditor dokumentiert. Manuelle Browser- und Screenreader-Prüfung steht aus.
 
 ## 0.1 — Repository-Initialisierung und zweisprachige Fassung (2026-12-18)
 

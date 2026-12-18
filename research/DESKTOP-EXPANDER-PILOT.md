@@ -20,6 +20,8 @@ Use fictional records with the same structure. Include a decoy with the same vis
 
 Start with a self-run to validate timing, instructions and parity. With ethics checks complete, a small exploratory pass can use four voluntary participants who do regular desktop form work. Record familiarity with the domain and with desktop form software separately and in broad categories. Use a short unrelated practice case with shared controls. Assign the four sessions in this order to spread practice and case effects: A–X then B–Y, B–X then A–Y, A–Y then B–X, B–Y then A–X. Use the same interruption length and neutral instructions in every session.
 
+Check the collapsed-error path in a separate, fresh case. The main sequence opens the section to read the reference. On resumption, use the actual state from before the interruption.
+
 ## Observations and decision
 
 For each case, record variant, case and order, correct save without help, wrong target, missed error, timeouts, the four times, wrong turns, assistance, input method and perceived effort. Use a stopwatch and record whole seconds. Treat near-ties within manual timing uncertainty as indistinguishable. After both cases ask which version the participant would choose for frequent work, why, and what would make them change their mind. Keep preference and reasons separate from measured time. Use descriptive paired comparisons and report order effects and negative or inconclusive results.
@@ -30,4 +32,14 @@ For each case, record variant, case and order, correct save without help, wrong 
 
 ## Privacy and next step
 
-Use synthetic records, a local stopwatch and minimal coded notes. Before any sessions with people, complete the [ethics review](../ethics/RESEARCH-ETHICS.md), explain consent and immediate stop, agree access and deletion dates, and keep notes private. Use aggregate findings in the public repository. The pilot requires no camera, audio, screen recordings or background logging. Its first next step is a mock editor and a single dry run using case X in both variants.
+Use synthetic records, a local stopwatch and minimal coded notes. Before any sessions with people, complete the [ethics review](../ethics/RESEARCH-ETHICS.md), explain consent and immediate stop, agree access and deletion dates, and keep notes private. Use aggregate findings in the public repository. The pilot requires no camera, audio, screen recordings or background logging. Start with the technical dry run in case X. Follow it with a manual walkthrough of the same case in each variant.
+
+## Technical dry run — 2026-12-18
+
+A local German-language HTML mock editor implements synthetic cases X and Y. Both variants have the same fields. A keeps them visible and B opens the details on demand. The draft belongs to the current tab session. The project path scopes the search to that project. “Back to search” restores the search term, results and focus on the previously opened order. The title and saved state identify the project and work context. Trigger the interruption with the “Probelauf unterbrechen” button or Alt+Shift+P.
+
+- **Verified:** A–X, B–X, B–Y and A–Y passed with Node.js 24.24.0 and jsdom 31.3.0. Checks covered same-name results, order identity, independent drafts, both navigation paths, return after a simulated 30 seconds, draft/focus/scroll restoration, corrected saves and a fresh initial state. In B, the error message was visible outside the closed section. Following it opened the details and focused the delivery code. Labels, ARIA state and associations were checked in the DOM.
+- **Revised:** Resuming from the pause returns focus to the last focused editor element. A separate fresh case checks error recovery with collapsed details. In the main sequence, reading the reference has already opened the section.
+- **Pending:** The execution environment did not permit opening the local file in a real browser. A manual walkthrough at matching window sizes, narrow layout, keyboard navigation and announcements with a real screen reader, and a stopwatch rehearsal remain open. No human timings, workload ratings or preferences were collected. DOM events and simulated times do not establish usability or transfer to native desktop toolkits.
+
+Tested file reference: `SASD-RM-02-Mustereditor.html`, SHA-256 `97dafc02799ea37b5eaf8c9512fa0d4f017e17fcb55de27440c6835a31c40df7`.
