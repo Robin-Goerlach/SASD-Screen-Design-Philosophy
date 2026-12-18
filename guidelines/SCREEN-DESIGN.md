@@ -11,6 +11,8 @@ A dashboard welcomes the user and communicates status, orientation, necessary ac
 - For new features, first decide in which domain area the command belongs. Dashboard area need not grow automatically with functionality.
 - Warnings with clear meaning and next actions; do not hide critical warnings behind detail areas. Do not constantly portray routine states as alarming.
 
+The [dashboard and filter design aid](DASHBOARD-SCOPE.md) uses a single fixture to show how the summary, filters, result list and archive fit together.
+
 ## 2. Screen types and task orientation
 
 | Type | Primary purpose |

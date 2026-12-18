@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — RM-03 preparation
+
+- Added a [design aid](guidelines/DASHBOARD-SCOPE.md) covering entry views and verifiable dashboard counts, with a synthetic case for filters and archive.
+
 ## Unreleased — proposed 0.2 iteration
 
 - Added selection criteria and examples for navigation, orientation, resumption and visibility on demand.

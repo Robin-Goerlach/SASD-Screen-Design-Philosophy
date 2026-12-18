@@ -11,6 +11,8 @@ Ein Dashboard begrüßt den Anwender, vermittelt Zustand, Orientierung, Handlung
 - Bei neuen Features zunächst entscheiden, in welchem fachlichen Bereich der Befehl sinnvoll ist. Dashboard-Fläche wächst nicht automatisch mit dem Funktionsumfang.
 - Warnungen mit klarer Bedeutung und nächster Aktion; kritische Warnungen nicht hinter Detailbereichen verbergen. Routinezustände nicht permanent alarmierend darstellen.
 
+Die [Gestaltungshilfe zu Dashboard und Filtern](DASHBOARD-SCOPE.de.md) zeigt am selben Datenbestand, wie Zusammenfassung, Filter, Trefferliste und Archiv zusammenpassen.
+
 ## 2. Bildschirmtypen und Aufgabenorientierung
 
 | Typ | Primärer Zweck |

@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## In Arbeit — Vorbereitung zu RM-03
+
+- [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.
+
 ## In Arbeit — Vorschlag für Iteration 0.2
 
 - Auswahlkriterien und Beispiele zu Navigation, Orientierung, Wiederaufnahme und bedarfsgerechter Sichtbarkeit ergänzt.
