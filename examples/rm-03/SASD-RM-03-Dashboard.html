@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-03 · Projektübersicht</title>
+  <style>
+    :root { color-scheme: light; font: 1rem/1.5 system-ui, sans-serif; color: #172635; background: #edf2f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 1rem; }
+    h1 { font-size: clamp(1.55rem, 5vw, 2rem); margin: 0; }
+    h2 { font-size: 1.25rem; margin: 0; }
+    p { margin: .25rem 0 .75rem; }
+    .context { color: #435969; }
+    .card { padding: clamp(.85rem, 3vw, 1.4rem); border: 1px solid #bacbd5; border-radius: .65rem; background: #fff; }
+    .row { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; }
+    nav { margin: .85rem 0; }
+    button, input, select { font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .35rem .65rem; background: #fff; }
+    button { cursor: pointer; font-weight: 600; }
+    .primary, nav button[aria-current="page"] { color: #fff; background: #143f55; border-color: #143f55; }
+    :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
+    label { display: block; font-weight: 650; }
+    input, select { display: block; max-width: 100%; }
+    .row > div { min-width: 0; max-width: 100%; }
+    #filters { font-weight: 650; margin-top: .75rem; }
+    #notice { overflow-wrap: anywhere; }
+    #notice:not(:empty) { border-left: .25rem solid #176a9b; padding: .45rem .65rem; margin-top: .75rem; background: #f0f7fb; }
+    ul { list-style: none; padding: 0; margin: .65rem 0 0; }
+    li { padding: .65rem 0; border-top: 1px solid #bacbd5; display: flex; flex-wrap: wrap; gap: .35rem .65rem; align-items: center; }
+    li button { text-align: left; }
+    details { margin-top: .85rem; }
+    summary { cursor: pointer; font-weight: 650; }
+    details label { margin-top: .6rem; font-weight: 400; }
+    details input { display: inline; min-height: auto; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Projektübersicht</h1>
+    <p class="context">Arbeitsbereich Werkstatt</p>
+    <nav class="row" aria-label="Ansichten">
+      <button id="nav-home" type="button" aria-current="page">Dashboard</button>
+      <button id="nav-active" type="button">Aktive Einträge</button>
+      <button id="nav-favorites" type="button">Aktive Favoriten</button>
+      <button id="nav-archive" type="button">Archiv</button>
+    </nav>
+    <section class="card" id="home" aria-labelledby="home-title">
+      <h2 id="home-title" tabindex="-1">Zur Prüfung</h2>
+      <p class="context" id="availability" role="status"></p>
+      <button class="primary" id="review" type="button"></button>
+    </section>
+    <section class="card" id="list" aria-labelledby="list-title" hidden>
+      <h2 id="list-title" tabindex="-1"></h2>
+      <p role="status" id="notice"></p>
+      <button id="open-archived" type="button" hidden>Eintrag im Archiv anzeigen</button>
+      <form class="row" id="search-form">
+        <div>
+          <label for="query">Kennung oder Name suchen</label>
+          <input id="query" type="search">
+        </div>
+        <div>
+          <label for="sort">Sortierung</label>
+          <select id="sort">
+            <option value="recent">Zuletzt geändert</option>
+            <option value="id">Kennung aufsteigend</option>
+          </select>
+        </div>
+        <button type="submit">Suchen</button>
+        <button id="reset" type="button">Filter zurücksetzen</button>
+      </form>
+      <p id="filters"></p>
+      <p id="count" role="status"></p>
+      <ul id="results"></ul>
+    </section>
+    <section class="card" id="record" aria-labelledby="record-title" hidden>
+      <h2 id="record-title" tabindex="-1"></h2>
+      <p id="record-info"></p>
+      <div class="row">
+        <button id="back" type="button">Zurück zur Liste</button>
+        <button id="move" class="primary" type="button"></button>
+      </div>
+    </section>
+    <details class="card">
+      <summary>Prüfsteuerung</summary>
+      <label><input id="unavailable" type="checkbox"> Dashboard-Zähler vorübergehend unverfügbar</label>
+    </details>
+  </main>
+
+  <script>
+    "use strict";
+
+    const element = (id) => document.getElementById(id);
+    const entries = [
+      { id: "P-101", title: "Lichtsteuerung", status: "Prüfung", favorite: true, updated: 8 },
+      { id: "P-102", title: "Netzwerkplan", status: "Wartet", updated: 7 },
+      { id: "P-103", title: "Ersatzteilliste", status: "Prüfung", updated: 1 },
+      { id: "P-104", title: "Werkbank", status: "Erledigt", updated: 5 },
+      { id: "P-105", title: "Inventur", status: "Prüfung", favorite: true, archived: true, updated: 4 },
+      { id: "P-106", title: "Prüfprotokoll", status: "Erledigt", archived: true, updated: 3 },
+      { id: "P-107", title: "Messplatz", status: "Wartet", favorite: true, updated: 6 },
+      { id: "P-108", title: "Geschützter Eintrag", status: "Prüfung", restricted: true, updated: 9 }
+    ];
+    const views = {
+      active: { name: "Aktive Einträge", filter: "Aktiv" },
+      review: { name: "Aktive Einträge zur Prüfung", filter: "Aktiv · Prüfung" },
+      favorites: { name: "Aktive Favoriten", filter: "Aktiv · Favoriten" },
+      archive: { name: "Archiv", filter: "Archiviert" }
+    };
+    let context = { view: "active", query: "", sort: "recent" };
+    let selected;
+    let archivedFromList;
+    const search = element("query");
+    const sort = element("sort");
+
+    // Define the lifecycle/status scope once for dashboard and list queries.
+    function matching({ view, query = "", sort = "recent" }) {
+      return entries.filter((entry) => {
+        if (entry.restricted || Boolean(entry.archived) !== (view === "archive")) return false;
+        if (view === "review" && entry.status !== "Prüfung") return false;
+        if (view === "favorites" && !entry.favorite) return false;
+        return (entry.id + " " + entry.title).toLocaleLowerCase("de").includes(query.toLocaleLowerCase("de"));
+      }).sort((a, b) => sort === "recent" ? b.updated - a.updated : a.id.localeCompare(b.id));
+    }
+
+    function show(section, nav) {
+      for (const id of ["home", "list", "record"]) element(id).hidden = id !== section;
+      for (const id of ["home", "active", "favorites", "archive"]) {
+        const button = element("nav-" + id);
+        if (id === nav) button.setAttribute("aria-current", "page");
+        else button.removeAttribute("aria-current");
+      }
+    }
+
+    function renderDashboard() {
+      const unavailable = element("unavailable").checked;
+      const total = unavailable ? null : matching({ view: "review" }).length;
+      element("availability").textContent = unavailable ? "Anzahl nicht verfügbar." : "";
+      const countLabel = total === 1 ? "1 aktiver Eintrag" : `${total} aktive Einträge`;
+      element("review").textContent = unavailable ? "Aktive Prüfliste öffnen" : countLabel + " zur Prüfung";
+    }
+
+    function openDashboard() {
+      renderDashboard();
+      show("home", "home");
+      element("home-title").focus();
+    }
+
+    function showList(focusId) {
+      const view = views[context.view];
+      const results = matching(context);
+      const list = element("results");
+      show("list", context.view === "review" ? "active" : context.view);
+      element("list-title").textContent = view.name;
+      search.value = context.query;
+      sort.value = context.sort;
+      element("filters").textContent = "Filter: " + view.filter + (context.query ? ` · Suche „${context.query}“` : "");
+      element("count").textContent = results.length === 1 ? "1 Treffer" : `${results.length} Treffer`;
+      list.replaceChildren();
+      let focusTarget = element("list-title");
+      for (const entry of results) {
+        const row = document.createElement("li");
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = `${entry.id} · ${entry.title}`;
+        button.addEventListener("click", () => openRecord(entry));
+        row.dataset.record = entry.id;
+        const caption = document.createElement("span");
+        caption.textContent = entry.status + (entry.favorite ? " · Favorit" : "");
+        row.append(button, caption);
+        list.append(row);
+        if (entry.id === focusId) focusTarget = button;
+      }
+      focusTarget.focus();
+    }
+
+    function clearArchiveNotice() {
+      archivedFromList = undefined;
+      element("notice").textContent = "";
+      element("open-archived").hidden = true;
+    }
+
+    function openView(view) {
+      clearArchiveNotice();
+      context = { view, query: "", sort: "recent" };
+      showList();
+    }
+
+    function openRecord(entry) {
+      selected = entry;
+      show("record", context.view === "review" ? "active" : context.view);
+      element("record-title").textContent = `${entry.id} · ${entry.title}`;
+      element("record-info").textContent = entry.archived ? `Archiviert · ${entry.status}` : `Aktiv · ${entry.status}`;
+      element("move").textContent = entry.archived ? "In aktive Einträge zurückholen" : "Archivieren";
+      element("record-title").focus();
+    }
+
+    for (const view of ["active", "favorites", "archive"]) {
+      element("nav-" + view).addEventListener("click", () => openView(view));
+    }
+    element("nav-home").addEventListener("click", openDashboard);
+    element("review").addEventListener("click", () => openView("review"));
+    element("unavailable").addEventListener("change", renderDashboard);
+    element("reset").addEventListener("click", () => openView("active"));
+    element("search-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      context.query = search.value.trim();
+      showList();
+    });
+    sort.addEventListener("change", () => {
+      context.sort = sort.value;
+      showList();
+      sort.focus();
+    });
+    element("back").addEventListener("click", () => showList(selected.id));
+    element("move").addEventListener("click", () => {
+      clearArchiveNotice();
+      selected.archived = !selected.archived;
+      if (selected.archived) {
+        archivedFromList = selected.id;
+        element("notice").textContent = `${selected.id} wurde ins Archiv verschoben.`;
+        element("open-archived").hidden = false;
+      } else {
+        element("notice").textContent = `${selected.id} gehört wieder zu den aktiven Einträgen.`;
+      }
+      showList();
+    });
+    element("open-archived").addEventListener("click", () => {
+      const target = archivedFromList;
+      clearArchiveNotice();
+      context = { view: "archive", query: "", sort: "recent" };
+      showList(target);
+    });
+
+    renderDashboard();
+  </script>
+</body>
+</html>

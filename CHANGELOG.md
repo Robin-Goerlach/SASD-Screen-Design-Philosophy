@@ -5,6 +5,7 @@
 - Added a [design aid](guidelines/DASHBOARD-SCOPE.md) covering entry views and verifiable dashboard counts, with a synthetic case for filters and archive.
 - Added [task-specific views](guidelines/TASK-VIEWS.md) with walkthrough cases for draft continuity, error recovery, return, access and separate tabs.
 - Added a local mock interface and reproducible browser walkthrough for TV-1 to TV-5. All cases passed at 1,100 and 320 CSS pixels.
+- Added a dashboard mock interface and reproducible browser walkthrough for counts, filters, archive and keyboard use. Six steps passed at 1,100 and 320 CSS pixels.
 
 ## Unreleased — proposed 0.2 iteration
 

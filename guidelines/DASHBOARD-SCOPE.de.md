@@ -51,3 +51,20 @@ P-103 ist der älteste aktive Datensatz. Die gespeicherte Ansicht „Aktive Favo
 | 6 | Denselben Weg bei schmaler Breite, per Tastatur und mit assistiver Technik prüfen | Aktion, Filterbeschriftungen, Anzahl und Zurücksetzen bleiben erreichbar. Nach Archivierung sind geänderte Treffer und das Fokusziel nachvollziehbar. |
 
 Die Schritte 1–4 lassen sich anhand der Testdaten einschließlich des Archivwechsels prüfen. Die Schritte 5–6 erfordern eine bedienbare Oberfläche. Bei einem späteren Produktvergleich Abschluss, falsche Annahmen über den Geltungsbereich, Auffinden des älteren Prüfeintrags und Aufwand für die Rückkehr zur vertrauten Ansicht erfassen. Übereinstimmung von Anzahl und Zielansicht lässt sich vor der Prüfung der Gebrauchstauglichkeit feststellen.
+
+## Technischer Probelauf — 2026-12-18
+
+Die lokale [Musteroberfläche](../examples/rm-03/SASD-RM-03-Dashboard.html) verwendet die acht fiktiven Datensätze aus dem Prüffall. Dashboard und Liste wenden dieselbe Auswahlregel an. Archivierung und Wiederherstellung ändern den Sitzungszustand. Beim Neuladen beginnt der Prüffall erneut. In „Prüfsteuerung“ kann der Dashboard-Zähler auf „nicht verfügbar“ gesetzt werden.
+
+| Schritt | Beobachtung im Browser |
+|---|---|
+| 1 | Auch nach „Aktive Favoriten“ öffnet der Dashboard-Zähler P-101 und P-103. Die Filter Aktiv und Prüfung bleiben sichtbar. |
+| 2 | Der Reset zeigt fünf aktive Einträge, die Favoritenansicht zwei. |
+| 3 | Das Archiv zeigt P-105 und P-106. Beide sind aus dem aktiven Zähler ausgeschlossen. |
+| 4 | Nach Archivierung von P-103 bleiben im Dashboard und in der Prüfliste je ein Treffer. Der Sprung ins Archiv fokussiert P-103 direkt. Nach dem Zurückholen stimmen Dashboard und Prüfliste wieder bei zwei überein. |
+| 5 | Die Suche nach P-999 liefert bestätigt null Treffer und lässt sich zurücksetzen. Bei nicht verfügbarer Anzahl bleibt die Prüfliste über eine eindeutig benannte Schaltfläche erreichbar. |
+| 6 | Die Tastatur erreicht Dashboard-Aktion, Filter und Reset. „Zurück“ erhält Suchbegriff, Sortierung und Fokus auf der geöffneten Zeile. Nach Archivierung erhält die Trefferliste den Fokus. Der Accessibility-Baum zeigt die Meldung und die aktualisierte Anzahl. |
+
+Die sechs Schritte bestanden im automatisierten [Browserdurchlauf](../examples/rm-03/check-dashboard.cjs) bei 1.100 und 320 CSS-Pixeln Breite (Chromium 158.0.8127.0, Playwright 1.62.1, Node.js 24.24.0). In den geprüften Ansichten trat kein horizontaler Überlauf auf. Zur Wiederholung mit installiertem Playwright und Chromium `node examples/rm-03/check-dashboard.cjs` im Repository aufrufen. Für ein separat installiertes Chromium kann `SDP_CHROMIUM_PATH` auf dessen ausführbare Datei zeigen.
+
+Der Prototyp simuliert die Sichtbarkeit lokal. H-C05 bleibt eine Hypothese zur Gebrauchstauglichkeit. Gesprochene Screenreader-Ansagen und Prüfungen mit echten Arbeitsvorgängen stehen aus.

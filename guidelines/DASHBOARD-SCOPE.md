@@ -51,3 +51,20 @@ P-103 is the oldest active record. The saved view “Active favorites” display
 | 6 | Review the same route at narrow width and with keyboard and assistive technology | Keep the action, filter labels, count and reset reachable. Expose changed results and an understandable focus destination after archiving. |
 
 Steps 1–4 can be checked against the fixture, including the archive transition. Steps 5–6 require checking the interface in use. For a later product comparison, record completion, incorrect assumptions about scope, discovery of the older review item and effort to return to a familiar view. A consistent count and destination can be verified before drawing conclusions about usability.
+
+## Technical walkthrough — 2026-12-18
+
+The local [mock interface](../examples/rm-03/SASD-RM-03-Dashboard.html) uses the eight fictional records above. The dashboard and list share the same selection rule. Archiving and restoration change session state. Reloading starts a fresh case. Under “Prüfsteuerung”, the dashboard count can be set to unavailable.
+
+| Step | Browser observation |
+|---|---|
+| 1 | The dashboard count opens P-101 and P-103 even after using Active favorites. Active and Review remain visible as filters. |
+| 2 | Reset shows five active records. Favorites shows two. |
+| 3 | Archive shows P-105 and P-106. Both are excluded from the active count. |
+| 4 | After archiving P-103, dashboard and review list each show one result. The archive route focuses P-103 directly. After restoration, both the dashboard and review list return to two. |
+| 5 | A search for P-999 returns a known zero and can be reset. When the count is unavailable, the review list remains reachable via a named action. |
+| 6 | The keyboard reaches the dashboard action, filters and reset. Back restores the query, sorting and focus on the opened row. After archiving, the list receives focus. The accessibility tree exposes the message and updated count. |
+
+All six steps passed in the automated [browser walkthrough](../examples/rm-03/check-dashboard.cjs) at widths of 1,100 and 320 CSS pixels (Chromium 158.0.8127.0, Playwright 1.62.1, Node.js 24.24.0). Checked views had no horizontal overflow. To reproduce with Playwright and Chromium installed, run `node examples/rm-03/check-dashboard.cjs` from the repository. For a separately installed Chromium, set `SDP_CHROMIUM_PATH` to its executable.
+
+The prototype simulates visibility locally. H-C05 remains a usability hypothesis. Spoken screen-reader output and checks in real workflows are pending.

@@ -34,6 +34,8 @@ As of 2026-12-16. This register consolidates the discussion of 14–16 December 
 
 Proposed working decision D-20 (RM-03). In the [design aid](../guidelines/DASHBOARD-SCOPE.md), the overview and its filtered destination use the same domain criteria. The example deliberately includes archived and older records. The entry view and the value of expert views remain dependent on the task, product and later evaluation.
 
+D-20, progress. The [six steps](../guidelines/DASHBOARD-SCOPE.md#technical-walkthrough--2026-12-18) confirmed that count and filtered destination continue to agree after archiving or restoration in the browser prototype. Whether this presentation improves entry remains open in a product context.
+
 Proposed working decision D-21 (RM-03). Evaluate [task-specific views](../guidelines/TASK-VIEWS.md) on concrete tasks. In the example, the selected view belongs to its tab and is independent of density, guidance and permissions. Review draft continuity, visible errors and the route back to Standard. The benefit of a named task view over an inline inspector remains open for comparison.
 
 D-21, progress. The five cases passed in a local browser prototype. The [observations](../guidelines/TASK-VIEWS.md#technical-walkthrough--2026-12-18) show the expected state transitions in that model. The practical benefit of the named view and spoken screen-reader checks remain open.

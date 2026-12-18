@@ -5,6 +5,7 @@
 - [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.
 - [Aufgabenbezogene Ansichten](guidelines/TASK-VIEWS.de.md) mit Prüffällen zu Entwurfserhalt, Fehlersprung, Rückkehr, Zugriff und getrennten Tabs ergänzt.
 - Lokale Musteroberfläche und reproduzierbaren Browserdurchlauf für TV-1 bis TV-5 ergänzt. Alle Fälle bestanden bei 1.100 und 320 CSS-Pixeln.
+- Dashboard-Musteroberfläche und reproduzierbaren Browserdurchlauf für Zähler, Filter, Archiv und Tastatur ergänzt. Sechs Schritte bestanden bei 1.100 und 320 CSS-Pixeln.
 
 ## In Arbeit — Vorschlag für Iteration 0.2
 
