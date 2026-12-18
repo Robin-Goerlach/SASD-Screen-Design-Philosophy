@@ -1,10 +1,17 @@
 # SASD Screen Design Philosophy
 
-**Version 0.1 – Philosophical Foundation** · 16. Dezember 2026 · Arbeitsfassung
+[English](README.md)
+
+**Version 0.1 – Philosophical Foundation** · 16. Dezember 2026 · Arbeitsfassung  
+**Repository-Initialisierung und zweisprachige Fassung:** 18. Dezember 2026
 
 > **Wir wollen die Komplexität beherrschbar machen, nicht die Leistungsfähigkeit reduzieren.**
 
-Die visuelle Mensch-Maschine-Schnittstelle ist unser Forschungs- und Gestaltungsgegenstand. Wir wollen leistungsfähige Software für Menschen schnell beherrschbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
+Die visuelle Mensch-Maschine-Schnittstelle ist unser Forschungs- und Gestaltungsgegenstand. Wir wollen leistungsfähige Software für Menschen schnell erlernbar, sicher beherrschbar und langfristig effizient nutzbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
+
+Die Philosophie ist eigenständig und entwickelt sich iterativ weiter; sie ist kein verbindlicher Standard. Gezielte Verbesserungen in Entwicklungszyklen sind erwünscht. Generelle Umbaupflichten und unnötige Forschungsinfrastruktur werden vermieden. Wissenschaftliche Literatur, etablierte Normen, praktische Beobachtungen und kleine reproduzierbare Experimente ergänzen einander.
+
+Eine forschungsgeleitete Philosophie für leistungsfähige, benutzbare und ergonomisch gestaltete Softwareoberflächen mit besonderem Blick auf Mensch-Computer-Interaktion, Barrierefreiheit, adaptive Oberflächen und kontinuierliche empirische Überprüfung.
 
 ## Einstieg für die tägliche Entwicklung
 
@@ -17,23 +24,37 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 ## Dokumentation und Forschung
 
-| Dokument | Zweck |
-|---|---|
-| [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) | Gemeinsame Ausrichtung, Vorschläge und offene Entscheidungen |
-| [Präsentationsarchitektur](architecture/PRESENTATION-ARCHITECTURE.de.md) | Folgen für Fenster, Navigation, Zustand und Anpassbarkeit |
-| [Forschungsagenda](research/RESEARCH-AGENDA.de.md) | Forschungsfragen, wissenschaftliche Arbeitsweise, Wissensverwaltung |
-| [Komplexität und Akzeptanz](research/COMPLEXITY-AND-ACCEPTANCE.de.md) | Vergleich von Gestaltungsmustern, Nutzerakzeptanz und Langzeitproduktivität |
-| [Quellenregister](research/SOURCES.de.md) | Ausgangspunkte für die systematische Recherche |
-| [Eye-Tracking](subprojects/EYE-TRACKING.de.md) | Anwendungsübergreifende Messung, offene Fragen |
-| [Farblehre und visuelle Umgebung](subprojects/VISUAL-ENVIRONMENT.de.md) | Helligkeit, Kontrast, Kamera und Kalibrierung |
-| [Adaptive und selbstlernende Oberflächen](subprojects/ADAPTIVE-INTERFACES.de.md) | Regelbasierte und lernende Anpassung, Benutzerkontrolle |
-| [Forschungsethik](ethics/RESEARCH-ETHICS.de.md) | Vorläufige Leitlinien und Prüfgrenzen |
-| [Experimentvorlage](templates/EXPERIMENT.de.md) | Kleine, nachvollziehbare Untersuchungen |
-| [Literaturvorlage](templates/LITERATURE.de.md) | Trennung von Befund, Interpretation und Empfehlung |
-| [Changelog](CHANGELOG.md) | Historie |
+Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
+
+| Thema | English | Deutsch |
+|---|---|---|
+| Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
+| Praktische Gestaltung | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Aufgaben und offene Fragen | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
+| Entscheidungen | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
+| Präsentationsarchitektur | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
+| Forschung und Wissensverwaltung | [Agenda](research/RESEARCH-AGENDA.md) | [Forschungsagenda](research/RESEARCH-AGENDA.de.md) |
+| Komplexität und Akzeptanz | [Research](research/COMPLEXITY-AND-ACCEPTANCE.md) | [Komplexität und Akzeptanz](research/COMPLEXITY-AND-ACCEPTANCE.de.md) |
+| Wissenschaftliche Quellen | [Source register](research/SOURCES.md) | [Quellenregister](research/SOURCES.de.md) |
+| Eye-Tracking | [Research brief](subprojects/EYE-TRACKING.md) | [Forschungsbrief](subprojects/EYE-TRACKING.de.md) |
+| Farblehre und visuelle Umgebung | [Research brief](subprojects/VISUAL-ENVIRONMENT.md) | [Forschungsbrief](subprojects/VISUAL-ENVIRONMENT.de.md) |
+| Adaptive und selbstlernende UI | [Research brief](subprojects/ADAPTIVE-INTERFACES.md) | [Forschungsbrief](subprojects/ADAPTIVE-INTERFACES.de.md) |
+| Forschungsethik und Datenschutz | [Guidelines](ethics/RESEARCH-ETHICS.md) | [Leitlinien](ethics/RESEARCH-ETHICS.de.md) |
+| Screen Design Review | [Template](templates/SCREEN-DESIGN-REVIEW.md) | [Vorlage](templates/SCREEN-DESIGN-REVIEW.de.md) |
+| Experiment | [Template](templates/EXPERIMENT.md) | [Vorlage](templates/EXPERIMENT.de.md) |
+| Literatur | [Template](templates/LITERATURE.md) | [Vorlage](templates/LITERATURE.de.md) |
+| Arbeitsanweisungen für Agenten | [AGENTS.md](AGENTS.md) | [AGENTS.de.md](AGENTS.de.md) |
+| Historie | [Changelog](CHANGELOG.md) | [Änderungsprotokoll](CHANGELOG.de.md) |
+| Repository-Einrichtung und Herkunft | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
+| Historischer Fortsetzungsprompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
+| Frühere Entwürfe (nur historisch) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
 
 ## Arbeitsmodell
 
-Klein anfangen, nutzen, beobachten, wissenschaftlich hinterfragen, verbessern. Forschungsstränge werden in eigenen Projektchats entwickelt und anhand stabiler Aufgabenkennungen in diese Dokumentation zurückgeführt. Reihenfolge und Umfang sind flexibel. Erkenntnisse können in den SASD Development Standard und das SASD UI Toolkit einfließen; spätere Verbindlichkeit wird erst bei ausreichender Reife entschieden.
+Klein anfangen, nutzen, beobachten, wissenschaftlich hinterfragen, verbessern. Forschungsstränge werden in eigenen Projektchats entwickelt und anhand stabiler Aufgabenkennungen in diese Dokumentation zurückgeführt. Reihenfolge und Umfang sind flexibel. Erkenntnisse können in den [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) und das [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit) einfließen; spätere Verbindlichkeit wird erst bei ausreichender Reife entschieden. Der informative Vorschlag zur Berücksichtigung bei Desktopprojekten wird im [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) verfolgt.
 
-Die Dokumente unterscheiden Grundsätze, Empfehlungen, Hypothesen und offene Fragen. Eine vollständige Literatur- oder Normenauswertung, experimentelle Validierung und unabhängige externe Kontrolle liegen gegenwärtig nicht vor. Eine deutsche Arbeitsfassung und eine englische Einführung bilden den Start; die endgültige Sprachstrategie bleibt offen. [English overview](README.md).
+Die Dokumente unterscheiden Grundsätze, Empfehlungen, Hypothesen und offene Fragen. Eine vollständige Literatur- oder Normenauswertung, experimentelle Validierung und unabhängige externe Kontrolle liegen gegenwärtig nicht vor. Forschung mit Personen unterliegt den [vorläufigen Ethikleitlinien](ethics/RESEARCH-ETHICS.de.md).
+
+### Vorgeschlagene nächste Iteration
+
+Navigation, Orientierung und Komponentenreduktion: vorhandene Guidelines und Review vertiefen und einen kleinen explorativen Vergleich ohne Kamera planen. Version 0.2 ist ein Vorschlag, kein terminierter Release. Der historische Fortsetzungsprompt bleibt im Stand vom 16. Dezember erhalten; für aktuelle Statusinformationen Repository und Übernahmeprotokoll heranziehen.

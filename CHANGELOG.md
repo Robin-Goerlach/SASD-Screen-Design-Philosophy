@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1 — repository initialization and bilingual edition (2026-12-18)
+
+- Imported the complete original 18-file Foundation snapshot and preserved the two earlier drafts and dated continuation prompt.
+- Added complete English/German parallel editions, bilingual navigation, agent working instructions and a provenance record.
+- Established the independent repository and documented the language convention. All original 74 backlog tasks remain open pending evidence.
+- Kept 0.1 as a working draft; no product modification, normative change or experimental validation.
+
 ## 0.1 — Philosophical Foundation (2026-12-16, working draft)
 
 - Consolidated the design discussion into thirteen philosophical principles and practical recommendations.

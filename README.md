@@ -1,21 +1,60 @@
 # SASD Screen Design Philosophy
 
-**Version 0.1 — Philosophical Foundation** · 2026-12-16 · Working draft
+[Deutsch](README.de.md)
+
+**Version 0.1 — Philosophical Foundation** · 2026-12-16 · Working draft  
+**Repository initialization and bilingual edition:** 2026-12-18
 
 > **We aim to make complexity manageable, not to reduce capability.**
 
-The visual human–computer interface is the focus of this initiative. We aim to make capable software quickly learnable, safely manageable, and sustainably productive for different people and working conditions. Software ergonomics and usability are central; visual branding and the number of mouse clicks are not the primary objectives.
+The visual human–computer interface is the focus of our research and design. We aim to make capable software quickly learnable, safely manageable and sustainably productive for different people and working conditions, without slowing experienced users down. Software ergonomics and usability are central, not corporate identity, visual trends or merely reducing clicks and mouse travel.
 
 This is an independent, evolving philosophy, not a binding standard. It encourages targeted improvements during product development and deliberately avoids mandatory redesigns or unnecessary research infrastructure. Scientific literature, established standards, practical observations and small reproducible experiments complement one another.
 
-## Start here
+A research-driven philosophy for designing powerful, usable and ergonomically sound software interfaces, with an emphasis on human–computer interaction, accessibility, adaptive interfaces and continuous empirical evaluation.
 
-- [German project overview and complete document index](README.de.md)
-- [Philosophical Foundation 0.1 (German)](PHILOSOPHY.de.md)
-- [Initial practical guidelines (German)](guidelines/SCREEN-DESIGN.de.md)
-- [Research and development backlog (German)](TODO.de.md)
-- [Screen design review template (German)](templates/SCREEN-DESIGN-REVIEW.de.md)
+## Start here for everyday development
 
-Research tracks cover complexity displacement, user acceptance, interruption-tolerant interfaces, presentation architecture, eye tracking, visual environment measurement, configurable workspaces and adaptive or self-learning interfaces. The initial German working documents preserve the project discussion; a complete English edition and final language policy remain open.
+1. Read the [Philosophical Foundation 0.1](PHILOSOPHY.md): guiding principle, 13 principles, scope and working method.
+2. Consult the [initial design guidelines](guidelines/SCREEN-DESIGN.md) for the current task.
+3. Try the [Screen Design Review](templates/SCREEN-DESIGN-REVIEW.md) during a suitable development cycle.
+4. Track observations, problems and open items in the [TODO and research backlog](TODO.md).
 
-No empirical validation, full standards review, or independent external oversight is claimed. Research involving people is subject to [provisional ethics guidelines](ethics/RESEARCH-ETHICS.de.md). The documentation is intended to be useful now and refined iteratively.
+No blanket redesign obligation or binding new standard. Identified weaknesses can be improved directly; further changes fit suitable product cycles. Specific requirements belong to product projects. PIMS is an example, not a change order.
+
+## Documentation and research
+
+Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
+
+| Subject | English | Deutsch |
+|---|---|---|
+| Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
+| Practical design | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Tasks and open questions | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
+| Decisions | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
+| Presentation architecture | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
+| Research and knowledge management | [Agenda](research/RESEARCH-AGENDA.md) | [Forschungsagenda](research/RESEARCH-AGENDA.de.md) |
+| Complexity and acceptance | [Research](research/COMPLEXITY-AND-ACCEPTANCE.md) | [Komplexität und Akzeptanz](research/COMPLEXITY-AND-ACCEPTANCE.de.md) |
+| Scientific sources | [Source register](research/SOURCES.md) | [Quellenregister](research/SOURCES.de.md) |
+| Eye tracking | [Research brief](subprojects/EYE-TRACKING.md) | [Forschungsbrief](subprojects/EYE-TRACKING.de.md) |
+| Color theory and visual environment | [Research brief](subprojects/VISUAL-ENVIRONMENT.md) | [Forschungsbrief](subprojects/VISUAL-ENVIRONMENT.de.md) |
+| Adaptive/self-learning UI | [Research brief](subprojects/ADAPTIVE-INTERFACES.md) | [Forschungsbrief](subprojects/ADAPTIVE-INTERFACES.de.md) |
+| Research ethics and privacy | [Guidelines](ethics/RESEARCH-ETHICS.md) | [Leitlinien](ethics/RESEARCH-ETHICS.de.md) |
+| Screen design review | [Template](templates/SCREEN-DESIGN-REVIEW.md) | [Vorlage](templates/SCREEN-DESIGN-REVIEW.de.md) |
+| Experiment | [Template](templates/EXPERIMENT.md) | [Vorlage](templates/EXPERIMENT.de.md) |
+| Literature | [Template](templates/LITERATURE.md) | [Vorlage](templates/LITERATURE.de.md) |
+| Agent working instructions | [AGENTS.md](AGENTS.md) | [AGENTS.de.md](AGENTS.de.md) |
+| History | [Changelog](CHANGELOG.md) | [Änderungsprotokoll](CHANGELOG.de.md) |
+| Repository adoption and provenance | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
+| Historical continuation prompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
+| Earlier drafts (historical only) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
+
+## Working model
+
+Start small, use, observe, scientifically question and improve. Research workstreams are explored in separate project conversations and findings returned to this repository through stable task IDs. Order and extent remain flexible. Findings may inform the [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) and [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit); any later binding status is decided only after sufficient maturity. The informative desktop adoption proposal is tracked in [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8).
+
+Distinguish principles, recommendations, hypotheses and open questions. No comprehensive literature or standards review, empirical validation or independent external oversight is claimed. Research involving people is subject to [provisional ethics guidelines](ethics/RESEARCH-ETHICS.md).
+
+### Suggested next iteration
+
+Navigation, orientation and component reduction: sharpen the existing guidelines and review, and plan one small exploratory comparison without cameras. Version 0.2 is a proposal, not a scheduled release. The historical continuation prompt is preserved as written on 2026-12-16; use the current repository and import record for updated status.

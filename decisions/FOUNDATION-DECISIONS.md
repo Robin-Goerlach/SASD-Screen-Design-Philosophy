@@ -1,0 +1,45 @@
+# Decision register – Foundation 0.1
+
+As of 2026-12-16. This register consolidates the discussion of 14–16 December 2026; it is not a verbatim transcript. Statuses explicitly distinguish confirmed direction, provisional working foundations and ideas still to be examined. Not every positively received example is a mandatory implementation.
+
+## Agreed direction
+
+| ID | Decision | Implication |
+|---|---|---|
+| D-01 | Develop the Screen Design Philosophy independently | Later standardization/linkage to the Development Standard remains open. |
+| D-02 | Guiding principle: make complexity manageable, not reduce capability | Optimize total avoidable burden, not minimalism. |
+| D-03 | Focus on visual human–computer interfaces, ergonomics and usability | Not a corporate design project; clicks/mouse travel are only partial aspects. |
+| D-04 | Dashboards are explicitly welcome when they provide orientation | Do not overload with all functions and data; FRITZ!Box as inspiration, not a design to copy. |
+| D-05 | Support standard/expert views | User control; explore multiple levels and task-specific variants. |
+| D-06 | Software should follow users' thinking, goals and working practices | Distinguish domain expertise from software proficiency; no uniform user assumption. |
+| D-07 | Orientation includes location, work, state and next steps | Breadcrumbs also on desktop as a candidate, not an obligation. |
+| D-08 | Architecture supports working practices | Consider window architecture and UI states early; no unnecessary platform components. |
+| D-09 | Systematically review scientific foundations, but start practically | Research in parallel; critically assess ISO standards and current/older studies. |
+| D-10 | Investigate iterations, acceptance and complexity displacement | Do not impose a favorite idea against negative results. |
+| D-11 | Fix specific UI weaknesses or use suitable product cycles | No blanket redesign obligation, no artificial pressure. PIMS only an example. |
+| D-12 | Environmental adaptation individually enabled, disabled and configured | Consider individual needs, manual override and accessibility. |
+| D-13 | Explore eye tracking, color theory/environmental measurement and self-changing UI separately | Preserve research questions in Markdown and TODO; do not force implementation in 0.1. |
+| D-14 | Address privacy and research ethics in advance | Do not claim independent external oversight. Integrate SES later. |
+| D-15 | Start small and improve section by section | Documentation should provide value now. |
+
+## Provisional working foundations and proposals
+
+- Thirteen principles P01–P13 as initial Foundation, not normative requirements for all products.
+- Stable Core – Adaptive Workspace as a working hypothesis: fixed orientation landmarks and controllably adjustable areas.
+- Component reduction using accordions, expanders, panels, tabs, additional windows and contextual commands; actual benefits and acceptance remain open.
+- Presentation levels Guided, Standard, Advanced, Expert, Diagnostic as a conceptual model; no mandatory count and no permission levels.
+- URT (SASD Usability Research Toolkit) as a possible tool name; Research Lab/HIL/VIR/HCIL as earlier name ideas, not decided.
+- Small reviews, A/B or multi-variant experiments, source register and knowledge management initially in Markdown.
+- English introduction and detailed German working documents as the original starting point; final language strategy and possible complete translation were unresolved at that time.
+
+## Open organizational decisions
+
+Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?
+
+## Documentation boundaries
+
+No publication of chat transcripts, personal research data, recordings or specific product changes. Documentation contains substantive insights and open questions; a separate complete chat archive would be a different artifact. Research claims must not be treated as proven until sources and transferability have been examined.
+
+## Dated status update — 2026-12-18
+
+The repository and bilingual language convention are now established; see [repository initialization](REPOSITORY-INITIALIZATION.md) for D-16–D-18. Earlier statements about the initial language situation are retained as historical context. Future binding status remains open.

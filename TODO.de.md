@@ -149,3 +149,7 @@ Den nächsten überschaubaren Abschnitt auswählen, die Fragestellung konkretisi
 | Organisation | [Entscheidungen](decisions/FOUNDATION-DECISIONS.de.md) | SDP-040–043 |
 
 Keine der neuen Aufgaben ist durch die bloße Erstellung der Dokumente experimentell erledigt.
+
+## 13. Stand der Repository-Initialisierung – 2026-12-18
+
+SDP-040: Repository und vollständige englische/deutsche Dokumentation etabliert. Siehe [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md); verbleibende Verlinkung und Automatisierungsfragen werden getrennt verfolgt, die Aufgabe bleibt offen. Alle ursprünglichen 74 Aufgaben behalten ihre IDs und ihren offenen Status.

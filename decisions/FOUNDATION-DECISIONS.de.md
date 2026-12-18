@@ -39,3 +39,7 @@ Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Gu
 ## Abgrenzung der Dokumentation
 
 Keine Veröffentlichung von Chatprotokollen, persönlichen Forschungsdaten, Bildaufzeichnungen oder konkreten Produktänderungen. Die Dokumentation enthält die sachlichen Erkenntnisse und offenen Fragen; ein separates vollständiges Chatarchiv wäre ein anderes Artefakt. Forschungsbehauptungen sind nicht als bewiesen zu behandeln, solange ihre Quellen und Übertragbarkeit nicht geprüft sind.
+
+## Datierte Statusaktualisierung – 2026-12-18
+
+Repository und zweisprachige Sprachkonvention sind nun etabliert; siehe [Repository-Initialisierung](REPOSITORY-INITIALIZATION.de.md) für D-16–D-18. Frühere Aussagen zur anfänglichen Sprachsituation bleiben als historischer Kontext erhalten. Spätere Verbindlichkeit bleibt offen.
