@@ -32,6 +32,14 @@ Stand: 2026-12-16. Diese Übersicht verdichtet die Diskussion vom 14.–16. Deze
 - Kleine Reviews, A/B- oder Mehrvariantenversuche, Quellenregister und Wissensverwaltung zunächst auf Markdown-Basis.
 - Englische Einführung und deutsche ausführliche Arbeitsdokumente; endgültige Sprachstrategie und eventuelle vollständige Übersetzung offen.
 
+Vorgeschlagene Arbeitsentscheidung D-20 (RM-03). Die [Gestaltungshilfe](../guidelines/DASHBOARD-SCOPE.de.md) behandelt den Übergang von der Übersicht zur gefilterten Liste als eine fachliche Einheit. Eine Zusammenfassung und ihr Ziel verwenden dieselben sichtbaren Kriterien. Das Beispiel prüft absichtlich auch archivierte und ältere Einträge. Die Wahl der Startansicht und der Nutzen von Expertenansichten bleiben abhängig von Aufgabe, Produkt und späterer Prüfung.
+
+D-20, Arbeitsstand. Die [sechs Schritte](../guidelines/DASHBOARD-SCOPE.de.md#technischer-probelauf--2026-12-18) bestätigten im Browserprototyp, dass Zähler und gefiltertes Ziel auch nach Archivierung oder Rückholung übereinstimmen. Ob diese Darstellung den Einstieg erleichtert, bleibt im Produktkontext zu prüfen.
+
+Vorgeschlagene Arbeitsentscheidung D-21 (RM-03). [Aufgabenbezogene Ansichten](../guidelines/TASK-VIEWS.de.md) an konkreten Arbeitsvorgängen prüfen. Im Beispiel bleibt die Auswahl je Tab und unabhängig von Dichte, Führung und Zugriffsrechten. Entwurf, sichtbare Fehler und Rückkehr zur Standardansicht sind besonders zu prüfen. Ob die benannte Aufgabenansicht gegenüber einem integrierten Detailpanel hilft, bleibt eine offene Vergleichsfrage.
+
+D-21, Arbeitsstand. Die fünf Fälle wurden in einem lokalen Browserprototyp technisch bestätigt. Die [Ergebnisse](../guidelines/TASK-VIEWS.de.md#technischer-probelauf--2026-12-18) stützen die Nachvollziehbarkeit der Zustandswechsel in diesem Modell. Der praktische Nutzen der benannten Ansicht und die Prüfung gesprochener Screenreader-Ansagen bleiben offen.
+
 ## Offene organisatorische Entscheidungen
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?

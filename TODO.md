@@ -153,6 +153,8 @@ None of the new tasks has been experimentally completed merely by preparing thes
 
 SDP-040: repository and complete English/German documentation established. See [import record](decisions/REPOSITORY-INITIALIZATION.md); the remaining linkage and automation questions are tracked separately and this task remains open. All original 74 tasks retain their IDs and open status.
 
+RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOARD-SCOPE.md) and expected outcomes for the synthetic case are available. For SDP-014 and SDP-031, the [task view design aid](guidelines/TASK-VIEWS.md) specifies state, access and focus checks. The five task-view cases passed in the browser prototype. The [six dashboard and filter steps](guidelines/DASHBOARD-SCOPE.md#technical-walkthrough--2026-12-18) also passed in the browser prototype. Usability and product transfer remain open.
+
 ## 14. Progress on the proposed 0.2 iteration — 2026-12-18
 
 - SDP-003, SDP-024, SDP-026 and SDP-027: the [guidelines](guidelines/SCREEN-DESIGN.md) now cover choices for orientation, navigation, resumption and component visibility. Product decisions and supporting evidence remain open.

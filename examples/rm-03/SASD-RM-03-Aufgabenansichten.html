@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-03 · Prüfbereich</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 1rem/1.5 system-ui, sans-serif;
+      color: #172635;
+      background: #edf2f5;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 1rem; }
+    h1 { font-size: clamp(1.6rem, 5vw, 2rem); margin: 0; }
+    h2 { font-size: 1.25rem; margin: 0; }
+    p { margin: .25rem 0 .75rem; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { min-height: 2.75rem; padding: .35rem .65rem; background: #fff; cursor: pointer; border: 1px solid #6c8493; border-radius: .35rem; }
+    button:disabled { cursor: default; color: #526371; }
+    button[aria-selected="true"], button[aria-pressed="true"], .primary { background: #143f55; border-color: #143f55; color: #fff; }
+    :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
+    section, form { min-width: 0; }
+    .card { padding: clamp(.85rem, 3vw, 1.4rem); border: 1px solid #bacbd5; border-radius: .65rem; background: #fff; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+    .tabs { margin: 1rem 0 .65rem; }
+    .context { color: #435969; }
+    #panel.compact { padding: .65rem .85rem; }
+    #panel.compact p { margin-bottom: .35rem; }
+    label { display: block; font-weight: 650; margin-top: .75rem; }
+    textarea, input { display: block; width: min(100%, 28rem); margin: .25rem 0 .5rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .45rem .6rem; }
+    textarea { min-height: 5rem; resize: vertical; }
+    input { max-width: 14rem; }
+    textarea[readonly], input[readonly] { background: #edf2f5; }
+    #diagnostics { border-top: 1px solid #bacbd5; margin: .9rem 0; padding-top: .75rem; }
+    #error-message:not(:empty) { border-left: .25rem solid #a02731; padding: .4rem .65rem; color: #842327; }
+    #status:not(:empty) { margin-top: .65rem; }
+    #state, #view { font-weight: 650; }
+    .actions { margin-top: .75rem; }
+    details { margin-top: .85rem; }
+    summary { cursor: pointer; padding: .25rem 0; font-weight: 650; }
+    details .row { margin-top: .5rem; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Prüfbereich</h1>
+    <p class="context">Musteroberfläche mit zwei fiktiven Prüfungen.</p>
+    <div class="row tabs" role="tablist" aria-label="Offene Prüfungen">
+      <button id="tab-1" role="tab" type="button" aria-controls="panel" aria-selected="true">Tab 1 · I-101</button>
+      <button id="tab-2" role="tab" type="button" aria-controls="panel" aria-selected="false" tabindex="-1">Tab 2 · I-202</button>
+    </div>
+    <section class="card" id="panel" role="tabpanel" aria-labelledby="tab-1">
+      <h2 id="record-title"></h2>
+      <p class="context" id="context"></p>
+      <p id="view" aria-live="polite" aria-atomic="true"></p>
+      <p id="state"></p>
+      <div class="row">
+        <button id="switch-view" type="button" aria-keyshortcuts="Alt+Shift+D"></button>
+        <button id="compact" type="button" aria-pressed="false">Kompakt</button>
+        <button id="reset-view" type="button">Ansicht zurücksetzen</button>
+      </div>
+      <p class="context" id="shortcut">Ansicht wechseln mit Alt+Umschalt+D.</p>
+      <p id="fallback" hidden>Standardansicht geöffnet. Der Zugriff auf Diagnosedaten fehlt.</p>
+      <form id="record-form" novalidate>
+        <p id="error-message" role="alert"></p>
+        <button id="error-link" type="button" hidden>Kalibrierabweichung korrigieren</button>
+        <label for="note">Prüfnotiz</label>
+        <textarea id="note" rows="3"></textarea>
+        <div id="diagnostics" hidden>
+          <h2>Diagnosewerte</h2>
+          <p id="reading"></p>
+          <label for="offset">Kalibrierabweichung</label>
+          <input id="offset" type="number" step="any" min="-2" max="2" aria-describedby="range">
+          <p id="range" class="context">Zulässiger Bereich −2 bis +2.</p>
+        </div>
+        <div id="edit-actions" class="row actions">
+          <button type="submit" class="primary">Speichern</button>
+          <button id="discard" type="button">Verwerfen</button>
+        </div>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <details class="card" id="fixture">
+      <summary>Prüfsteuerung</summary>
+      <p>Hier lassen sich der direkte Speicherversuch und ein Rechtewechsel am fiktiven Datensatz I-202 nachstellen.</p>
+      <div class="row">
+        <button id="save-observer" type="button">Speicherversuch für I-202</button>
+        <button id="remember" type="button">Diagnose für Tab 2 merken</button>
+        <button id="forget" type="button">Gemerkte Ansicht löschen</button>
+        <button id="revoke" type="button">Diagnoseleserecht für Tab 2 entziehen</button>
+        <button id="reopen" type="button">Tab 2 erneut öffnen</button>
+        <button id="reset-demo" type="button">Prüffälle neu starten</button>
+      </div>
+      <p id="fixture-status" role="status"></p>
+    </details>
+  </main>
+
+  <script>
+    "use strict";
+
+    const element = (id) => document.getElementById(id);
+    const tabs = [element("tab-1"), element("tab-2")];
+    const note = element("note");
+    const offset = element("offset");
+
+    function initialRecords() {
+      return [
+        { id: "I-101", filter: "Aktive Prüfungen", editable: true, canReadDiagnostics: true, reading: "12,4 mV",
+          saved: { note: "", offset: "-1" } },
+        { id: "I-202", filter: "Alle Prüfungen", editable: false, canReadDiagnostics: true, reading: "9,8 mV",
+          saved: { note: "Sichtprüfung abgeschlossen", offset: "0" } }
+      ].map((record) => ({
+        ...record, draft: { ...record.saved }, view: "standard", density: "default",
+        rememberedView: "standard", fallback: false, error: false, status: ""
+      }));
+    }
+
+    let records = initialRecords();
+    let activeTab = 0;
+    const current = () => records[activeTab];
+    const dirty = (record) =>
+      record.draft.note !== record.saved.note || record.draft.offset !== record.saved.offset;
+
+    function paintDraft() {
+      const record = current();
+      element("state").textContent = record.editable
+        ? (dirty(record) ? "Ungespeicherte Änderungen" : "Gespeichert")
+        : "Nur Lesen";
+      const error = record.error ? "Kalibrierabweichung muss zwischen −2 und +2 liegen." : "";
+      if (element("error-message").textContent !== error) element("error-message").textContent = error;
+      element("error-link").hidden = !record.error || !record.canReadDiagnostics;
+      if (record.error) {
+        offset.setAttribute("aria-invalid", "true");
+        offset.setAttribute("aria-describedby", "range error-message");
+      } else {
+        offset.removeAttribute("aria-invalid");
+        offset.setAttribute("aria-describedby", "range");
+      }
+      element("status").textContent = record.status;
+    }
+
+    function paint() {
+      const record = current();
+      const diagnosis = record.canReadDiagnostics && record.view === "diagnostics";
+      for (const [index, tab] of tabs.entries()) {
+        tab.setAttribute("aria-selected", String(index === activeTab));
+        tab.tabIndex = index === activeTab ? 0 : -1;
+      }
+      element("panel").setAttribute("aria-labelledby", tabs[activeTab].id);
+      element("panel").classList.toggle("compact", record.density === "compact");
+      element("record-title").textContent = `Prüfung ${record.id}`;
+      element("context").textContent = `${record.editable ? "Prüfer" : "Beobachter"} · Filter: ${record.filter}`;
+      const viewText = diagnosis ? "Ansicht: Diagnose" : "Ansicht: Standard";
+      if (element("view").textContent !== viewText) element("view").textContent = viewText;
+      element("switch-view").textContent = diagnosis ? "Zur Standardansicht" : "Diagnose öffnen";
+      element("switch-view").disabled = !record.canReadDiagnostics;
+      element("shortcut").hidden = !record.canReadDiagnostics;
+      element("compact").setAttribute("aria-pressed", String(record.density === "compact"));
+      element("fallback").hidden = !record.fallback;
+      if (note.value !== record.draft.note) note.value = record.draft.note;
+      note.readOnly = !record.editable;
+      element("diagnostics").hidden = !diagnosis;
+      element("reading").textContent = diagnosis ? `Messwert: ${record.reading}` : "";
+      offset.value = diagnosis ? record.draft.offset : "";
+      offset.readOnly = !record.editable;
+      element("edit-actions").hidden = !record.editable;
+      paintDraft();
+    }
+
+    function selectTab(index) {
+      activeTab = index;
+      paint();
+      tabs[index].focus();
+    }
+
+    function setView(view) {
+      const record = current();
+      if (view === "diagnostics" && !record.canReadDiagnostics) return;
+      const focusInDetails = element("diagnostics").contains(document.activeElement);
+      record.view = view;
+      record.fallback = false;
+      paint();
+      if (view === "standard" && focusInDetails) element("switch-view").focus();
+    }
+
+    // Both the form and the fixture use the same domain operation.
+    function save(record, changes) {
+      if (!record.editable) return "denied";
+      const value = Number(changes.offset);
+      if (changes.offset.trim() === "" || !Number.isFinite(value) || value < -2 || value > 2) {
+        record.error = true;
+        record.status = "";
+        return "invalid";
+      }
+      record.saved = { ...changes };
+      record.draft = { ...changes };
+      record.error = false;
+      record.status = "Änderungen gespeichert.";
+      return "saved";
+    }
+
+    for (const [index, tab] of tabs.entries()) {
+      tab.addEventListener("click", () => selectTab(index));
+      tab.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          selectTab(1 - index);
+        }
+      });
+    }
+
+    element("switch-view").addEventListener("click", () => {
+      setView(current().view === "standard" ? "diagnostics" : "standard");
+    });
+    element("panel").addEventListener("keydown", (event) => {
+      if (event.altKey && event.shiftKey && event.code === "KeyD" && current().canReadDiagnostics) {
+        event.preventDefault();
+        element("switch-view").click();
+      }
+    });
+    element("compact").addEventListener("click", () => {
+      current().density = current().density === "default" ? "compact" : "default";
+      paint();
+    });
+    element("reset-view").addEventListener("click", () => {
+      current().density = "default";
+      setView("standard");
+    });
+
+    for (const [field, key] of [[note, "note"], [offset, "offset"]]) {
+      field.addEventListener("input", () => {
+        const record = current();
+        if (!record.editable) return;
+        record.draft[key] = field.value;
+        record.status = "";
+        paintDraft();
+      });
+    }
+
+    element("record-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      save(current(), current().draft);
+      paint();
+    });
+    element("error-link").addEventListener("click", () => {
+      setView("diagnostics");
+      offset.focus();
+    });
+    element("discard").addEventListener("click", () => {
+      const record = current();
+      record.draft = { ...record.saved };
+      record.error = false;
+      record.status = "Entwurf verworfen.";
+      paint();
+    });
+
+    const fixtureStatus = element("fixture-status");
+    element("save-observer").addEventListener("click", () => {
+      const outcome = save(records[1], { note: "Unzulässige Änderung", offset: "1" });
+      fixtureStatus.textContent = outcome === "denied"
+        ? "Schreibvorgang für I-202 abgelehnt. Beobachterzugriff."
+        : "Unerwartetes Ergebnis beim Speicherversuch für I-202.";
+      paint();
+    });
+    element("remember").addEventListener("click", () => {
+      if (records[1].canReadDiagnostics) {
+        records[1].rememberedView = "diagnostics";
+        fixtureStatus.textContent = "Diagnose als Startansicht für Tab 2 gemerkt.";
+      }
+    });
+    element("forget").addEventListener("click", () => {
+      records[1].rememberedView = "standard";
+      fixtureStatus.textContent = "Startansicht für Tab 2 zurückgesetzt.";
+    });
+    element("revoke").addEventListener("click", () => {
+      const record = records[1];
+      record.canReadDiagnostics = false;
+      if (record.view === "diagnostics") {
+        record.view = "standard";
+        record.fallback = true;
+      }
+      fixtureStatus.textContent = "Diagnoseleserecht für I-202 entzogen.";
+      paint();
+    });
+    element("reopen").addEventListener("click", () => {
+      const record = records[1];
+      const requested = record.rememberedView;
+      record.fallback = requested === "diagnostics" && !record.canReadDiagnostics;
+      record.view = record.fallback ? "standard" : requested;
+      selectTab(1);
+    });
+    element("reset-demo").addEventListener("click", () => {
+      records = initialRecords();
+      fixtureStatus.textContent = "Prüffälle zurückgesetzt.";
+      selectTab(0);
+    });
+
+    paint();
+  </script>
+</body>
+</html>

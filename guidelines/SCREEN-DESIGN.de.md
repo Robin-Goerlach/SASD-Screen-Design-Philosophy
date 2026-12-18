@@ -11,6 +11,8 @@ Ein Dashboard begrüßt den Anwender, vermittelt Zustand, Orientierung, Handlung
 - Bei neuen Features zunächst entscheiden, in welchem fachlichen Bereich der Befehl sinnvoll ist. Dashboard-Fläche wächst nicht automatisch mit dem Funktionsumfang.
 - Warnungen mit klarer Bedeutung und nächster Aktion; kritische Warnungen nicht hinter Detailbereichen verbergen. Routinezustände nicht permanent alarmierend darstellen.
 
+Die [Gestaltungshilfe zu Dashboard und Filtern](DASHBOARD-SCOPE.de.md) zeigt am selben Datenbestand, wie Zusammenfassung, Filter, Trefferliste und Archiv zusammenpassen.
+
 ## 2. Bildschirmtypen und Aufgabenorientierung
 
 | Typ | Primärer Zweck |
@@ -99,6 +101,8 @@ Einen konkreten Arbeitsvorgang in der bisherigen und geplanten Anordnung verglei
 Die Expertenschaltung der FRITZ!Box ist eine Inspiration. Mögliche Ebenen: Guided (Hilfestellung), Standard (reguläre Bedienung), Advanced (erweiterte Fachfunktionen), Expert (spezialisierte Werkzeuge), Diagnostic (technische Zustände). Die Zahl und Bezeichnung sind Vorschläge. Der Anwender kann fachlich Experte und bezüglich der Software Anfänger sein. Je nach Aufgabe kann er unterschiedliche Tiefe bevorzugen.
 
 Informationsmenge, Informationstiefe, Funktionsangebot, Dichte, Führung und Fensterorganisation voneinander trennen. Standardansicht soll keine künstlich minderwertige Anwendung sein; erweiterte Funktionen bleiben auffindbar. Moduswechsel sichtbar, reversibel und ohne Rechteänderung; bevorzugten Modus gegebenenfalls speichern. Kritische Zustände nicht verstecken. Focus, Compact, Presentation und Custom Workspace sind unabhängige optionale Ausprägungen, keine verpflichtenden Modi.
+
+Die [Gestaltungshilfe zu aufgabenbezogenen Ansichten](TASK-VIEWS.de.md) konkretisiert den Wechsel zwischen Standardansicht und Diagnose mit getrennten Tab-Zuständen, unveränderten Berechtigungen und einem direkt erreichbaren Fehler.
 
 ## 7. Eingabeergonomie, Farbe und Validierung
 

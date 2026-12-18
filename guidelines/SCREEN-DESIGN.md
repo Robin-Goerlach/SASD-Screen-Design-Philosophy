@@ -11,6 +11,8 @@ A dashboard welcomes the user and communicates status, orientation, necessary ac
 - For new features, first decide in which domain area the command belongs. Dashboard area need not grow automatically with functionality.
 - Warnings with clear meaning and next actions; do not hide critical warnings behind detail areas. Do not constantly portray routine states as alarming.
 
+The [dashboard and filter design aid](DASHBOARD-SCOPE.md) uses a single fixture to show how the summary, filters, result list and archive fit together.
+
 ## 2. Screen types and task orientation
 
 | Type | Primary purpose |
@@ -99,6 +101,8 @@ Compare one real task in the current and proposed layouts. Record which details 
 The FRITZ!Box expert switch is an inspiration. Possible levels: Guided (assistance), Standard (regular use), Advanced (extended domain functions), Expert (specialized tools), Diagnostic (technical states). The count and labels are proposals. Users can be domain experts while beginners with the software. They may prefer different depth depending on the task.
 
 Separate volume of information, depth, available functions, density, guidance and window organization. The standard view should not be an artificially inferior application; advanced functions remain discoverable. Mode changes should be visible, reversible and independent of permissions; save preferred mode where appropriate. Do not hide critical states. Focus, Compact, Presentation and Custom Workspace are independent optional variants, not mandatory modes.
+
+The [task-specific view design aid](TASK-VIEWS.md) illustrates switching between Standard and Diagnostics with independent tab state, stable permissions and direct error recovery.
 
 ## 7. Input ergonomics, color and validation
 
