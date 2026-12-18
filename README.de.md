@@ -29,6 +29,7 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 | Thema | English | Deutsch |
 |---|---|---|
 | Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
+| Entwicklungsplanung | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | Praktische Gestaltung | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
 | Aufgaben und offene Fragen | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Entscheidungen | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
