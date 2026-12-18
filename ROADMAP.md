@@ -122,7 +122,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Investigate information depth, density, guidance, professional role and expertise separately. Explore Guided, Standard, Advanced, Expert, Diagnostic as examples of levels or task-specific views, not a required set or an authorization hierarchy. Standard must be useful without configuration. State and consequences of switching must remain predictable and reversible; no warnings or significant functions hidden.
 - Compare desktop, web and mobile contexts where applicable: menus, tree navigation, context menus, docking, panes, responsive layout and small screens; avoid assuming the prevalence or usefulness of any pattern without data.
 
-**Progress:** Design aids for [dashboards and filters](guidelines/DASHBOARD-SCOPE.md) and [task-specific views](guidelines/TASK-VIEWS.md) include synthetic walkthroughs. The view change accounts for drafts, focus, access and separate tabs. Checks in an interactive interface and a possible comparison are pending.
+**Progress:** Design aids for [dashboards and filters](guidelines/DASHBOARD-SCOPE.md) and [task-specific views](guidelines/TASK-VIEWS.md) include synthetic walkthroughs. The view change accounts for drafts, focus, access and separate tabs. The [five task-view cases](guidelines/TASK-VIEWS.md#technical-walkthrough--2026-12-18) passed in the browser prototype. Interactive dashboard and filter checks, spoken screen-reader output and a possible comparison are pending.
 
 **Outputs:** dashboard and information-scaling design aid, possible presentation profiles, example counterpatterns, accessibility/discoverability review and a small comparison when justified.
 

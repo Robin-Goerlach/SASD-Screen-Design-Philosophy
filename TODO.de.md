@@ -154,7 +154,7 @@ Keine der neuen Aufgaben ist durch die bloße Erstellung der Dokumente experimen
 
 SDP-040: Repository und vollständige englische/deutsche Dokumentation etabliert. Siehe [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md); verbleibende Verlinkung und Automatisierungsfragen werden getrennt verfolgt, die Aufgabe bleibt offen. Alle ursprünglichen 74 Aufgaben behalten ihre IDs und ihren offenen Status.
 
-Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) und die Soll-Ergebnisse für den synthetischen Prüffall liegen vor. Für SDP-014 und SDP-031 beschreibt die [Gestaltungshilfe zu Aufgabenansichten](guidelines/TASK-VIEWS.de.md) Zustands-, Zugriffs- und Fokusprüfungen. Beide Fälle sind an einer Oberfläche zu prüfen.
+Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) und die Soll-Ergebnisse für den synthetischen Prüffall liegen vor. Für SDP-014 und SDP-031 beschreibt die [Gestaltungshilfe zu Aufgabenansichten](guidelines/TASK-VIEWS.de.md) Zustands-, Zugriffs- und Fokusprüfungen. Die fünf Fälle zu Aufgabenansichten bestanden im Browserprototyp. Für Dashboard und Filter sowie für die Gebrauchstauglichkeit der Aufgabenansichten stehen weitere Prüfungen aus.
 
 ## 14. Arbeitsstand zur vorgeschlagenen Iteration 0.2 — 2026-12-18
 

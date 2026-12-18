@@ -40,6 +40,22 @@ The inspection workspace has two tabs. Both can stay open. Tab 1 was opened from
 
 The cases define state and access expectations. An interactive check should also confirm the keyboard sequence, visible focus, screen-reader announcements and clarity at narrow width.
 
+## Technical walkthrough — 2026-12-18
+
+The German-language [mock interface](../examples/rm-03/SASD-RM-03-Aufgabenansichten.html) opens as a local HTML file. The fictional draft stays in memory during the session. “Prüfsteuerung” exposes a direct write attempt on I-202, remembering the Diagnostics view and revoking read access. The prototype simulates permissions in the browser.
+
+| Case | Browser observation |
+|---|---|
+| TV-1 | Alt+Shift+D from the note opened Diagnostics in Tab 1. Focus, note, record and draft state stayed in place. Tab 2 stayed in Standard. |
+| TV-2 | Saving with offset 5 was blocked. Standard showed the error. The recovery route opened Diagnostics and focused the field. With 0, both draft fields saved. After another edit, Discard restored the saved note and 0. |
+| TV-3 | Permitted readings were visible. A direct save through the same operation was rejected on I-202. Note and offset were unchanged. I-101 remained editable. |
+| TV-4 | Reset view returned Tab 1 to Standard and default density. Its record, filter and unsaved note were retained. Tab 2 kept Diagnostics and compact density. |
+| TV-5 | The remembered Diagnostics view opened before access was revoked. After revocation, Tab 2 reopened in Standard with an explanation. The basic note remained visible. Stale diagnostic values were removed from the interface and the accessibility tree. |
+
+All cases passed in the automated [browser walkthrough](../examples/rm-03/check-task-views.cjs) at widths of 1,100 and 320 CSS pixels (Chromium 158.0.8127.0, Playwright 1.62.1, Node.js 24.24.0). Checked views had no horizontal overflow. The checks exercised keyboard routes, focus and selected accessibility tree entries. From the repository with Playwright and Chromium installed, run `node examples/rm-03/check-task-views.cjs`. For a separately installed Chromium, set `SDP_CHROMIUM_PATH` to its executable.
+
+Spoken announcements with a real screen reader, cross-platform behavior and user preference for a named Diagnostics view over an inspector remain open. The browser run checks the technical implementation of the five cases. Its simulated permission check is not a security assessment of a production service.
+
 ## Compare one design choice if a product needs evidence
 
 Compare a standard view with an inline inspector against the same standard view with a named Diagnostics task view. Keep records, data, commands, role rules, warnings, navigation labels and density as close as possible. Vary only the placement of the same diagnostic content. Start from Standard in both versions, include a routine task and a diagnostic task, and alternate the order of equivalent test records and versions. Record discoverability without assistance, correct edits, wrong-record actions, successful return to Standard and perceived effort separately. Change or drop the task view if it makes an essential action harder to find or recover. Treat easier orientation or lower effort as an open hypothesis until observed. Follow the [experiment template](../templates/EXPERIMENT.md) and [ethics guidance](../ethics/RESEARCH-ETHICS.md) for any later study.

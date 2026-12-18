@@ -36,6 +36,8 @@ Vorgeschlagene Arbeitsentscheidung D-20 (RM-03). Die [Gestaltungshilfe](../guide
 
 Vorgeschlagene Arbeitsentscheidung D-21 (RM-03). [Aufgabenbezogene Ansichten](../guidelines/TASK-VIEWS.de.md) an konkreten Arbeitsvorgängen prüfen. Im Beispiel bleibt die Auswahl je Tab und unabhängig von Dichte, Führung und Zugriffsrechten. Entwurf, sichtbare Fehler und Rückkehr zur Standardansicht sind besonders zu prüfen. Ob die benannte Aufgabenansicht gegenüber einem integrierten Detailpanel hilft, bleibt eine offene Vergleichsfrage.
 
+D-21, Arbeitsstand. Die fünf Fälle wurden in einem lokalen Browserprototyp technisch bestätigt. Die [Ergebnisse](../guidelines/TASK-VIEWS.de.md#technischer-probelauf--2026-12-18) stützen die Nachvollziehbarkeit der Zustandswechsel in diesem Modell. Der praktische Nutzen der benannten Ansicht und die Prüfung gesprochener Screenreader-Ansagen bleiben offen.
+
 ## Offene organisatorische Entscheidungen
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?

@@ -40,6 +40,22 @@ Im Prüfbereich sind zwei Tabs gleichzeitig geöffnet. Tab 1 wurde aus einer auf
 
 Die Fälle definieren Anforderungen an Zustand und Zugriff. An einer bedienbaren Oberfläche außerdem die Tastaturreihenfolge, sichtbaren Fokus, Screenreader-Ansagen und Verständlichkeit bei geringer Breite prüfen.
 
+## Technischer Probelauf — 2026-12-18
+
+Die deutschsprachige [Musteroberfläche](../examples/rm-03/SASD-RM-03-Aufgabenansichten.html) lässt sich als lokale HTML-Datei öffnen. Der fiktive Entwurf bleibt während der Sitzung im Speicher. In „Prüfsteuerung“ lassen sich der direkte Schreibversuch in I-202, das Merken der Diagnoseansicht und der Entzug des Leserechts auslösen. Der Prototyp simuliert die Berechtigungen im Browser.
+
+| Fall | Beobachtung im Browser |
+|---|---|
+| TV-1 | Alt+Umschalt+D aus dem Notizfeld öffnete die Diagnose in Tab 1. Fokus, Notiz, Datensatz und Zustand blieben erhalten. Tab 2 blieb in Standard. |
+| TV-2 | Mit Abweichung 5 blockierte „Speichern“. Standard zeigte den Fehler. Der Sprung öffnete Diagnose und fokussierte das Feld. Mit 0 ließen sich beide Entwurfsfelder speichern. Nach einer weiteren Änderung stellte „Verwerfen“ die gespeicherte Notiz und die 0 wieder her. |
+| TV-3 | Die freigegebenen Messwerte waren sichtbar. Der direkte Speicherversuch durch dieselbe Operation wurde für I-202 abgelehnt. Notiz und Wert blieben unverändert. I-101 blieb bearbeitbar. |
+| TV-4 | „Ansicht zurücksetzen“ stellte in Tab 1 Standardansicht und Standarddichte wieder her. Datensatz, Filter und ungespeicherte Notiz blieben erhalten. Tab 2 behielt Diagnose und Kompaktdichte. |
+| TV-5 | Die gemerkte Diagnose öffnete vor Rechteentzug. Danach öffnete Tab 2 in Standard mit einer Erklärung. Die allgemeine Notiz blieb sichtbar. Die alten Diagnosewerte wurden aus der Oberfläche und dem Accessibility-Baum entfernt. |
+
+Alle Fälle bestanden im automatisierten [Browserdurchlauf](../examples/rm-03/check-task-views.cjs) bei 1.100 und 320 CSS-Pixeln Breite (Chromium 158.0.8127.0, Playwright 1.62.1, Node.js 24.24.0). In den geprüften Ansichten trat kein horizontaler Überlauf auf. Tastaturwege, Fokus und ausgewählte Einträge im Accessibility-Baum wurden geprüft. Aufruf aus dem Repository mit installiertem Playwright und Chromium über `node examples/rm-03/check-task-views.cjs`. Bei einem separat installierten Chromium kann `SDP_CHROMIUM_PATH` auf dessen ausführbare Datei zeigen.
+
+Offen bleiben gesprochene Ansagen mit einem echten Screenreader, Plattformvergleich und die Frage, ob Anwender die benannte Diagnoseansicht einem Detailpanel vorziehen. Der Browserdurchlauf prüft die technische Umsetzung der fünf Fälle. Die simulierte Rechteprüfung ist keine Sicherheitsprüfung eines Produktdienstes.
+
 ## Bei Bedarf eine Gestaltungsfrage vergleichen
 
 Eine Standardansicht mit integriertem Detailpanel mit derselben Standardansicht plus benannter Diagnoseansicht vergleichen. Datensätze, Inhalte, Befehle, Rollenregeln, Warnungen, Beschriftungen der Navigation und Darstellungsdichte möglichst gleich halten. Nur die Platzierung desselben Diagnoseinhalts variieren. Beide Varianten in Standard beginnen, je eine Routine- und Diagnoseaufgabe vorsehen und die Reihenfolge gleichwertiger Datensätze und Varianten abwechseln. Auffindbarkeit ohne Hilfe, korrekte Änderungen, Aktionen am falschen Datensatz, erfolgreiche Rückkehr zu Standard und empfundenen Aufwand gesondert erfassen. Die Aufgabenansicht überarbeiten oder verwerfen, wenn eine wesentliche Funktion dadurch schwerer auffindbar oder wieder erreichbar wird. Leichtere Orientierung oder geringerer Aufwand bleiben bis zur Beobachtung Hypothesen. Für eine spätere Untersuchung die [Experimentvorlage](../templates/EXPERIMENT.de.md) und die [Forschungsethik](../ethics/RESEARCH-ETHICS.de.md) berücksichtigen.
