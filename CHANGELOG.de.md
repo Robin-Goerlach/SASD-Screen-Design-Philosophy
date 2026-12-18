@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-04
+
+- [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung für Fehlersprung, Entwurfserhalt und Speicherstatus ergänzt.
+
 ## In Arbeit — Vorbereitung zu RM-03
 
 - [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.

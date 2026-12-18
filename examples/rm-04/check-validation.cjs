@@ -1,0 +1,95 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const { chromium } = require("playwright");
+
+const source = fs.readFileSync(path.join(__dirname, "SASD-RM-04-Eingabevalidierung.html"), "utf8");
+
+async function checkForm(browser, width) {
+  const page = await browser.newPage({ viewport: { width, height: 720 } });
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  const subject = page.getByLabel("Bezeichnung (Pflichtfeld)");
+  const duration = page.locator("#duration");
+  const note = page.getByLabel("Notiz (optional)");
+  const save = page.getByRole("button", { name: "Prüfauftrag speichern" });
+  const status = page.getByRole("status");
+  const scope = page.locator("#scope");
+  const summary = page.locator("#issues");
+  async function focused(id) {
+    assert.equal(await page.evaluate(() => document.activeElement.id), id);
+  }
+  async function fits() {
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  }
+  try {
+    await page.setContent(source);
+    await fits();
+    assert.equal(await summary.isHidden(), true);
+    assert.equal(await subject.getAttribute("aria-invalid"), null);
+    await page.keyboard.press("Tab");
+    await focused("subject");
+    await page.keyboard.press("Tab");
+    await focused("note");
+    await note.fill("Dichtung zuerst prüfen.");
+    await page.locator("#scope summary").press("Enter");
+    await duration.fill("1");
+    assert.equal(await duration.getAttribute("aria-invalid"), null);
+    await page.locator("#scope summary").press("Enter");
+    await save.press("Enter");
+    await focused("issues-title");
+    assert.match(await summary.ariaSnapshot(), /2 Fehler beim Speichern/);
+    assert.match(await status.innerText(), /noch nicht gespeichert/);
+    assert.equal(await scope.getAttribute("open"), null);
+    assert.match(await page.locator("#scope summary").innerText(), /1 Fehler/);
+    await fits();
+
+    await page.keyboard.press("Tab");
+    await page.keyboard.press("Tab");
+    await page.keyboard.press("Enter");
+    await focused("duration");
+    assert.equal(await duration.inputValue(), "1");
+    assert.equal(await duration.getAttribute("aria-describedby"), "duration-hint duration-error");
+    await duration.fill("");
+    assert.match(await page.locator("#duration-error").innerText(), /Dauer in Minuten eingeben/);
+    await duration.fill("15");
+    assert.equal(await duration.getAttribute("aria-invalid"), null);
+    assert.match(await summary.innerText(), /1 Fehler beim Speichern/);
+    assert.equal(await note.inputValue(), "Dichtung zuerst prüfen.");
+    await page.getByRole("link", { name: /Bezeichnung/ }).press("Enter");
+    await focused("subject");
+    await subject.fill("Werkstatt prüfen");
+    assert.equal(await summary.isHidden(), true);
+    assert.match(await status.innerText(), /Ungespeicherte Eingaben/);
+    await save.press("Enter");
+    assert.match(await status.innerText(), /in diesem Probelauf gespeichert/);
+    assert.equal(await note.inputValue(), "Dichtung zuerst prüfen.");
+
+    for (const [value, valid] of [["14", false], ["15", true], ["120", true], ["121", false], ["15.5", false]]) {
+      await duration.fill(value);
+      await save.press("Enter");
+      assert.equal(await summary.isHidden(), valid, value);
+    }
+    await fits();
+    assert.deepEqual(errors, []);
+    console.log(`PASS form lifecycle, keyboard, collapsed error and range at ${width} CSS px`);
+  } finally {
+    await page.close();
+  }
+}
+
+async function main() {
+  const browser = await chromium.launch({ executablePath: process.env.SDP_CHROMIUM_PATH });
+  try {
+    for (const width of [1100, 320]) await checkForm(browser, width);
+    console.log(`Chromium ${browser.version()}, Playwright ${require("playwright/package.json").version}`);
+  } finally {
+    await browser.close();
+  }
+}
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

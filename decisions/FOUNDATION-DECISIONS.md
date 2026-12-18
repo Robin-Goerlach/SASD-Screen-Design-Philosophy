@@ -40,6 +40,8 @@ Proposed working decision D-21 (RM-03). Evaluate [task-specific views](../guidel
 
 D-21, progress. The five cases passed in a local browser prototype. The [observations](../guidelines/TASK-VIEWS.md#technical-walkthrough--2026-12-18) show the expected state transitions in that model. The practical benefit of the named view and spoken screen-reader checks remain open.
 
+Proposed working decision D-22 (RM-04). [The mock form](../guidelines/INPUT-VALIDATION.md) first validates on save and then updates errors on fields already flagged. Comparison with earlier feedback remains open.
+
 ## Open organizational decisions
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?

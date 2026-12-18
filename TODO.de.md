@@ -162,3 +162,7 @@ Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DA
 - SDP-002: [Review](templates/SCREEN-DESIGN-REVIEW.de.md) um einen kurzen Durchgang ab Direkteinstieg und nach Unterbrechung ergänzt. Die Anwendung in einem Produktzyklus steht aus.
 - SDP-004, SDP-005 und SDP-010–012: [Versuchsplan](research/DESKTOP-EXPANDER-PILOT.de.md) für einen einzelnen Desktop-Expander liegt zur Prüfung vor. Der [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) mit synthetischen Daten ist dokumentiert. Die manuelle Prüfung mit Browser, Tastatur und Screenreader steht aus. Akzeptanz nach Gewöhnung (SDP-013) und Expertenansichten (SDP-014) bleiben eigenständige Fragen.
 - SDP-001 bleibt zur gemeinsamen Prüfung offen. Der Stand aller ursprünglichen 74 Aufgaben wird durch diesen Entwurf nicht auf erledigt gesetzt.
+
+## Stand zu RM-04 — 2026-12-19
+
+SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im Browserprototyp geprüft. Gesprochene Screenreader-Rückmeldung und Belastungsvergleich stehen aus. SDP-021 bis SDP-023 bleiben für weitere Schritte offen.

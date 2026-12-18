@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — RM-04
+
+- Added [input validation](guidelines/INPUT-VALIDATION.md) with a mock form and browser checks for error recovery, draft preservation and save status.
+
 ## Unreleased — RM-03 preparation
 
 - Added a [design aid](guidelines/DASHBOARD-SCOPE.md) covering entry views and verifiable dashboard counts, with a synthetic case for filters and archive.
