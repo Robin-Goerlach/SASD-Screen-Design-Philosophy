@@ -6,7 +6,7 @@ Version 0.1. The following sources were mentioned as research leads in the discu
 |---|---|---|
 | SRC-001 | [ISO 9241-11:2018](https://www.iso.org/standard/63500.html) | Usability and context of use; check full-text access |
 | SRC-002 | [ISO 9241-110:2020](https://www.iso.org/standard/75258.html) | Interaction principles; check full-text access |
-| SRC-003 | [ISO 9241-115:2024](https://www.iso.org/obp/ui/#iso:std:iso:9241:-115:ed-1:v1:en) | Interaction, UI and navigation design; verify title and full text |
+| SRC-003 | [ISO 9241-115:2024, official catalog](https://www.iso.org/standard/80773.html) | Public scope for interaction, interface and navigation design checked on 2026-12-18. Full text not reviewed for this iteration. |
 | SRC-004 | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Accessibility of web content; study transferability to desktop |
 | SRC-005 | [NN/g Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/) | Practical design heuristics |
 | SRC-006 | [NN/g Usability Heuristics for Complex Applications](https://www.nngroup.com/articles/usability-heuristics-complex-applications/) | Complex applications |
@@ -26,6 +26,17 @@ Version 0.1. The following sources were mentioned as research leads in the discu
 | SRC-020 | [Springer DOI 10.1007/s10209-023-01083-x](https://doi.org/10.1007/s10209-023-01083-x) | Eye tracking and usability research lead; verify exact association |
 | SRC-021 | [NN/g Hostile Error Messages](https://www.nngroup.com/articles/hostile-error-messages/) | Supportive error messages |
 | SRC-022 | [JMIR 2024/1/e58088](https://www.jmir.org/2024/1/e58088) | Information visualization research lead; verify relevance |
+
+## Sources checked for the proposed 0.2 iteration
+
+The original leads are listed above, with an update on SRC-003. The following entries record the specific material reviewed on 2026-12-18 and how it informs current work.
+
+| ID | Source and type | Finding, limits and relevance |
+|---|---|---|
+| SRC-023 | [W3C WAI, Breadcrumb pattern](https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/) · web implementation guidance | Describes ancestor links, a named navigation landmark and current-page semantics. Useful for accessible web implementation. It does not evaluate whether a desktop workflow benefits from a breadcrumb. |
+| SRC-024 | [W3C WAI, Accordion pattern](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/) · web implementation guidance | Describes accessible controls, expanded state and keyboard behavior. Native applications need equivalent toolkit behavior and platform testing. The pattern does not establish adoption or ergonomic benefit. |
+| SRC-025 | [Altmann and Trafton (2004), *Task Interruption: Resumption Lag and the Role of Cues*](https://www.interruptions.net/literature/Altmann-CogSci04.pdf) · proceedings study, full text | Four experiments with 96 undergraduates using a simulated allocation task. Resumption was slower than uninterrupted action. Cue availability showed a statistically reliable difference at the eight-second warning in this setup, while the combined test was inconclusive. This supports measuring resumption separately. The task and cue manipulation do not estimate the effect of breadcrumbs, restored drafts or desktop expanders. |
+| SRC-026 | [Falcone, Feuer and Wang (2024), *Mobile Survey Design Research — Experiment 27: Breadcrumb Trail*](https://www2.census.gov/library/working-papers/2024/adrm/cbsm/rsm2024-01.pdf) · Census Bureau working paper, full text | A randomized two-group comparison with 37 adults aged 60–81 using an iPhone survey. Two of 19 in the breadcrumb group used the trail. The study found no difference in task success, and the timing comparison excluded the two who used the trail. This supports measuring discovery, success and preference separately. The limited sample and mobile questionnaire restrict transfer to desktop work. |
 
 ## Internal reference points (not scientific evidence)
 

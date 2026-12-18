@@ -6,7 +6,7 @@ Stand 0.1. Die folgenden Quellen wurden in der Diskussion als Rechercheansätze 
 |---|---|---|
 | SRC-001 | [ISO 9241-11:2018](https://www.iso.org/standard/63500.html) | Usability und Nutzungskontext; Volltextzugang prüfen |
 | SRC-002 | [ISO 9241-110:2020](https://www.iso.org/standard/75258.html) | Interaktionsprinzipien; Volltextzugang prüfen |
-| SRC-003 | [ISO 9241-115:2024](https://www.iso.org/obp/ui/#iso:std:iso:9241:-115:ed-1:v1:en) | Interaktions-, UI- und Navigationsgestaltung; Titel und Volltext prüfen |
+| SRC-003 | [ISO 9241-115:2024, offizieller Katalog](https://www.iso.org/standard/80773.html) | Öffentlichen Anwendungsbereich für Interaktions-, Oberflächen- und Navigationsgestaltung am 18.12.2026 geprüft. Volltext für diese Iteration nicht geprüft. |
 | SRC-004 | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Zugänglichkeit von Webinhalten; Übertragbarkeit auf Desktop untersuchen |
 | SRC-005 | [NN/g Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/) | Praktische Gestaltungsheuristiken |
 | SRC-006 | [NN/g Usability Heuristics for Complex Applications](https://www.nngroup.com/articles/usability-heuristics-complex-applications/) | Komplexe Anwendungen |
@@ -26,6 +26,17 @@ Stand 0.1. Die folgenden Quellen wurden in der Diskussion als Rechercheansätze 
 | SRC-020 | [Springer DOI 10.1007/s10209-023-01083-x](https://doi.org/10.1007/s10209-023-01083-x) | Recherchehinweis zu Eye-Tracking und Usability; genaue Zuordnung prüfen |
 | SRC-021 | [NN/g Hostile Error Messages](https://www.nngroup.com/articles/hostile-error-messages/) | Unterstützende Fehlermeldungen |
 | SRC-022 | [JMIR 2024/1/e58088](https://www.jmir.org/2024/1/e58088) | Recherchehinweis zu Informationsvisualisierung; Relevanz prüfen |
+
+## Geprüfte Quellen für die vorgeschlagene Iteration 0.2
+
+Die ursprünglichen Rechercheansätze stehen oben, ergänzt um den Prüfstand zu SRC-003. Die folgende Übersicht hält fest, welche Texte am 18.12.2026 geprüft wurden und was sich für die aktuelle Arbeit daraus ableiten lässt.
+
+| ID | Quelle und Typ | Befund, Grenzen und Relevanz |
+|---|---|---|
+| SRC-023 | [W3C WAI, Breadcrumb-Muster](https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/) · Umsetzungshilfe für das Web | Beschreibt Links zu übergeordneten Ebenen, einen benannten Navigationsbereich und die zugängliche Kennzeichnung der aktuellen Seite. Hilft bei der barrierefreien Umsetzung im Web. Ob Breadcrumbs einen Desktop-Arbeitsablauf erleichtern, untersucht die Anleitung nicht. |
+| SRC-024 | [W3C WAI, Akkordeon-Muster](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/) · Umsetzungshilfe für das Web | Beschreibt zugängliche Bedienelemente, Aufklappzustand und Tastaturbedienung. Native Anwendungen brauchen gleichwertiges Verhalten im Toolkit und einen Test auf der jeweiligen Plattform. Die Anleitung liefert keinen Nachweis für Verbreitung oder ergonomischen Nutzen. |
+| SRC-025 | [Altmann und Trafton (2004), *Task Interruption: Resumption Lag and the Role of Cues*](https://www.interruptions.net/literature/Altmann-CogSci04.pdf) · Konferenzstudie, Volltext | Vier Experimente mit 96 Studierenden in einer simulierten Ressourcenaufgabe. Nach einer Unterbrechung setzte die Arbeit langsamer ein als zwischen ununterbrochenen Aktionen. Bei acht Sekunden Vorwarnung zeigte die Verfügbarkeit von Hinweisen in diesem Aufbau einen statistisch belastbaren Unterschied, während die gemeinsame Auswertung uneindeutig blieb. Das motiviert eine eigene Messung der Wiederaufnahme. Aufgabe und Variation erlauben keine Effektschätzung für Breadcrumbs, wiederhergestellte Entwürfe oder Desktop-Expander. |
+| SRC-026 | [Falcone, Feuer und Wang (2024), *Mobile Survey Design Research — Experiment 27: Breadcrumb Trail*](https://www2.census.gov/library/working-papers/2024/adrm/cbsm/rsm2024-01.pdf) · Arbeitspapier des Census Bureau, Volltext | Randomisierter Vergleich mit 37 Erwachsenen im Alter von 60 bis 81 Jahren in einer iPhone-Umfrage. Zwei von 19 Personen mit Breadcrumb nutzten ihn. Beim Aufgabenerfolg zeigte sich kein Unterschied. Der Zeitvergleich schloss die zwei Personen aus, die den Breadcrumb nutzten. Das spricht dafür, Auffindbarkeit, Erfolg und Präferenz gesondert zu betrachten. Stichprobe und mobiler Fragebogen begrenzen die Übertragung auf Desktop-Arbeit. |
 
 ## Interne Bezugspunkte (keine wissenschaftlichen Belege)
 

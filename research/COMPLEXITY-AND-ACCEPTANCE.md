@@ -24,6 +24,8 @@ A visually calm interface can shift interaction effort elsewhere. Fewer visible 
 
 An identical domain task, e.g. enter a record and locate a rarely used detail. Variants: A permanently visible, B expander/accordion, C tabs, D separate window, E contextual panel. Select only two variants for the first study; hold functionality, data, labels, screen size and task constant. Vary order, document prior knowledge, consider learning and fatigue. Also test errors in collapsed areas, keyboard interaction and resumption after a short interruption. Gather user feedback after both variants, not just observer judgment. First research the prevalence of accordions on desktop versus web; technical availability does not prove ergonomic benefit.
 
+The [desktop expander protocol](DESKTOP-EXPANDER-PILOT.md) specifies A and B in a fictional record editor. Both use the same domain task and visible error message. A dry run will check whether discoverability, resumption and recovery can be observed separately.
+
 ## Measures and limitations
 
 Effectiveness (task completed correctly), time to first success, task time, error rate, error recovery time, clicks and mouse travel, switching between windows, search and orientation effort, resumption time, discoverability, configuration effort. Collect subjective strain, trust, sense of control, acceptance and reasons for preference separately. Consider first-use learnability, recognition after a break, experienced use and sustainable manageability as functions and data grow. Do not equate domain expertise with software proficiency.

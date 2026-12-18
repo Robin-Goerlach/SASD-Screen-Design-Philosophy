@@ -55,6 +55,6 @@ Klein anfangen, nutzen, beobachten, wissenschaftlich hinterfragen, verbessern. F
 
 Die Dokumente unterscheiden Grundsätze, Empfehlungen, Hypothesen und offene Fragen. Eine vollständige Literatur- oder Normenauswertung, experimentelle Validierung und unabhängige externe Kontrolle liegen gegenwärtig nicht vor. Forschung mit Personen unterliegt den [vorläufigen Ethikleitlinien](ethics/RESEARCH-ETHICS.de.md).
 
-### Vorgeschlagene nächste Iteration
+### Arbeitsentwurf für die vorgeschlagene Iteration 0.2
 
-Navigation, Orientierung und Komponentenreduktion: vorhandene Guidelines und Review vertiefen und einen kleinen explorativen Vergleich ohne Kamera planen. Version 0.2 ist ein Vorschlag, kein terminierter Release. Der historische Fortsetzungsprompt bleibt im Stand vom 16. Dezember erhalten; für aktuelle Statusinformationen Repository und Übernahmeprotokoll heranziehen.
+Die [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) und der [Review](templates/SCREEN-DESIGN-REVIEW.de.md) konkretisieren Navigation, Orientierung und Komponentenreduktion. Der [Versuchsplan](research/DESKTOP-EXPANDER-PILOT.de.md) vergleicht dauerhaft sichtbare und einklappbare Details in einem Mustereditor. Die Foundation steht bei 0.1. Der [Arbeitsstand im Entscheidungsregister](decisions/FOUNDATION-DECISIONS.de.md) hält Herleitung und offene Punkte fest.

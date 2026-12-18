@@ -24,6 +24,8 @@ Eine optisch ruhige Oberfläche kann Bedienaufwand an andere Stellen verschieben
 
 Ein identischer fachlicher Vorgang, z.B. Datensatz erfassen und seltenes Detail finden. Varianten A dauerhaft sichtbar, B Expander/Akkordeon, C Tabs, D separates Fenster, E kontextbezogenes Panel. Für den ersten Versuch nur zwei Varianten auswählen, Funktionalität, Daten, Labels, Bildschirmgröße und Aufgabe konstant halten. Variante-Reihenfolge wechseln, Vorwissen dokumentieren, Lern- und Ermüdungseffekte berücksichtigen. Auch Fehler in einem eingeklappten Bereich, Tastaturbedienung und Wiederaufnahme nach einer kurzen Unterbrechung testen. Nutzerfeedback nach beiden Varianten, nicht nur Beobachterurteil. Verbreitung von Akkordeons auf Desktop versus Web zunächst recherchieren; technische Verfügbarkeit ist kein ergonomischer Beleg.
 
+Der [Desktop-Expander-Versuchsplan](DESKTOP-EXPANDER-PILOT.de.md) konkretisiert A und B für einen fiktiven Datensatzeditor. Er nutzt dieselbe Aufgabe und dieselbe sichtbare Fehlermeldung. Ein Probedurchlauf soll prüfen, ob Auffinden, Wiederaufnahme und Fehlerbehebung getrennt beobachtbar sind.
+
 ## Messgrößen und Grenzen
 
 Effektivität (Aufgabe korrekt abgeschlossen), Zeit bis zum ersten Erfolg, Bearbeitungszeit, Fehlerrate, Fehlerbehebungszeit, Klicks und Mauswege, Wechsel zwischen Fenstern, Such- und Orientierungsaufwand, Wiederaufnahmezeit, Auffindbarkeit, Konfigurationsaufwand. Subjektive Belastung, Vertrauen, Kontrollgefühl, Akzeptanz und Begründung der Präferenz getrennt erheben. Erlernbarkeit beim ersten Kontakt, Wiedererkennung nach Pause, erfahrene Nutzung und nachhaltige Beherrschbarkeit bei wachsenden Funktionen und Daten betrachten. Fachkompetenz nicht mit Bedienkompetenz gleichsetzen.

@@ -45,6 +45,16 @@ Hypothetisches PIMS-Beispiel: `Start › Projekte › Projekt Alpha › Anforder
 
 Unterbrechungen: Kontext, Suchergebnis, aktive Filter, Scroll-/Cursorposition und bei Bedarf Entwürfe erhalten. Unsaved-State und Wiederaufnahme müssen auch bei mehreren Fenstern erkennbar bleiben. Keine blinde Wiederherstellung veralteter Daten; Konflikte sichtbar behandeln.
 
+### Orientierungshilfe nach der Frage des Anwenders wählen
+
+- **Breadcrumbs sind sinnvoll, wenn** Anwender häufig unterhalb der obersten Ebene einsteigen und eine fachlich sinnvolle übergeordnete Ebene ein nützliches Ziel ist. Den Pfad auch beim Direkteinstieg aus dem fachlichen Kontext ableiten. Gehört ein Objekt zu mehreren Projekten, die aktuelle Zuordnung ausdrücklich kennzeichnen. In einem kleinen Editor mit einem Arbeitsbereich können Titel und Status genügen.
+- **Den tatsächlichen Weg bei Bedarf wiederherstellen.** Im PIMS-Beispiel kann „Zurück“ von REQ-042 zur Suchanfrage mit ihren Filtern und dem ausgewählten Treffer führen. Ein Klick auf „Projekt Alpha“ im Breadcrumb öffnet das Projekt. Bei einem Direktlink fehlt unter Umständen ein Verlauf innerhalb der Anwendung. Dann einen ausdrücklich benannten Weg anbieten, etwa „Projekt öffnen“.
+- **Geltungsbereich und Zustand über Ansichten hinweg sichtbar halten.** Gleichnamige Einträge durch Titel wie „Alpha · REQ-042“ und „Beta · REQ-042“ unterscheiden. „Ungespeicherte Änderungen“, „Wird gespeichert“, „Gespeichert“ oder den konkreten Fehler bzw. Konflikt am betroffenen Objekt anzeigen. Bei der Rückkehr zur Ergebnisliste Filter und Trefferzahl zeigen. Fällt ein geänderter Eintrag aus der Trefferliste, die aktive Einschränkung erklären und einen Weg zum Einblenden anbieten.
+- **Wiederaufnahme ermöglichen.** Nach Fenster- oder Projektwechsel relevante Auswahl, Entwurf, Filter und Position wiederherstellen, soweit es für die Aufgabe praktikabel ist. Bei einer zwischenzeitlichen Änderung oder verlorenen Berechtigung zeigen, welcher Kontext wiederherstellbar ist, und einen konkreten Schritt wie „Konflikt prüfen“ anbieten. Der Speicherstatus muss zur tatsächlich gespeicherten Version passen.
+- **Nächste Aktion und deren Geltungsbereich zeigen.** Bei einem linearen Import den aktuellen Schritt, noch offene Voraussetzungen und verfügbare Aktionen anzeigen. Im offenen Arbeitsbereich sinnvolle Alternativen anbieten, etwa „Weiter bearbeiten“ oder „Änderungen prüfen“. Beim Archivieren vor der Bestätigung Projekt und Objekt nennen und die Folge erklären. Ein bloßes „Weiter“ oder eine Statusanzeige ohne Handlungsweg lässt den nächsten Schritt offen.
+
+In schmalen Fenstern müssen aktuelles Projekt und Objekt erkennbar bleiben. Werden übergeordnete Links gekürzt oder eingeklappt, diese erreichbar halten und den Zugriff per Tastatur, Vergrößerung und assistiver Technik prüfen. Im Web orientieren sich der benannte Navigationsbereich und die Kennzeichnung der aktuellen Seite am Breadcrumb-Muster des W3C. Native Desktop-Anwendungen verwenden die entsprechenden Vorkehrungen des Toolkits und prüfen sie auf den unterstützten Plattformen. Siehe [Quellenregister](../research/SOURCES.de.md).
+
 ## 4. Informationsskalierbarkeit und Relevanz
 
 Funktionale Komplexität und informationelle Komplexität sind verschieden. Ein einfacher Bildschirm mit tausenden Objekten kann überfordern. Suchfunktionen, Filter, Gruppierung, Sortierung, Favoriten, zuletzt bearbeitete, aktive und archivierte Objekte sowie gespeicherte Ansichten sind mögliche funktionale Anforderungen eines Produktes, keine allgemeine Pflicht. Die Philosophie liefert das übertragbare Ziel: persönliche, zeitliche, fachliche, situative, organisatorische, historische und dringlichkeitsbezogene Relevanz sichtbar machen.
@@ -67,6 +77,22 @@ Beispiel PIMS: fünf ausgewählte Projekte mit umfangreichen Fachdetails oder vi
 | Zusammenfassung/Detail | Große Informationsbestände | Entscheidende Einzelwerte fehlen |
 
 Sichtbare Komponenten reduzieren, ohne bloß Komplexität zu verlagern. In geschlossenen Abschnitten Status und Fehler nach außen signalisieren; bei Bedarf direkt zum betroffenen Feld navigieren. Keyboard-Fokus, Screenreader-Zustand, konsistente Abstände und verständliche Bezeichnungen berücksichtigen. Keine pauschale Kachelzahl, Fensterzahl oder maximale Klickzahl. Klassische Desktop-Muster (TreeView, Statusleiste, Menüs, Kontextmenüs, Docking) gleichberechtigt mit Webmustern betrachten. Die Häufigkeit von Akkordeons im Desktop gegenüber Web ist eine offene empirische Frage.
+
+### Entscheiden, welche Informationen sichtbar bleiben
+
+| Situation | Naheliegendes Muster | Vor der Übernahme prüfen |
+|---|---|---|
+| Häufige Nutzung, kritische Warnung, Abhängigkeit für den nächsten Schritt oder wiederkehrender Vergleich | Relevante Felder oder Zusammenfassung sichtbar halten | Lassen sich dichte Details auslagern, ohne einen handlungsrelevanten Wert zu verdecken? |
+| Selten benötigte, zusammengehörige Details mit verständlicher Bezeichnung und geringem Vergleichsbedarf | Expander oder Akkordeon | Kann ein neuer Anwender sie finden? Falls zwei Abschnitte verglichen werden, können beide offen bleiben? |
+| Gleichrangige, unabhängige Bereiche, die abwechselnd genutzt werden | Registerkarten | Bleiben Position und Entwurf je Registerkarte erhalten und sind wichtige Zustände auch bei inaktiven Karten erkennbar? Eine geteilte Ansicht erwägen, wenn man häufig direkt vergleichen muss. |
+| Details zur jeweils aktuellen Auswahl | Seitenpanel | Bleibt das Zielobjekt bei einem Auswahlwechsel erkennbar? Kann der Anwender das Panel im schmalen Fenster öffnen und verlassen, ohne die Stelle zu verlieren? |
+| Nachrangiger, objektbezogener Befehl | Kontextmenü | Gibt es für wichtige oder wenig bekannte Befehle einen auffindbaren Weg über Menü, Symbolleiste oder einen gleichwertigen Zugang? |
+| Eine Entscheidung ist vor dem Fortfahren erforderlich | Kurzer modaler Dialog | Sind Ziel, Wirkung und Abbruchmöglichkeit klar? Kehrt der Fokus zu einem verlässlichen Bedienelement zurück? |
+| Parallele Prüfung oder längerer Vergleich | Nichtmodaler Dialog oder separates Fenster | Ist das bearbeitete Objekt immer eindeutig? Sind beide Kontexte auf einem Bildschirm nutzbar und ihre Entwürfe ohne stilles Überschreiben wiederherstellbar? |
+
+Beispiel: Selten genutzte Angaben können unter „Lieferdetails“ stehen. Bei einem ungültigen Liefercode „Lieferdetails · 1 Fehler“ anzeigen und aus der Fehlerübersicht einen Sprung anbieten, der den Abschnitt öffnet und das Feld fokussiert. Ein häufig verglichenes Lieferziel sichtbar lassen. Ein zweites Fenster würde Platz gewinnen, aber Fensterwechsel und erneute Orientierung erfordern. Wird ein Bereich geschlossen, während sein Inhalt den Fokus hat, den Fokus zum zugehörigen Bedienelement zurückführen. Aufklappzustand, Fehleransagen, Tastaturbedienung und kleine Fenster prüfen. Für das Webmuster siehe [Quellenregister](../research/SOURCES.de.md).
+
+Einen konkreten Arbeitsvorgang in der bisherigen und geplanten Anordnung vergleichen. Erfassen, welche Angaben übersehen werden, wie die Arbeit nach Unterbrechungen weitergeht und was der Anwender suchen oder im Kopf behalten muss. Aufwand beim ersten Auffinden und bei wiederholter Nutzung zusammen mit dem Platzgewinn betrachten. Der [Screen Design Review](../templates/SCREEN-DESIGN-REVIEW.de.md) und der [Desktop-Expander-Versuchsplan](../research/DESKTOP-EXPANDER-PILOT.de.md) zeigen, wie sich diese Abwägungen prüfen lassen.
 
 ## 6. Mehrschichtige Expertenansichten
 

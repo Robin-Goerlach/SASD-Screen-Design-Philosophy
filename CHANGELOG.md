@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — proposed 0.2 iteration
+
+- Added selection criteria and examples for navigation, orientation, resumption and visibility on demand.
+- Extended the voluntary screen design review and planned an exploratory desktop expander pilot.
+- Reviewed sources on breadcrumbs, expanders and resumption and documented limits to transfer.
+- Updated the backlog and decision register. Results from the planned pilot are pending.
+
 ## 0.1 — repository initialization and bilingual edition (2026-12-18)
 
 - Imported the complete original 18-file Foundation snapshot and preserved the two earlier drafts and dated continuation prompt.

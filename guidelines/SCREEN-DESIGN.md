@@ -45,6 +45,16 @@ Hypothetical PIMS example: `Home › Projects › Project Alpha › Requirements
 
 Interruptions: preserve context, search results, active filters, scroll/cursor position and drafts where necessary. Unsaved state and resumption must remain identifiable across multiple windows. Do not blindly restore stale data; handle conflicts visibly.
 
+### Choose the cue that answers the user's question
+
+- **Use a breadcrumb when** users frequently enter below the top level and a meaningful parent offers a useful route. Derive the path from the domain context, including after a direct link. For an object shared by several projects, label the current relationship explicitly. A small editor with one workspace may only need a title and status.
+- **Restore the actual route when useful.** In the PIMS example, Back from REQ-042 can return to the search query, filters and selected result. Selecting Project Alpha in the breadcrumb opens that project. A direct link may have no in-app history. Offer an explicit route such as “Open project” in that case.
+- **Keep scope and state visible across views.** Give same-named records distinguishable titles, such as “Alpha · REQ-042” and “Beta · REQ-042”. Show “Unsaved changes”, “Saving”, “Saved” or a specific failure/conflict at the affected object. On returning to a filtered list, show the filters and result count. If a changed record is now absent, explain the active restriction and offer a way to reveal it.
+- **Make continuation possible.** After a window or project switch, restore relevant selection, draft, filters and position where practical. If a record changed remotely or access was lost, show which context can be recovered and offer an explicit next action, such as reviewing the conflict. Keep the saved status tied to the actual persisted version.
+- **Show the next action and its scope.** In a linear import, indicate the current step, remaining requirements and available actions. In an open-ended workspace, offer meaningful alternatives such as “Continue editing” or “Review changes”. An action that archives an object should name the project and object and explain the effect before commitment. A bare “Continue” or a badge without a route leaves the next step ambiguous.
+
+On narrow windows, keep the current project and object identifiable. If ancestor links are shortened or collapsed, keep them reachable and check that keyboard focus, magnification and assistive technology still expose the path. On the web, the named navigation landmark and current-page semantics follow W3C's breadcrumb pattern. Native desktop applications should use the equivalent toolkit semantics and verify them on supported platforms. See the [source register](../research/SOURCES.md).
+
 ## 4. Information scalability and relevance
 
 Functional complexity and informational complexity differ. A simple screen with thousands of objects may overwhelm users. Search, filters, grouping, sorting, favorites, recently edited, active and archived objects, and saved views are possible functional requirements of a product, not universal obligations. The philosophy provides a transferable objective: make personal, temporal, domain, situational, organizational, historical and urgency-related relevance visible.
@@ -67,6 +77,22 @@ PIMS example: five selected projects with extensive domain details or many proje
 | Summary/detail | Large information collections | Decisive individual values missing |
 
 Reduce visible components without merely relocating complexity. Signal status and errors outside collapsed sections; navigate directly to affected fields where appropriate. Consider keyboard focus, screen-reader state, consistent spacing and clear labels. No blanket limits on tile counts, windows or clicks. Consider classic desktop patterns (tree view, status bar, menus, context menus, docking) on equal terms with web patterns. The prevalence of accordions on desktop versus web remains an empirical question.
+
+### Choose how much to keep visible
+
+| Situation | First candidate | Check before adopting it |
+|---|---|---|
+| Frequent use, a critical warning, a dependency needed for the next step, or a recurring comparison | Keep the relevant fields or summary visible | Can dense details move without obscuring a value needed for action? |
+| Infrequent, related detail with a clear label and limited cross-checking | Expander or accordion | Can a first-time user find it? If two sections must be compared, can they stay open together? |
+| Independent peer areas used in turn | Tabs | Does each tab preserve position and draft, and show important state when inactive? Use a split view if frequent side-by-side comparison justifies the space. |
+| Details that follow the current selection | Side panel | Is the target object clear after selection changes? In a narrow window, can the user open and leave the panel without losing their place? |
+| Object-specific secondary command | Context menu | Is there a discoverable menu, toolbar or equivalent route if the command is important or unfamiliar? |
+| A decision must be resolved before proceeding | Short modal dialog | Are target, outcome and cancel path clear? Does focus return to a stable control? |
+| Parallel inspection or sustained comparison | Modeless dialog or separate window | Is the edited object always identifiable? Can both contexts remain usable on one screen and recover their drafts without silently overwriting one another? |
+
+Example: a record's rarely used delivery options can sit under “Delivery details”. If a delivery code is invalid, show “Delivery details · 1 error” and offer a route from the error summary that expands the section and focuses the field. Keep a frequently compared delivery destination visible. Putting it in a second window would trade visual space for switching and context recovery. If a section collapses while its contents hold focus, restore focus to the section control. Check expanded state, error announcements, keyboard access and small windows. Consult the [source register](../research/SOURCES.md) for the web pattern.
+
+Compare one real task in the current and proposed layouts. Record which details people miss, how they recover after interruptions, and what they have to search for or remember. Count the cost of initial discovery and repeated use as well as the space gained. The [screen design review](../templates/SCREEN-DESIGN-REVIEW.md) and [desktop expander protocol](../research/DESKTOP-EXPANDER-PILOT.md) give concrete ways to examine these trade-offs.
 
 ## 6. Multi-layered expert views
 
