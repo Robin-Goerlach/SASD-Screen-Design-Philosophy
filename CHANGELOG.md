@@ -6,6 +6,7 @@
 - Added complete English/German parallel editions, bilingual navigation, agent working instructions and a provenance record.
 - Established the independent repository and documented the language convention. All original 74 backlog tasks remain open pending evidence.
 - Kept 0.1 as a working draft; no product modification, normative change or experimental validation.
+- Proposed a bilingual [roadmap](ROADMAP.md) through a possible 1.0, accounting for all 74 original tasks, separate conditional research paths, review criteria and open decisions; no task closed or new version released.
 
 ## 0.1 — Philosophical Foundation (2026-12-16, working draft)
 

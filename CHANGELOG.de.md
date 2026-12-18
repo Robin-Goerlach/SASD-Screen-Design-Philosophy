@@ -6,6 +6,7 @@
 - Vollständige englische/deutsche Parallelfassungen, zweisprachige Navigation, Arbeitsanweisungen für Agenten und Übernahmeprotokoll ergänzt.
 - Eigenständiges Repository etabliert und Sprachkonvention dokumentiert. Alle 74 ursprünglichen Backlog-Aufgaben bleiben bis zum Nachweis offen.
 - 0.1 bleibt Arbeitsfassung; keine Produktänderung, normative Änderung oder experimentelle Validierung.
+- Zweisprachige [Roadmap](ROADMAP.de.md) bis zu einer möglichen 1.0 vorgeschlagen: alle 74 ursprünglichen Aufgaben, separate bedingte Forschungsstränge, Prüfkriterien und offene Entscheidungen berücksichtigt; keine Aufgabe abgeschlossen oder neue Version freigegeben.
 
 ## 0.1 — Philosophical Foundation (2026-12-16, Arbeitsfassung)
 
