@@ -43,3 +43,11 @@ No publication of chat transcripts, personal research data, recordings or specif
 ## Dated status update — 2026-12-18
 
 The repository and bilingual language convention are now established; see [repository initialization](REPOSITORY-INITIALIZATION.md) for D-16–D-18. Earlier statements about the initial language situation are retained as historical context. Future binding status remains open.
+
+## Proposed 0.2 iteration — 2026-12-18
+
+The verified baseline is [main at `3ce8db7`](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/3ce8db7ee9e3708a004e35afddead0fe7522c958) with 23 complete language pairs. Foundation 0.1 already covers orientation and initial component selection, has a short review, and lists study questions and alternative designs. The historical continuation prompt predates repository setup. Its 404 and the pending translation have since been resolved.
+
+- Proposed working decision D-19. Extend the [guidelines](../guidelines/SCREEN-DESIGN.md) and [review](../templates/SCREEN-DESIGN-REVIEW.md) around concrete tasks. The agreed direction in D-07 through D-11 already covers these recommendations. The first [draft protocol](../research/DESKTOP-EXPANDER-PILOT.md) compares an always-open detail section with one that starts collapsed and opens on demand. This keeps functionality and the domain task comparable and makes discovery, resumption and recovery effort observable.
+- The protocol, provisional effort and time cutoffs, a later study with volunteers and potential release as 0.2 are open for review. Assess the transfer of web patterns to native desktop applications in their respective contexts of use.
+- [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) is open. The desktop guidance points to the bilingual Foundation 0.1. The [quality gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) failed on trailing whitespace at `docs/20-profiles/desktop/README.md:30`. The [TaskHost reference check](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) passed. Generator and prompt-package integration remain a separate task.

@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## In Arbeit — Vorschlag für Iteration 0.2
+
+- Auswahlkriterien und Beispiele zu Navigation, Orientierung, Wiederaufnahme und bedarfsgerechter Sichtbarkeit ergänzt.
+- Den freiwilligen Screen Design Review und einen explorativen Versuchsplan zu einem Desktop-Expander ausgearbeitet.
+- Quellen zu Breadcrumbs, Expandern und Wiederaufnahme geprüft und Grenzen der Übertragbarkeit dokumentiert.
+- Backlog und Entscheidungsregister fortgeschrieben. Ergebnisse aus dem geplanten Versuch stehen aus.
+
 ## 0.1 — Repository-Initialisierung und zweisprachige Fassung (2026-12-18)
 
 - Ursprünglichen Foundation-Stand mit 18 Dateien vollständig übernommen und zwei frühere Entwürfe sowie datierten Fortsetzungsprompt bewahrt.

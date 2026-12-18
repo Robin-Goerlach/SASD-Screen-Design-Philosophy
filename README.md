@@ -56,6 +56,6 @@ Start small, use, observe, scientifically question and improve. Research workstr
 
 Distinguish principles, recommendations, hypotheses and open questions. No comprehensive literature or standards review, empirical validation or independent external oversight is claimed. Research involving people is subject to [provisional ethics guidelines](ethics/RESEARCH-ETHICS.md).
 
-### Suggested next iteration
+### Working draft for the proposed 0.2 iteration
 
-Navigation, orientation and component reduction: sharpen the existing guidelines and review, and plan one small exploratory comparison without cameras. Version 0.2 is a proposal, not a scheduled release. The historical continuation prompt is preserved as written on 2026-12-16; use the current repository and import record for updated status.
+The [design guidelines](guidelines/SCREEN-DESIGN.md) and [review](templates/SCREEN-DESIGN-REVIEW.md) cover navigation, orientation and component reduction in more detail. The [protocol](research/DESKTOP-EXPANDER-PILOT.md) compares always-visible and collapsible details in a mock editor. The Foundation is at 0.1. The [decision register](decisions/FOUNDATION-DECISIONS.md) records the rationale and open points.

@@ -153,3 +153,10 @@ Keine der neuen Aufgaben ist durch die bloße Erstellung der Dokumente experimen
 ## 13. Stand der Repository-Initialisierung – 2026-12-18
 
 SDP-040: Repository und vollständige englische/deutsche Dokumentation etabliert. Siehe [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md); verbleibende Verlinkung und Automatisierungsfragen werden getrennt verfolgt, die Aufgabe bleibt offen. Alle ursprünglichen 74 Aufgaben behalten ihre IDs und ihren offenen Status.
+
+## 14. Arbeitsstand zur vorgeschlagenen Iteration 0.2 — 2026-12-18
+
+- SDP-003, SDP-024, SDP-026 und SDP-027: [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) um Auswahlkriterien für Orientierung, Navigation, Wiederaufnahme und Komponentensichtbarkeit ergänzt. Konkrete Produktentscheidungen und Nachweise bleiben offen.
+- SDP-002: [Review](templates/SCREEN-DESIGN-REVIEW.de.md) um einen kurzen Durchgang ab Direkteinstieg und nach Unterbrechung ergänzt. Die Anwendung in einem Produktzyklus steht aus.
+- SDP-004, SDP-005 und SDP-010–012: [Versuchsplan](research/DESKTOP-EXPANDER-PILOT.de.md) für einen einzelnen Desktop-Expander liegt zur Prüfung vor. Als Nächstes folgt der Probedurchlauf mit synthetischen Daten. Akzeptanz nach Gewöhnung (SDP-013) und Expertenansichten (SDP-014) bleiben eigenständige Fragen.
+- SDP-001 bleibt zur gemeinsamen Prüfung offen. Der Stand aller ursprünglichen 74 Aufgaben wird durch diesen Entwurf nicht auf erledigt gesetzt.
