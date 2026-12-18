@@ -1,0 +1,41 @@
+# Entscheidungsübersicht – Foundation 0.1
+
+Stand: 2026-12-16. Diese Übersicht verdichtet die Diskussion vom 14.–16. Dezember 2026; sie ist keine wortgetreue Abschrift. Die Statusangaben unterscheiden ausdrücklich bestätigte Ausrichtung, vorläufige Arbeitsgrundlagen und noch zu prüfende Ideen. Nicht jedes zustimmend aufgenommene Beispiel ist eine verpflichtende Implementierung.
+
+## Gemeinsame Ausrichtung
+
+| ID | Entscheidung | Konsequenz |
+|---|---|---|
+| D-01 | Screen Design Philosophy eigenständig entwickeln | Spätere Standardisierung/Anbindung an Development Standard bleibt offen. |
+| D-02 | Leitmotiv: Komplexität beherrschbar machen, nicht Leistungsfähigkeit reduzieren | Nicht Minimalismus, sondern vermeidbare Gesamtbelastung optimieren. |
+| D-03 | Visuelle Mensch-Maschine-Schnittstelle, Ergonomie, Usability im Zentrum | Kein Corporate-Design-Projekt; Klicks/Mauswege sind nur Teilaspekte. |
+| D-04 | Dashboards sind ausdrücklich erwünscht, wenn sie Orientierung bieten | Nicht mit vollständiger Funktionalität und Datenbeständen überladen; FRITZ!Box als Inspiration, kein zu kopierendes Design. |
+| D-05 | Standard-/Expertenansichten unterstützen | Benutzerkontrolle; mehrere Ebenen und aufgabenspezifische Ausprägungen untersuchen. |
+| D-06 | Software soll dem Denken, Zielen und Arbeitsweisen des Benutzers folgen | Fachkompetenz und Bedienkompetenz unterscheiden; keine uniforme Benutzerannahme. |
+| D-07 | Orientierung umfasst Ort, Arbeit, Zustand und nächste Schritte | Breadcrumbs auch auf dem Desktop als Kandidat, nicht Pflicht. |
+| D-08 | Architektur unterstützt Arbeitsweise | Fensterarchitektur und UI-Zustände früh berücksichtigen; keine unnötigen Plattformkomponenten. |
+| D-09 | Wissenschaftliche Grundlagen systematisch auswerten, aber praktisch beginnen | Forschung parallel; ISO-Normen und aktuelle/ältere Studien kritisch einordnen. |
+| D-10 | Schleifen, Akzeptanz und Komplexitätsverlagerung untersuchen | Keine Lieblingsidee gegen negative Ergebnisse durchsetzen. |
+| D-11 | Konkrete UI-Schwächen beheben oder passende Produktzyklen nutzen | Keine generelle Umbaupflicht, kein künstlicher Druck. PIMS hier nur Beispiel. |
+| D-12 | Umweltanpassung einzeln aktivierbar, deaktivierbar und konfigurierbar | Individuelle Bedürfnisse, manuelle Übersteuerung und Barrierefreiheit berücksichtigen. |
+| D-13 | Eye-Tracking, Farblehre/Umgebungsmessung und selbstverändernde UI getrennt vertiefen | Forschungsfragen in Markdown und TODO sichern; keine Umsetzung in 0.1 erzwingen. |
+| D-14 | Datenschutz und Forschungsethik vorab berücksichtigen | Keine Behauptung unabhängiger externer Kontrolle. SES später einbinden. |
+| D-15 | Klein beginnen, Abschnitt für Abschnitt weiterentwickeln | Die Dokumentation soll schon jetzt Nutzen stiften. |
+
+## Vorläufige Arbeitsgrundlagen und Vorschläge
+
+- 13 Grundsätze P01–P13 als erste Foundation, keine normativen Anforderungen an alle Produkte.
+- Stable Core – Adaptive Workspace als Arbeitshypothese: feste Orientierungspunkte und kontrolliert anpassbare Bereiche.
+- Komponentenreduktion durch Akkordeons, Expander, Panels, Tabs, weitere Fenster und Kontextbefehle; tatsächlicher Vorteil und Akzeptanz offen.
+- Darstellungsstufen Guided, Standard, Advanced, Expert, Diagnostic als Gedankenmodell; keine verbindliche Zahl und keine Berechtigungsstufen.
+- URT (SASD Usability Research Toolkit) als möglicher Werkzeugname; Research Lab/HIL/VIR/HCIL als frühere Namensideen, nicht beschlossen.
+- Kleine Reviews, A/B- oder Mehrvariantenversuche, Quellenregister und Wissensverwaltung zunächst auf Markdown-Basis.
+- Englische Einführung und deutsche ausführliche Arbeitsdokumente; endgültige Sprachstrategie und eventuelle vollständige Übersetzung offen.
+
+## Offene organisatorische Entscheidungen
+
+Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?
+
+## Abgrenzung der Dokumentation
+
+Keine Veröffentlichung von Chatprotokollen, persönlichen Forschungsdaten, Bildaufzeichnungen oder konkreten Produktänderungen. Die Dokumentation enthält die sachlichen Erkenntnisse und offenen Fragen; ein separates vollständiges Chatarchiv wäre ein anderes Artefakt. Forschungsbehauptungen sind nicht als bewiesen zu behandeln, solange ihre Quellen und Übertragbarkeit nicht geprüft sind.
