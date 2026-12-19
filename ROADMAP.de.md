@@ -168,6 +168,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Prüfen, ob Forschungsmethoden selbst Belastung erzeugen oder Verhalten beeinflussen. Unnötige Stressversuche vermeiden; wo möglich kontrollierte synthetische Aufgaben verwenden. Unabhängige Rückmeldung insbesondere bei erhöhten Risiken erwägen.
 - Kleinen wiederholbaren Review und Evidenzmatrix pro ausgewählter Guideline entwickeln. Empfehlung kann vorläufig bleiben, auf Kontext beschränkt, überarbeitet oder verworfen werden. Keine universelle Wirksamkeit aus individuellem Selbsttest oder kleiner explorativer Stichprobe ableiten.
 
+**Arbeitsstand:** [Evidenzregister und VAL-01](research/VALIDATION-EVIDENCE.de.md) verbinden vorhandene Prüfungen mit offenen Hypothesen. Zwei Quellen zur Formularvalidierung mit jeweiligem Zugriffsstand ergänzt. Beide Varianten wurden im Browser durchgespielt. Befunde mit Teilnehmenden stehen aus.
+
 **Ergebnisse:** strukturierte Quellen- und Erkenntniseinträge, Protokolle und anonymisierte/nicht personenbezogene Ergebnisse, Hypothesenstatusübersicht, dokumentierte Grenzen und aktualisierte Empfehlungen. Zunächst kein eigenes Softwaresystem erforderlich.
 
 **Prüfkriterium:** Prüfer können Aussagen auf Quellen oder Experimente zurückführen, Grenzen und Begründung nachvollziehen und widersprechende Befunde erkennen. Ethik und Barrierefreiheit sind integriert; Forschungsleitplanken nicht bis 0.6 aufschieben.

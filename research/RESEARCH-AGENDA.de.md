@@ -29,6 +29,8 @@ Adaptive und selbstlernende Schnittstellen sind für das Science in SASD und mö
 
 Jetzt: Foundation, unmittelbar verwendbarer Review, erste Guidelines. Nächste überschaubare Vertiefung: Orientierung, Navigation und Komponentenreduktion; einen geeigneten Produktzyklus für praktische Beobachtungen wählen. Danach weitere Guidelines und einfache Vergleiche; Architektur und Forschungsergebnisse parallel rückführen. Frühere Vorschläge für 0.2 (Guidelines), 0.3 (Review), 0.4 (Vergleichsuntersuchungen) und spätere Vertiefungen sind keine fixierten Versionsgrenzen. Die früher diskutierte Abfolge bis 1.0 (Architektur, Research Foundation, Validierung, konfigurierbare Workspaces, adaptive UI, Konsolidierung) bleibt eine Themenfolge, nicht ein verbindlicher Plan. Wiederholte Iteration und Korrektur ausdrücklich erlaubt. Kein Pflichtumfang, keine künstlichen Zeitvorgaben.
 
+Das [Evidenzregister zu RM-06](VALIDATION-EVIDENCE.de.md) trennt technische Nachweise und Fragen zur Gebrauchstauglichkeit. VAL-01 beschreibt einen Vergleich zum Zeitpunkt der ersten Fehlermeldung im RM-04-Formular.
+
 ## Wissensverwaltung
 
 Zunächst Markdown mit stabilen IDs, Git-Historie, Quellenregister, Hypothesen, Versuchsprotokollen, Ergebnissen und Entscheidungen. Später bei Bedarf SASD Workbench/Research Notebook oder andere Wissensverwaltung untersuchen. Nicht vorab ein großes System entwickeln. Chatdiskussionen in getrennten Projektchats führen; sachliche Ergebnisse und offene Punkte mit IDs zurückführen. Private Chatarchive und personenbezogene Forschungsdaten nicht in öffentliche Repositories aufnehmen.

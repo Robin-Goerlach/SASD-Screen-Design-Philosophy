@@ -15,6 +15,11 @@
 - Updated the backlog and decision register. Results from the planned pilot are pending.
 - Reconciled the roadmap after both merges and documented the local mock editor’s [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18). Manual browser and screen-reader checks are pending.
 
+## Unreleased — RM-06
+
+- Added the [evidence register and VAL-01 comparison draft](research/VALIDATION-EVIDENCE.md) and two form-validation sources.
+- Added the A/B technical check of the first validation trigger as an HTML example and Playwright check.
+
 ## 0.1 — repository initialization and bilingual edition (2026-12-18)
 
 - Imported the complete original 18-file Foundation snapshot and preserved the two earlier drafts and dated continuation prompt.

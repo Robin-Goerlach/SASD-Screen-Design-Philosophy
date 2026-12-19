@@ -20,6 +20,8 @@ A visually calm interface can shift interaction effort elsewhere. Fewer visible 
 | H-C08 | Resumption cues reduce effort after interruption | Recovery of old contexts confuses users when work has changed |
 | H-C09 | Good defaults and configurable views increase acceptance | Configuration costs or unfamiliar changes counteract benefits |
 
+The [evidence register for selected hypotheses](VALIDATION-EVIDENCE.md) records technical results and open validation questions.
+
 ## First comparison proposal: desktop component reduction
 
 An identical domain task, e.g. enter a record and locate a rarely used detail. Variants: A permanently visible, B expander/accordion, C tabs, D separate window, E contextual panel. Select only two variants for the first study; hold functionality, data, labels, screen size and task constant. Vary order, document prior knowledge, consider learning and fatigue. Also test errors in collapsed areas, keyboard interaction and resumption after a short interruption. Gather user feedback after both variants, not just observer judgment. First research the prevalence of accordions on desktop versus web; technical availability does not prove ergonomic benefit.

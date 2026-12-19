@@ -93,6 +93,8 @@ This document preserves outstanding ideas from the discussion to date. It is not
 - [ ] **RES-006** Integrate the SASD Ethics Standard later. Until then, self-assessment and decision logs; seek independent feedback for higher-risk research where possible. Do not claim independent oversight or legal compliance.
 - [ ] **RES-007** Develop a common format for small A/B experiments, task descriptions, success criteria, measurement limits, acceptance and documented negative results. Label individual tests exploratory.
 
+RM-06 progress (RES-001, RES-002, RES-007): the [evidence register and VAL-01 protocol draft](research/VALIDATION-EVIDENCE.md) are available. Variants A and B have been technically checked. Participant findings are pending.
+
 ## 8. Later organizational decisions
 
 - [ ] **SDP-040** Use an independent repository; confirm storage, long-term language strategy and links to SASD projects. The structure is a proposal; verify GitHub publication status separately.

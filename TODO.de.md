@@ -93,6 +93,8 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 - [ ] **RES-006** SASD Ethics Standard später einbinden. Bis dahin Selbstprüfung und Entscheidungsprotokoll; für risikoreiche Forschung nach Möglichkeit unabhängige Rückmeldung. Keine Behauptung unabhängiger Kontrolle oder rechtlicher Konformität.
 - [ ] **RES-007** Einheitliches Format für kleine A/B-Experimente, Aufgabenstellung, Erfolgskriterien, Messgrenzen, Akzeptanz und dokumentierte Negativergebnisse entwickeln. Einzeltests als explorativ kennzeichnen.
 
+Stand zu RM-06 (RES-001, RES-002, RES-007): [Evidenzregister und Versuchsentwurf VAL-01](research/VALIDATION-EVIDENCE.de.md) liegen vor. Die Varianten A und B sind technisch geprüft. Ergebnisse mit Teilnehmenden stehen aus.
+
 ## 8. Spätere organisatorische Entscheidungen
 
 - [ ] **SDP-040** Eigenständiges Repository nutzen; Ablage, langfristige Sprachstrategie und Verlinkung mit SASD-Projekten bestätigen. Die vorliegende Struktur ist ein Vorschlag; der GitHub-Publikationsstatus ist separat zu prüfen.
