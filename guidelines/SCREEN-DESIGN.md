@@ -125,6 +125,8 @@ Concise tooltips explain purpose, effects, prerequisites or consequences; they d
 
 No corporate-design mandate. Legibility, contrast, hierarchy, sizes, appropriate density, focus indicators and alternative interaction paths support tasks. Consider small laptops, large monitors, touch, desktop and web separately. Motor, cognitive and visual needs may vary; do not limit consideration to red–green color vision deficiencies. Respect operating-system preferences and individual settings. Automatic color schemes and adaptive highlighting are optional, separate research topics; no unexpectedly moving buttons. See [Adaptive Interfaces](../subprojects/ADAPTIVE-INTERFACES.md).
 
+The [RM-07 density example](WORKSPACE-PREFERENCES.md) shows a reversible layout preference that preserves work context.
+
 ## 10. Product development and review
 
 For each substantial UI extension, deliberately justify placement, especially for AI-generated changes. Do not replace existing, effective interaction concepts without reason. Address identified deficits directly and use suitable development cycles. No blanket requirement to adopt new patterns. Examples from PIMS, Workbench, Finance Control, Health Research Notebook, Notes, Mail Workbench and other programs illustrate the discussion, not a definitive visual inventory. Existing README concept views are partly mockups, not verified implementations.

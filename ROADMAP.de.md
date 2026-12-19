@@ -181,6 +181,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Konfigurationskosten, Auffindbarkeit, Erklärbarkeit, Vorschau/Reset, manuelle Übersteuerung und sicheren Fallback betrachten. Versionsmigration und Wiederherstellung vertrauter Anordnung/zugänglicher Standardansicht berücksichtigen.
 - Konventionelles festes Layout, nutzergesteuerten Schnellzugriff und individuell konfigurierte Ansichten vor automatischen Positionsänderungen vergleichen. Mit H-C09 Nutzen gegen Einrichtungsaufwand prüfen.
 
+**Arbeitsstand:** [Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) als Vorschau mit Merken und Reset je Arbeitsbereich im Browser geprüft. Akzeptanz, individuelle Zugänglichkeit und Einrichtungsaufwand bleiben offen.
+
 **Ergebnisse:** Konfigurationsmodell und Interaktionsempfehlungen, Testfälle zu Wiederherstellung/Kompatibilität, ein begrenzter Vergleich oder Entscheidung gegen unnötige Konfiguration. Keine Pflicht-Workspace-Plattform.
 
 **Prüfkriterium:** Standard ohne Einrichtung nutzbar; Einstellungen nachvollziehbar, veränderbar und rücksetzbar; Zugang und sicherheitskritische Funktionen erhalten. Ein Ergebnis gegen Konfiguration ist legitim.

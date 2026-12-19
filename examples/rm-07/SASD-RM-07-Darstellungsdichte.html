@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-07 · Darstellungsdichte</title>
+  <style>
+    :root { font: 1rem/1.5 system-ui, sans-serif; color: #162936; background: #edf2f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 44rem; margin: auto; padding: 1rem; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; overflow-wrap: anywhere; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    p { margin: .25rem 0 .75rem; }
+    .card { padding: clamp(.85rem, 3vw, 1.35rem); border: 1px solid #bacbd5; border-radius: .6rem; background: white; }
+    .row { display: flex; flex-wrap: wrap; gap: .55rem; margin: .7rem 0; }
+    button, select, textarea { font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .35rem .65rem; background: white; }
+    button { cursor: pointer; font-weight: 650; }
+    .primary { color: white; background: #143f55; }
+    :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
+    label { display: block; font-weight: 650; }
+    select { max-width: 100%; }
+    textarea { display: block; width: 100%; margin: .3rem 0 .65rem; resize: vertical; }
+    .records { list-style: none; padding: 0; margin: .6rem 0; }
+    .records li { padding: .75rem 0; border-top: 1px solid #bacbd5; }
+    .compact .records li { padding-block: .3rem; }
+    .preferences { margin-top: .9rem; }
+    .hint { color: #435969; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Auftragsübersicht</h1>
+    <label for="workspace">Arbeitsbereich</label>
+    <select id="workspace">
+      <option value="inspection">Prüfung</option>
+      <option value="maintenance">Wartung</option>
+    </select>
+    <section class="card preferences" aria-labelledby="prefs-title">
+      <h2 id="prefs-title">Darstellungsdichte</h2>
+      <p class="hint">Die Vorschau ändert Abstände in der Liste. Für den nächsten Aufruf wird sie erst durch „Dichte merken“ übernommen.</p>
+      <label for="density">Dichte für diesen Arbeitsbereich</label>
+      <select id="density">
+        <option value="standard">Standard</option>
+        <option value="compact">Kompakt</option>
+      </select>
+      <div class="row">
+        <button id="remember" type="button">Dichte merken</button>
+        <button id="reset" type="button">Standard wiederherstellen</button>
+      </div>
+      <p id="preference-status" role="status"></p>
+    </section>
+    <section class="card" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Prüfauftrag P-101</h2>
+      <p id="context" class="hint">Arbeitsbereich Prüfung · Filter: Aktiv</p>
+      <ul class="records" id="records"></ul>
+      <label for="note">Entwurfsnotiz für diesen Auftrag</label>
+      <textarea id="note" rows="3"></textarea>
+      <button id="review" class="primary" type="button">Auftrag zur Prüfung markieren</button>
+      <p id="work-status" role="status"></p>
+    </section>
+  </main>
+  <script>
+    "use strict";
+    const byId = (id) => document.getElementById(id);
+    const workspace = byId("workspace");
+    const density = byId("density");
+    const note = byId("note");
+    const workspaces = {
+      inspection: { name: "Prüfung", title: "Prüfauftrag P-101", filter: "Aktiv",
+        entries: ["Dichtung prüfen", "Ventil prüfen", "Prüfprotokoll ergänzen"], draft: "", marked: false },
+      maintenance: { name: "Wartung", title: "Wartungsauftrag W-202", filter: "Diese Woche",
+        entries: ["Ersatzteil bestellen", "Termin abstimmen", "Wartungsbericht ergänzen"], draft: "", marked: false }
+    };
+    const storageKey = (id) => "SASD-RM-07:density:" + id;
+    const current = () => workspaces[workspace.value];
+    const validDensity = (value) => value === "standard" || value === "compact";
+
+    function readPreference(id) {
+      try {
+        const raw = localStorage.getItem(storageKey(id));
+        if (raw === null) return { density: "standard", message: "Standard ist die Ausgangsansicht." };
+        const value = JSON.parse(raw);
+        if (value?.version === 2 && validDensity(value.density)) {
+          return { density: value.density, message: "Gemerkte Dichte geladen." };
+        }
+        if (value?.version === 1 && typeof value.compact === "boolean") {
+          return { density: value.compact ? "compact" : "standard", message: "Ältere Dichteinstellung übernommen." };
+        }
+      } catch {
+        return { density: "standard", message: "Einstellung nicht lesbar. Standardansicht geöffnet." };
+      }
+      return { density: "standard", message: "Einstellungsformat unbekannt. Standardansicht geöffnet." };
+    }
+
+    function showDensity(message) {
+      density.value = current().density;
+      byId("work").classList.toggle("compact", current().density === "compact");
+      byId("preference-status").textContent = message;
+    }
+
+    function renderWorkspace() {
+      const context = current();
+      byId("work-title").textContent = context.title;
+      byId("context").textContent = `Arbeitsbereich ${context.name} · Filter: ${context.filter}`;
+      const rows = context.entries.map((entry) => {
+        const row = document.createElement("li");
+        row.textContent = entry;
+        return row;
+      });
+      byId("records").replaceChildren(...rows);
+      note.value = context.draft;
+      byId("work-status").textContent = context.marked ? "Auftrag ist zur Prüfung markiert." : "";
+      showDensity(context.message);
+    }
+
+    for (const [id, context] of Object.entries(workspaces)) Object.assign(context, readPreference(id));
+    workspace.addEventListener("change", renderWorkspace);
+    note.addEventListener("input", () => { current().draft = note.value; });
+    density.addEventListener("change", () => {
+      current().density = density.value;
+      current().message = "Vorschau aktiv. Dichte noch nicht gemerkt.";
+      showDensity(current().message);
+    });
+    byId("remember").addEventListener("click", () => {
+      try {
+        localStorage.setItem(storageKey(workspace.value), JSON.stringify({ version: 2, density: current().density }));
+        current().message = "Dichte für diesen Arbeitsbereich gemerkt.";
+      } catch {
+        current().message = "Dichte konnte nicht gemerkt werden. Die Vorschau bleibt aktiv.";
+      }
+      showDensity(current().message);
+    });
+    byId("reset").addEventListener("click", () => {
+      current().density = "standard";
+      try {
+        localStorage.removeItem(storageKey(workspace.value));
+        current().message = "Standard wiederhergestellt. Gemerkte Dichte entfernt.";
+      } catch {
+        current().message = "Standard angezeigt. Gemerkte Dichte konnte nicht entfernt werden.";
+      }
+      showDensity(current().message);
+    });
+    byId("review").addEventListener("click", () => {
+      current().marked = true;
+      byId("work-status").textContent = "Auftrag ist zur Prüfung markiert.";
+    });
+    renderWorkspace();
+  </script>
+</body>
+</html>

@@ -30,3 +30,7 @@
 - Offene Fragen in einem Backlog mit stabilen Kennungen und gesonderten Forschungsbriefen gesichert.
 - Überlegungen zur Präsentationsarchitektur, vorläufige Ethikleitlinien, Quellenregister und leichtgewichtige Review- und Experimentvorlagen ergänzt.
 - Mit dieser Dokumentationsgrundlage sind keine Produktänderungen, externe Validierung, Zertifizierung oder Implementierung eines Forschungswerkzeugs verbunden.
+
+## In Arbeit — RM-07
+
+- [Optionale Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) mit getrennten Einstellungen, Vorschau, Reset und Versionswechsel im Browser geprüft.
