@@ -125,6 +125,8 @@ Prägnante Tooltips erläutern Zweck, Wirkung, Voraussetzungen oder Konsequenzen
 
 Kein Corporate-Design-Zwang. Lesbarkeit, Kontrast, Hierarchie, Größen, angemessene Dichte, Fokusindikatoren und alternative Bedienwege unterstützen Aufgaben. Kleine Notebooks, große Monitore, Touch, Desktop und Web gesondert betrachten. Motorische, kognitive und visuelle Bedürfnisse können sich unterscheiden; nicht auf Rot-Grün-Sehschwäche beschränken. Betriebssystempräferenzen und individuelle Einstellungen respektieren. Automatisches Farbschema und adaptive Hervorhebung sind optional und separat zu erforschen; keine überraschend wandernden Schaltflächen. Siehe [Adaptive Interfaces](../subprojects/ADAPTIVE-INTERFACES.de.md).
 
+Das [RM-07-Beispiel zur Darstellungsdichte](WORKSPACE-PREFERENCES.de.md) zeigt eine umkehrbare Darstellungspräferenz bei unverändertem Arbeitskontext.
+
 ## 10. Produktentwicklung und Review
 
 Bei jeder wesentlichen UI-Erweiterung die Platzierung bewusst begründen, insbesondere bei KI-generierten Änderungen. Bestehende, gut funktionierende Bedienkonzepte nicht grundlos ersetzen. Erkannte Defizite gezielt beheben, passende Entwicklungszyklen nutzen. Keine pauschale Pflicht zur Umstellung auf neue Muster. Beispiele aus PIMS, Workbench, Finance Control, Health Research Notebook, Notes, Mail Workbench und anderen Programmen dienen der Diskussion, nicht als abschließende visuelle Bestandsaufnahme. Die bisherigen README-Konzeptansichten sind teilweise Mockups, nicht verifizierte Implementierungen.

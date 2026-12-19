@@ -181,6 +181,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Explore configuration costs, discoverability, user explanation, preview/reset, manual override and safe fallback. Consider version migration and restoration of a familiar layout/accessible default.
 - Compare conventional fixed layout, user-managed quick access and customized views before considering automatic movement. Use H-C09 to assess benefits versus setup effort.
 
+**Progress:** Browser checks cover [workspace density](guidelines/WORKSPACE-PREFERENCES.md) preview, remembering and reset. Acceptance, individual accessibility and setup effort remain open.
+
 **Outputs:** configuration model and interaction guidance, restoration/compatibility test cases, one scoped comparison or decision against unnecessary configuration. No workspace platform mandated.
 
 **Review criterion:** default usable without setup; users can reliably understand, alter and revert settings; accessibility and safety-critical access remain preserved. A result against configuration is legitimate.

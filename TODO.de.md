@@ -71,6 +71,8 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 - [ ] **AUI-007** Benutzergesteuerte Anpassung, kontextabhängige Regeln, lernende Vorschläge und automatische Änderungen unterscheiden. Selbstlernende Verfahren als eigenständige Forschung behandeln.
 - [ ] **AUI-008** Vorschläge erklärbar, ablehnbar, widerrufbar und abschaltbar gestalten; seltene wichtige Funktionen niemals aufgrund ihrer Nutzungshäufigkeit automatisch entfernen. Datenschutz für lokale Nutzungsmodelle untersuchen.
 
+Stand zu RM-07 (AUI-001, AUI-004, AUI-010): [Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) mit expliziter Übernahme und Rückkehr zu Standard technisch geprüft. Produkttransfer und Akzeptanzprüfung sind offen.
+
 ## 6. Weitere eigenständige Vertiefungen
 
 - [ ] **SDP-020** Unterstützende Eingabevalidierung: Zeitpunkt der Fehleranzeige, neutrale Pflichtfelder, positive Bestätigung, verständliche Korrekturhinweise; Farbe nicht als einziges Signal.

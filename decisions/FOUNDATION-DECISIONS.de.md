@@ -44,6 +44,8 @@ D-21, Arbeitsstand. Die fünf Fälle wurden in einem lokalen Browserprototyp tec
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?
 
+Vorgeschlagene Arbeitsentscheidung D-27 (RM-07). [Darstellungsdichte](../guidelines/WORKSPACE-PREFERENCES.de.md) ist eine ausdrückliche Präferenz je Arbeitsbereich mit nutzbarem Standard, Vorschau und Reset. Die technische Prüfung belegt den Ablauf. Ob die Einstellung ihren Aufwand rechtfertigt, bleibt offen.
+
 ## Abgrenzung der Dokumentation
 
 Keine Veröffentlichung von Chatprotokollen, persönlichen Forschungsdaten, Bildaufzeichnungen oder konkreten Produktänderungen. Die Dokumentation enthält die sachlichen Erkenntnisse und offenen Fragen; ein separates vollständiges Chatarchiv wäre ein anderes Artefakt. Forschungsbehauptungen sind nicht als bewiesen zu behandeln, solange ihre Quellen und Übertragbarkeit nicht geprüft sind.

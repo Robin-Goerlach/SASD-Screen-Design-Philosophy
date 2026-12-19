@@ -44,6 +44,8 @@ D-21, progress. The five cases passed in a local browser prototype. The [observa
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?
 
+Proposed working decision D-27 (RM-07). [Workspace density](../guidelines/WORKSPACE-PREFERENCES.md) is a deliberate per-workspace preference with a usable default, preview and reset. The technical check verifies behavior. Whether the setting justifies its setup cost remains open.
+
 ## Documentation boundaries
 
 No publication of chat transcripts, personal research data, recordings or specific product changes. Documentation contains substantive insights and open questions; a separate complete chat archive would be a different artifact. Research claims must not be treated as proven until sources and transferability have been examined.

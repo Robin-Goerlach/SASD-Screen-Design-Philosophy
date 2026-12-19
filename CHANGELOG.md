@@ -30,3 +30,7 @@
 - Preserved open questions in a stable-ID backlog and separate research briefs.
 - Added presentation architecture considerations, provisional ethics guidelines, a source register, and lightweight review and experiment templates.
 - No product changes, external validation, certification, or research-tool implementation are implied by this documentation baseline.
+
+## Unreleased — RM-07
+
+- Added and browser-tested [optional workspace density](guidelines/WORKSPACE-PREFERENCES.md) with independent preferences, preview, reset and migration.
