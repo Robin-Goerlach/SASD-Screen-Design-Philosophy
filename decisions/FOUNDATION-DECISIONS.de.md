@@ -40,6 +40,12 @@ Vorgeschlagene Arbeitsentscheidung D-21 (RM-03). [Aufgabenbezogene Ansichten](..
 
 D-21, Arbeitsstand. Die fünf Fälle wurden in einem lokalen Browserprototyp technisch bestätigt. Die [Ergebnisse](../guidelines/TASK-VIEWS.de.md#technischer-probelauf--2026-12-18) stützen die Nachvollziehbarkeit der Zustandswechsel in diesem Modell. Der praktische Nutzen der benannten Ansicht und die Prüfung gesprochener Screenreader-Ansagen bleiben offen.
 
+Vorgeschlagene Arbeitsentscheidung D-22 (RM-04). [Im Musterformular](../guidelines/INPUT-VALIDATION.de.md) beginnt die Fehlerprüfung beim Speicherversuch und aktualisiert danach bereits beanstandete Felder. Ein Vergleich mit früherer Rückmeldung ist offen.
+
+Vorgeschlagene Arbeitsentscheidung D-23 (RM-04). [Die Eingabehilfe](../guidelines/INPUT-VALIDATION.de.md) hält Pflichtangaben beim Feld sichtbar und benennt die Herkunft eines optionalen Vorschlags. Übernehmen oder Ersetzen setzt einen ausdrücklichen Befehl voraus. Der Browserdurchlauf bestätigt den Ablauf im Musterformular. Der Nutzen in echten Arbeitsvorgängen bleibt offen.
+
+Vorgeschlagene Arbeitsentscheidung D-24 (RM-04). [Der alternative Speichern-Befehl](../guidelines/INPUT-VALIDATION.de.md) bleibt auf das Formular beschränkt und nutzt denselben Submit-Vorgang wie die sichtbare Schaltfläche. Die Wahl der Tastenkombination ist im Prototyp geprüft. Konflikte auf Zielplattformen bleiben zu prüfen.
+
 ## Offene organisatorische Entscheidungen
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?

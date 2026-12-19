@@ -161,3 +161,7 @@ RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOAR
 - SDP-002: the [review](templates/SCREEN-DESIGN-REVIEW.md) includes a short walkthrough from direct entry and after interruption. Application in a product cycle is pending.
 - SDP-004, SDP-005 and SDP-010–012: the [protocol](research/DESKTOP-EXPANDER-PILOT.md) for a single desktop expander is ready for review. The [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) with synthetic data is documented. Manual browser, keyboard and screen-reader checks are pending. Acceptance after habituation (SDP-013) and expert views (SDP-014) remain separate questions.
 - SDP-001 remains open for joint review. The original 74 tasks retain their open status.
+
+## RM-04 progress — 2026-12-19
+
+SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked in the browser prototype. Spoken screen-reader feedback and workload comparison remain open. For SDP-021 and SDP-022, the mock form exercises keyboard-accessible help with a visible template source and explicit adoption. For SDP-023, the save button and form-scoped shortcut were checked. Other command paths, learnability and real shortcut conflicts remain open.

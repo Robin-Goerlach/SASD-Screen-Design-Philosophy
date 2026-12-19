@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-04
+
+- [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung für Fehlersprung, Entwurfserhalt und Speicherstatus ergänzt.
+- Tastaturzugängliche Zusatzhilfe und einen ausdrücklich übernehmbaren Vorlagenwert ergänzt und im Browser geprüft.
+- Sichtbare Speichern-Schaltfläche und formularbezogenes Tastaturkürzel mit gemeinsamer Validierung geprüft.
+
 ## In Arbeit — Vorbereitung zu RM-03
 
 - [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.
