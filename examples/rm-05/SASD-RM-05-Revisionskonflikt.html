@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-05 · Revisionskonflikt</title>
+  <style>
+    :root { font: 1rem/1.5 system-ui, sans-serif; color: #162936; background: #edf2f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 42rem; margin: auto; padding: 1rem; }
+    section, details, form { min-width: 0; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    p { margin: .25rem 0 .75rem; overflow-wrap: anywhere; }
+    .card { padding: clamp(.85rem, 3vw, 1.35rem); border: 1px solid #bacbd5; border-radius: .6rem; background: white; }
+    label { display: block; font-weight: 650; }
+    textarea, button { font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .35rem .65rem; background: white; }
+    textarea { display: block; width: 100%; margin: .3rem 0 .65rem; resize: vertical; }
+    button, summary { cursor: pointer; font-weight: 650; }
+    button[type="submit"] { background: #143f55; border-color: #143f55; color: white; }
+    :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
+    #conflict { border-left: .25rem solid #a34a15; padding: .55rem .7rem; margin: .85rem 0; }
+    .comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; }
+    .comparison p { white-space: pre-wrap; }
+    details { margin-top: .85rem; }
+    details button { margin-top: .45rem; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="title">
+      <h1 id="title">Prüfauftrag A</h1>
+      <p id="revisions"></p>
+      <section id="recovery" aria-labelledby="recovery-title" hidden>
+        <h2 id="recovery-title">Gesicherter Entwurf verfügbar</h2>
+        <p id="recovery-info"></p>
+        <button type="button" id="resume-draft">Entwurf wiederaufnehmen</button>
+        <button type="button" id="discard-draft">Sicherung verwerfen</button>
+      </section>
+      <form>
+        <label for="draft">Notiz im Entwurf</label>
+        <textarea id="draft" rows="4">Dichtung prüfen.</textarea>
+        <button type="submit" id="save">Prüfauftrag speichern</button>
+        <button type="button" id="checkpoint" aria-describedby="checkpoint-hint">Entwurf für Neustart sichern</button>
+        <p id="checkpoint-hint">Die Sicherung enthält den Stand beim Klick. Spätere Änderungen erneut sichern.</p>
+        <p id="status" role="status">Bereit zur Bearbeitung.</p>
+      </form>
+      <section id="conflict" aria-labelledby="conflict-title" hidden>
+        <h2 id="conflict-title" tabindex="-1">Speichern wegen Revisionskonflikt blockiert</h2>
+        <p id="conflict-message">Vergleiche die Fassungen und ergänze den Entwurf bei Bedarf.</p>
+        <div class="comparison">
+          <div><h2>Ausgangsfassung</h2><p id="original"></p></div>
+          <div><h2>Gespeicherte Fassung</h2><p id="latest"></p></div>
+        </div>
+        <p>Der Abgleich erhält deinen Entwurf. Beim anschließenden Speichern wird dessen Text übernommen.</p>
+        <button type="button" id="reconcile">Abgleich bestätigen</button>
+      </section>
+    </section>
+    <details class="card">
+      <summary>Prüfsteuerung</summary>
+      <button type="button" id="other-save">Speicherung in anderer Sitzung simulieren</button>
+    </details>
+  </main>
+  <script>
+    "use strict";
+    const byId = (id) => document.getElementById(id);
+    const draft = byId("draft");
+    const status = byId("status");
+    const storageKey = "SASD-RM-05:Pruefauftrag-A";
+    let stored = { revision: 7, note: draft.value };
+    let checkpoint = null;
+    let pending = false;
+    let storageProblem = false;
+
+    function validRevision(value) {
+      return !!value && Number.isSafeInteger(value.revision) && value.revision >= 7 && typeof value.note === "string";
+    }
+
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw !== null) {
+        const data = JSON.parse(raw);
+        if (data?.version === 1 && data.recordId === "A" && validRevision(data.stored)) {
+          stored = data.stored;
+          if (data.checkpoint && validRevision(data.checkpoint.basis) &&
+              data.checkpoint.basis.revision <= stored.revision && typeof data.checkpoint.note === "string") {
+            checkpoint = data.checkpoint;
+            pending = true;
+          }
+        }
+      }
+    } catch {
+      storageProblem = true;
+    }
+
+    draft.value = stored.note;
+    let basis = stored;
+
+    function persist(nextStored, nextCheckpoint) {
+      try {
+        localStorage.setItem(storageKey, JSON.stringify({
+          version: 1, recordId: "A", stored: nextStored, checkpoint: nextCheckpoint
+        }));
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function showRecovery() {
+      byId("recovery").hidden = !pending;
+      draft.readOnly = pending;
+      byId("save").disabled = pending;
+      byId("checkpoint").disabled = pending;
+      if (pending) {
+        byId("recovery-info").textContent =
+          `Sicherung auf Revision ${checkpoint.basis.revision} · gespeichert: Revision ${stored.revision}.`;
+      }
+    }
+    let compared;
+    const externalNotes = [
+      "Dichtung prüfen. Ersatzteil bestellt.",
+      "Dichtung prüfen. Ersatzteil bestellt. Lieferung bestätigt."
+    ];
+
+    function showRevisions() {
+      byId("revisions").textContent = `Entwurf auf Revision ${basis.revision} · gespeichert: Revision ${stored.revision}`;
+    }
+
+    function showConflict(message) {
+      compared = stored;
+      byId("conflict").hidden = false;
+      byId("conflict-message").textContent = message;
+      byId("original").textContent = `Revision ${basis.revision}\n${basis.note}`;
+      byId("latest").textContent = `Revision ${compared.revision}\n${compared.note}`;
+      status.textContent = "Entwurf noch nicht gespeichert.";
+      byId("conflict-title").focus();
+    }
+
+    draft.addEventListener("input", () => {
+      if (status.textContent !== "Ungespeicherte Eingaben.") status.textContent = "Ungespeicherte Eingaben.";
+    });
+
+    byId("other-save").addEventListener("click", () => {
+      const note = externalNotes[stored.revision - 7] ?? stored.note + " Neue Rückmeldung.";
+      stored = { revision: stored.revision + 1, note };
+      showRevisions();
+      const durable = persist(stored, checkpoint);
+      showRecovery();
+      status.textContent = `Andere Sitzung hat Revision ${stored.revision} gespeichert.` +
+        (durable ? "" : " Die lokale Sicherung konnte nicht aktualisiert werden.");
+    });
+
+    document.querySelector("form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (pending) return;
+      if (stored.revision !== basis.revision) {
+        showConflict("Vergleiche die Fassungen und ergänze den Entwurf bei Bedarf.");
+        return;
+      }
+      stored = { revision: stored.revision + 1, note: draft.value };
+      basis = stored;
+      compared = undefined;
+      byId("conflict").hidden = true;
+      showRevisions();
+      const durable = persist(stored, null);
+      checkpoint = null;
+      status.textContent = `Entwurf als Revision ${stored.revision} gespeichert.` +
+        (durable ? "" : " Nur in dieser Sitzung. Die lokale Sicherung konnte nicht aktualisiert werden.");
+    });
+
+    byId("reconcile").addEventListener("click", () => {
+      if (!compared) return;
+      if (compared.revision !== stored.revision) {
+        showConflict("Die gespeicherte Fassung hat sich erneut geändert. Vergleiche die neue Revision.");
+        return;
+      }
+      basis = compared;
+      compared = undefined;
+      byId("conflict").hidden = true;
+      showRevisions();
+      status.textContent = "Abgleich bestätigt. Der Entwurf ist noch ungespeichert.";
+      draft.focus();
+    });
+
+    byId("checkpoint").addEventListener("click", () => {
+      const next = { basis, note: draft.value };
+      if (!persist(stored, next)) {
+        status.textContent = "Die Sicherung für den Neustart ist fehlgeschlagen.";
+        return;
+      }
+      checkpoint = next;
+      status.textContent = "Entwurf für Neustart gesichert. Der Prüfauftrag bleibt ungespeichert.";
+    });
+
+    byId("resume-draft").addEventListener("click", () => {
+      basis = checkpoint.basis;
+      draft.value = checkpoint.note;
+      pending = false;
+      showRecovery();
+      showRevisions();
+      if (basis.revision !== stored.revision) {
+        showConflict("Seit der Sicherung wurde eine neuere Fassung gespeichert. Vergleiche beide Fassungen.");
+      } else {
+        status.textContent = "Entwurf wiederaufgenommen. Der Prüfauftrag bleibt ungespeichert.";
+        draft.focus();
+      }
+    });
+
+    byId("discard-draft").addEventListener("click", () => {
+      if (!persist(stored, null)) {
+        status.textContent = "Die lokale Sicherung konnte nicht verworfen werden.";
+        return;
+      }
+      checkpoint = null;
+      pending = false;
+      showRecovery();
+      draft.value = stored.note;
+      basis = stored;
+      showRevisions();
+      status.textContent = "Sicherung verworfen. Die gespeicherte Fassung bleibt erhalten.";
+      draft.focus();
+    });
+
+    showRevisions();
+    showRecovery();
+    if (storageProblem) status.textContent = "Lokale Sicherung konnte nicht gelesen werden.";
+  </script>
+</body>
+</html>

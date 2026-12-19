@@ -156,6 +156,10 @@ SDP-040: Repository und vollständige englische/deutsche Dokumentation etabliert
 
 Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) und die Soll-Ergebnisse für den synthetischen Prüffall liegen vor. Für SDP-014 und SDP-031 beschreibt die [Gestaltungshilfe zu Aufgabenansichten](guidelines/TASK-VIEWS.de.md) Zustands-, Zugriffs- und Fokusprüfungen. Die fünf Fälle zu Aufgabenansichten bestanden im Browserprototyp. Die [sechs Schritte zu Dashboard und Filtern](guidelines/DASHBOARD-SCOPE.de.md#technischer-probelauf--2026-12-18) bestanden ebenfalls im Browserprototyp. Prüfungen der Gebrauchstauglichkeit und des Produkttransfers bleiben offen.
 
+## Stand zu RM-05
+
+SDP-026: [Entwurf und Rückkehrkontext](architecture/WORK-CONTINUITY.de.md) sind konkretisiert. Wiederholte Revisionskonflikte und der getrennte Abgleich wurden im Browserprototyp geprüft. Die Wiederaufnahme nach Browserneustart wurde ebenfalls geprüft. Sieben Fälle zur Fensterwiederherstellung sind in der Simulation geprüft. Berechtigungen und nativer Fensterlebenszyklus bleiben offen.
+
 ## 14. Arbeitsstand zur vorgeschlagenen Iteration 0.2 — 2026-12-18
 
 - SDP-003, SDP-024, SDP-026 und SDP-027: [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) um Auswahlkriterien für Orientierung, Navigation, Wiederaufnahme und Komponentensichtbarkeit ergänzt. Konkrete Produktentscheidungen und Nachweise bleiben offen.

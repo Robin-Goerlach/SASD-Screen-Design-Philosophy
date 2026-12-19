@@ -50,6 +50,18 @@ Every active document has a complete English and German version. Both are mainta
 | Historical continuation prompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
 | Earlier drafts (historical only) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
 
+## HTML mock interfaces
+
+Download the examples as HTML files and open them locally in a browser.
+
+- [Navigation and expander mock editor](examples/rm-02/SASD-RM-02-Mustereditor.html)
+- [Dashboard, filters and archive](examples/rm-03/SASD-RM-03-Dashboard.html)
+- [Task-specific views](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
+
+- [Revision conflict and draft continuity](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
+- [Window recovery after a monitor change](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
+
 ## Working model
 
 Start small, use, observe, scientifically question and improve. Research workstreams are explored in separate project conversations and findings returned to this repository through stable task IDs. Order and extent remain flexible. Findings may inform the [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) and [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit); any later binding status is decided only after sufficient maturity. The informative desktop adoption proposal is tracked in [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8).

@@ -43,6 +43,8 @@ Weitere Prüfpunkte: Ressourcen und Event-Abonnements beim Schließen freigeben,
 
 P1 einfaches Werkzeug; P2 Hauptfenster mit Ansichten und Dialogen; P3 mehrere Arbeitsbereiche/Tabs; P4 Mehrfenster- und Workspace-Management; P5 konfigurierbare erweiterbare Arbeitsumgebung. Dieses Modell ist eine Diskussionshilfe, keine Reife- oder Qualitätsrangfolge. Ein Taschenrechner benötigt keine allgemeine Workspace-Plattform. Bei komplexen Research- oder Engineering-Tools können unabhängige Kontexte sinnvoll sein.
 
+[Entwurfserhalt beim Ansichtswechsel](WORK-CONTINUITY.de.md) konkretisiert die Zuständigkeit für Arbeitskontext, Entwurf und Revisionskonflikte.
+
 ## 5. Offene Forschungsfragen
 
 Wie spät kann die Host-Entscheidung (eingebettete View, Tab, Fenster) getroffen werden? Welche Interaktionskosten entstehen bei Multi Window? Welcher technische Aufwand ist gerechtfertigt? Welche Informationen müssen in jedem Fenster stabil bleiben? Welche Muster lassen sich plattformübergreifend übertragen, welche nicht? Wie beeinflussen Darstellungsmodi, Konfiguration und Adaptivität die Testbarkeit? Wie lassen sich Architekturänderungen mit vorhandenen Produktzyklen verbinden?
