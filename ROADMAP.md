@@ -168,6 +168,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Review whether the research methods themselves introduce burden or affect behavior. Avoid unnecessary stress tests; use controlled synthetic tasks where possible. Consider independent feedback, particularly for heightened risks.
 - Develop a small repeatable review and evidence matrix per selected guideline. A recommendation may remain provisional, be restricted to a context, revised or rejected. No claim of universally effective design from an individual self-test or small exploratory sample.
 
+**Progress:** The [evidence register and VAL-01](research/VALIDATION-EVIDENCE.md) link existing checks to open hypotheses. Two form-validation sources include their access status. Both variants passed the browser dry run. Participant findings are pending.
+
 **Outputs:** structured source and findings records, protocols and anonymized/non-personal results, hypothesis status register, documented limitations and guidance updates. Initially no dedicated software system required.
 
 **Review criterion:** a reviewer can trace an assertion to its source or experiment, understand its limitations and reasoning, and identify contradictory findings. Ethics and accessibility are integrated; do not postpone research safeguards until 0.6.

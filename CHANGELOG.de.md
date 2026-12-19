@@ -15,6 +15,11 @@
 - Backlog und Entscheidungsregister fortgeschrieben. Ergebnisse aus dem geplanten Versuch stehen aus.
 - Roadmap nach beiden Merges abgeglichen und [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) für den lokalen Mustereditor dokumentiert. Manuelle Browser- und Screenreader-Prüfung steht aus.
 
+## In Arbeit — RM-06
+
+- [Evidenzregister und Vergleichsentwurf VAL-01](research/VALIDATION-EVIDENCE.de.md) sowie zwei Quellen zur Formularvalidierung ergänzt.
+- Den A/B-Probelauf zur ersten Fehlermeldung als HTML-Beispiel und Playwright-Prüfung ergänzt.
+
 ## 0.1 — Repository-Initialisierung und zweisprachige Fassung (2026-12-18)
 
 - Ursprünglichen Foundation-Stand mit 18 Dateien vollständig übernommen und zwei frühere Entwürfe sowie datierten Fortsetzungsprompt bewahrt.
