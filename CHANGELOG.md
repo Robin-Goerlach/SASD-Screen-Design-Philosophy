@@ -12,6 +12,7 @@
 - Added [draft continuity across views](architecture/WORK-CONTINUITY.md) with review cases for record switches, revision conflicts, filters and restart.
 - Tested revision conflicts, repeated concurrent changes and explicit reconciliation in a [mock interface](examples/rm-05/SASD-RM-05-Revisionskonflikt.html).
 - Tested explicit draft checkpoints and recovery after restarting the browser.
+- Simulated and tested seven window recovery scenarios after monitor or layout changes.
 - Added the exact documented RM-02 mock editor to the repository.
 
 ## Unreleased — proposed 0.2 iteration

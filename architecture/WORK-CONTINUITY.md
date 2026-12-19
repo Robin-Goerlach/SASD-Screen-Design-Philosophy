@@ -49,3 +49,16 @@ Revisions simulate a conditional write. Concurrent access to a real service and 
 The [Playwright check](../examples/rm-05/check-draft-recovery.cjs) closed Chromium and reopened it using the same temporary profile. At 1,100 and 320 CSS pixels it checked resumption, stale base revision, discard, restart after save, foreign record identity and unavailable browser storage. To reproduce, run `node examples/rm-05/check-draft-recovery.cjs` from the repository with Playwright and Chromium installed. The test uses a fixed intercepted address without network access.
 
 The prototype uses fictional data and checks record identity. Login, production permissions and differences in browser rules for opening local files remain open.
+
+## Restoring a window after a monitor or layout change
+
+The presentation host restores window geometry independently of the active work context. A corrected position preserves the draft and revision. The prototype uses logical coordinates and monitor work areas throughout. A native adapter must check coordinate conversion, scaling and the placement options of the target platform.
+
+1. Defer placement while there is no valid work area and retain the saved values.
+2. Use the saved monitor's current work area when available. Otherwise, choose the work area with the largest overlap with the old position. With no overlap, use the primary monitor.
+3. Keep the entire window within the work area. Shrink it first if it exceeds the area. Keep negative coordinates if the monitor to the left is still valid.
+4. Center a default position when the layout format is old or the geometry is invalid. A temporary correction should preserve the saved user preference.
+
+The [HTML simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) exposes seven configurations by keyboard. The [Playwright check](../examples/rm-05/check-window-recovery.cjs) passed at 1,100 and 320 CSS pixels. It compares target monitor and position after a disconnect, smaller area, valid negative position, overlapping replacement monitor, old layout, invalid size and unavailable configuration. Saved geometry and focus on the action were preserved. Run `node examples/rm-05/check-window-recovery.cjs` with Playwright and Chromium installed.
+
+The simulation calculates placement. Native monitor events, scaling and multi-window lifecycle remain product checks.

@@ -49,3 +49,16 @@ Die Revisionen simulieren einen bedingten Schreibvorgang. Gleichzeitige Zugriffe
 Die [Playwright-Prüfung](../examples/rm-05/check-draft-recovery.cjs) schloss Chromium und startete es mit demselben temporären Profil neu. Bei 1.100 und 320 CSS-Pixeln bestanden Wiederaufnahme, veraltete Ausgangsrevision, Verwerfen, erneuter Start nach dem Speichern, fremde Datensatzkennung und nicht verfügbarer Browserspeicher. Zur Wiederholung mit installiertem Playwright und Chromium `node examples/rm-05/check-draft-recovery.cjs` im Repository aufrufen. Der Test verwendet eine feste Testadresse ohne Netzwerkzugriff.
 
 Der Prototyp hat fiktive Daten und prüft die Datensatzkennung. Anmeldung, produktseitige Berechtigungen und Auswirkungen unterschiedlicher Browserregeln beim Öffnen lokaler Dateien stehen aus.
+
+## Fenster nach einem Monitor- oder Layoutwechsel wiederherstellen
+
+Der Präsentationshost stellt Fenstergeometrie und aktiven Arbeitskontext getrennt wieder her. Eine korrigierte Position lässt den Entwurf und seine Revision unverändert. Der Prototyp verwendet nur logische Koordinaten und die nutzbare Arbeitsfläche. Der native Adapter muss Koordinaten, Skalierung und Platzierungsmöglichkeiten der Zielplattform prüfen.
+
+1. Solange keine gültige Arbeitsfläche vorliegt, die Platzierung aufschieben und gespeicherte Werte erhalten.
+2. Ist der gespeicherte Monitor verfügbar, dessen aktuelle Arbeitsfläche wählen. Andernfalls die Fläche mit der größten Überlappung zur alten Position wählen. Ohne Überlappung dient der Hauptmonitor als Ausgangspunkt.
+3. Das Fenster vollständig auf die Arbeitsfläche begrenzen. Ist es größer als die Fläche, zunächst verkleinern. Negative Koordinaten bleiben erhalten, wenn der linke Monitor weiterhin gültig ist.
+4. Bei altem Layoutformat oder ungültiger Geometrie eine zentrierte Standardposition berechnen. Eine vorläufige Verschiebung soll die Benutzervorgabe nicht automatisch überschreiben.
+
+In der [HTML-Simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) kann der Ablauf für sieben vorbereitete Konfigurationen per Tastatur ausgelöst werden. Die [Playwright-Prüfung](../examples/rm-05/check-window-recovery.cjs) bestand bei 1.100 und 320 CSS-Pixeln. Sie vergleicht Zielmonitor und Position nach Trennung, Verkleinerung, gültiger negativer Position, Ersatzmonitor, altem Layout, ungültiger Größe und ausstehender Konfiguration. Die gespeicherten Werte und der Fokus auf der Aktion blieben erhalten. Wiederholbar mit `node examples/rm-05/check-window-recovery.cjs` bei installiertem Playwright und Chromium.
+
+Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung und Lebenszyklus mehrerer Fenster bleiben Prüfaufgaben des Produkts.

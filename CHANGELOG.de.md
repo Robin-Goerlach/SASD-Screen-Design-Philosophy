@@ -12,6 +12,7 @@
 - [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Prüffällen für Datensatzwechsel, Revisionskonflikte, Filter und Neustart ausgearbeitet.
 - Revisionskonflikte mit wiederholtem Parallelstand und getrenntem Abgleich in einer [Musteroberfläche](examples/rm-05/SASD-RM-05-Revisionskonflikt.html) geprüft.
 - Ausdrückliche Entwurfssicherung und Wiederaufnahme nach Browserneustart geprüft.
+- Sieben Szenarien zur Fensterwiederherstellung nach Monitor- oder Layoutwechsel im Browser simuliert und geprüft.
 - Den dokumentierten RM-02-Mustereditor bytegenau ins Repository übernommen.
 
 ## In Arbeit — Vorschlag für Iteration 0.2

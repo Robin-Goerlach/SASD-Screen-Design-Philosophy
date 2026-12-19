@@ -157,7 +157,7 @@ RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOAR
 
 ## RM-05 progress
 
-SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specified. Repeated revision conflicts and explicit reconciliation were checked in the browser prototype. Recovery after a browser restart was also checked. Production authorization and window lifecycle remain open.
+SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specified. Repeated revision conflicts and explicit reconciliation were checked in the browser prototype. Recovery after a browser restart was also checked. Seven window recovery cases passed in the simulation. Production authorization and native window lifecycle remain open.
 
 ## 14. Progress on the proposed 0.2 iteration — 2026-12-18
 
