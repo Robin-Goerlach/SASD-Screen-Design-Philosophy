@@ -32,7 +32,7 @@ Zwei ähnlich benannte Einträge verwenden. A beginnt auf Revision 7. Eine gefil
 | A fällt nach erfolgreichem Speichern aus dem aktiven Filter | Die Liste behält den ursprünglichen Filter und erklärt das Verschwinden. Der Fokus wandert zu einem erreichbaren Ziel. |
 | Schließen oder Neustart mit offenem Entwurf von A | Bei vorhandener Wiederherstellung werden Zugriff und Revision erneut geprüft. Andernfalls warnt die Anwendung vor dem Verlust. |
 
-Der [RM-02-Mustereditor](../examples/rm-02/SASD-RM-02-Mustereditor.html) und sein [technischer Prüfbericht](../research/DESKTOP-EXPANDER-PILOT.de.md) zeigen getrennte Entwürfe und die Rückkehr zur Suche innerhalb eines Tabs. Der Revisionskonflikt wurde gesondert durchgespielt. Neustart, H-C08 und das Verhalten im Produkt bleiben offen.
+Der [RM-02-Mustereditor](../examples/rm-02/SASD-RM-02-Mustereditor.html) und sein [technischer Prüfbericht](../research/DESKTOP-EXPANDER-PILOT.de.md) zeigen getrennte Entwürfe und die Rückkehr zur Suche innerhalb eines Tabs. Der Revisionskonflikt wurde gesondert durchgespielt. H-C08 und das Verhalten im Produkt bleiben offen.
 
 ## Technischer Probelauf zum Revisionskonflikt
 
@@ -40,4 +40,12 @@ In der [HTML-Musteroberfläche](../examples/rm-05/SASD-RM-05-Revisionskonflikt.h
 
 Die [Playwright-Prüfung](../examples/rm-05/check-revision-conflict.cjs) bestand in Chromium bei 1.100 und 320 CSS-Pixeln. Sie prüft auch den Fokus auf der Konfliktüberschrift sowie die Rückkehr zum Entwurfsfeld. Mit installiertem Playwright und Chromium lässt sich der Ablauf über `node examples/rm-05/check-revision-conflict.cjs` wiederholen. Optional zeigt `SDP_CHROMIUM_PATH` auf die Chromium-Datei.
 
-Die Revisionen gelten nur für diese Sitzung und simulieren einen bedingten Schreibvorgang. Gleichzeitige Zugriffe auf einen echten Dienst, Wiederherstellung nach Neustart und gesprochene Screenreader-Meldungen sind offen.
+Die Revisionen simulieren einen bedingten Schreibvorgang. Gleichzeitige Zugriffe auf einen echten Dienst und gesprochene Screenreader-Meldungen sind offen.
+
+## Technischer Probelauf zur Entwurfswiederherstellung
+
+„Entwurf für Neustart sichern“ legt den Text zusammen mit seiner Datensatzkennung und Ausgangsrevision im Browserspeicher ab. Die Sicherung erfasst den Stand beim Klick. Nach dem Start zeigt der Editor zuerst die gespeicherte Fassung und bietet den Entwurf zur Wiederaufnahme oder zum Verwerfen an. Ein Entwurf auf einer älteren Revision führt nach ausdrücklicher Wiederaufnahme in den Konfliktvergleich. Die Sicherung bleibt bis zu einer erfolgreichen Speicherung oder zum ausdrücklichen Verwerfen erhalten. Ein verweigerter Speicherzugriff meldet den fehlgeschlagenen Sicherungsversuch.
+
+Die [Playwright-Prüfung](../examples/rm-05/check-draft-recovery.cjs) schloss Chromium und startete es mit demselben temporären Profil neu. Bei 1.100 und 320 CSS-Pixeln bestanden Wiederaufnahme, veraltete Ausgangsrevision, Verwerfen, erneuter Start nach dem Speichern, fremde Datensatzkennung und nicht verfügbarer Browserspeicher. Zur Wiederholung mit installiertem Playwright und Chromium `node examples/rm-05/check-draft-recovery.cjs` im Repository aufrufen. Der Test verwendet eine feste Testadresse ohne Netzwerkzugriff.
+
+Der Prototyp hat fiktive Daten und prüft die Datensatzkennung. Anmeldung, produktseitige Berechtigungen und Auswirkungen unterschiedlicher Browserregeln beim Öffnen lokaler Dateien stehen aus.

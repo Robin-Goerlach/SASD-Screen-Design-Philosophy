@@ -32,7 +32,7 @@ Start with two similarly named records. A starts at revision 7. A filtered list 
 | A leaves the active filter after a successful save | The list retains the original filter and explains the disappearance. Focus moves to a reachable target. |
 | Close or restart while A has an unsaved draft | An available recovery path rechecks access and revision. Otherwise the application warns before the user loses the draft. |
 
-The [RM-02 mock editor](../examples/rm-02/SASD-RM-02-Mustereditor.html) and its [technical record](../research/DESKTOP-EXPANDER-PILOT.md) illustrate distinct drafts and the return to a search during a tab session. The revision-conflict case was exercised separately. Restart, H-C08 and production behavior remain open.
+The [RM-02 mock editor](../examples/rm-02/SASD-RM-02-Mustereditor.html) and its [technical record](../research/DESKTOP-EXPANDER-PILOT.md) illustrate distinct drafts and the return to a search during a tab session. The revision-conflict case was exercised separately. H-C08 and production behavior remain open.
 
 ## Technical walkthrough for revision conflicts
 
@@ -40,4 +40,12 @@ In the [HTML mock interface](../examples/rm-05/SASD-RM-05-Revisionskonflikt.html
 
 The [Playwright check](../examples/rm-05/check-revision-conflict.cjs) passed in Chromium at 1,100 and 320 CSS pixels. It also checks focus on the conflict heading and return to the draft field. With Playwright and Chromium installed, run `node examples/rm-05/check-revision-conflict.cjs`. Optionally set `SDP_CHROMIUM_PATH` to the Chromium executable.
 
-Revisions last for the current session and simulate a conditional write. Concurrent access to a real service, restart recovery and spoken screen-reader output remain open.
+Revisions simulate a conditional write. Concurrent access to a real service and spoken screen-reader output remain open.
+
+## Technical walkthrough for draft recovery
+
+“Entwurf für Neustart sichern” stores the note with its record identity and base revision in browser storage. The checkpoint captures the state at the time of the click. On startup, the editor first shows the saved record and offers to resume or discard the draft. Explicitly resuming a draft based on an older revision opens the conflict comparison. The checkpoint remains until a successful save or explicit discard. If storage access fails, the interface reports the failed checkpoint.
+
+The [Playwright check](../examples/rm-05/check-draft-recovery.cjs) closed Chromium and reopened it using the same temporary profile. At 1,100 and 320 CSS pixels it checked resumption, stale base revision, discard, restart after save, foreign record identity and unavailable browser storage. To reproduce, run `node examples/rm-05/check-draft-recovery.cjs` from the repository with Playwright and Chromium installed. The test uses a fixed intercepted address without network access.
+
+The prototype uses fictional data and checks record identity. Login, production permissions and differences in browser rules for opening local files remain open.

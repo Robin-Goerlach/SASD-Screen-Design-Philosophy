@@ -34,10 +34,18 @@
     <section class="card" aria-labelledby="title">
       <h1 id="title">Prüfauftrag A</h1>
       <p id="revisions"></p>
+      <section id="recovery" aria-labelledby="recovery-title" hidden>
+        <h2 id="recovery-title">Gesicherter Entwurf verfügbar</h2>
+        <p id="recovery-info"></p>
+        <button type="button" id="resume-draft">Entwurf wiederaufnehmen</button>
+        <button type="button" id="discard-draft">Sicherung verwerfen</button>
+      </section>
       <form>
         <label for="draft">Notiz im Entwurf</label>
         <textarea id="draft" rows="4">Dichtung prüfen.</textarea>
-        <button type="submit">Prüfauftrag speichern</button>
+        <button type="submit" id="save">Prüfauftrag speichern</button>
+        <button type="button" id="checkpoint" aria-describedby="checkpoint-hint">Entwurf für Neustart sichern</button>
+        <p id="checkpoint-hint">Die Sicherung enthält den Stand beim Klick. Spätere Änderungen erneut sichern.</p>
         <p id="status" role="status">Bereit zur Bearbeitung.</p>
       </form>
       <section id="conflict" aria-labelledby="conflict-title" hidden>
@@ -61,8 +69,57 @@
     const byId = (id) => document.getElementById(id);
     const draft = byId("draft");
     const status = byId("status");
+    const storageKey = "SASD-RM-05:Pruefauftrag-A";
     let stored = { revision: 7, note: draft.value };
+    let checkpoint = null;
+    let pending = false;
+    let storageProblem = false;
+
+    function validRevision(value) {
+      return !!value && Number.isSafeInteger(value.revision) && value.revision >= 7 && typeof value.note === "string";
+    }
+
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw !== null) {
+        const data = JSON.parse(raw);
+        if (data?.version === 1 && data.recordId === "A" && validRevision(data.stored)) {
+          stored = data.stored;
+          if (data.checkpoint && validRevision(data.checkpoint.basis) &&
+              data.checkpoint.basis.revision <= stored.revision && typeof data.checkpoint.note === "string") {
+            checkpoint = data.checkpoint;
+            pending = true;
+          }
+        }
+      }
+    } catch {
+      storageProblem = true;
+    }
+
+    draft.value = stored.note;
     let basis = stored;
+
+    function persist(nextStored, nextCheckpoint) {
+      try {
+        localStorage.setItem(storageKey, JSON.stringify({
+          version: 1, recordId: "A", stored: nextStored, checkpoint: nextCheckpoint
+        }));
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function showRecovery() {
+      byId("recovery").hidden = !pending;
+      draft.readOnly = pending;
+      byId("save").disabled = pending;
+      byId("checkpoint").disabled = pending;
+      if (pending) {
+        byId("recovery-info").textContent =
+          `Sicherung auf Revision ${checkpoint.basis.revision} · gespeichert: Revision ${stored.revision}.`;
+      }
+    }
     let compared;
     const externalNotes = [
       "Dichtung prüfen. Ersatzteil bestellt.",
@@ -91,11 +148,15 @@
       const note = externalNotes[stored.revision - 7] ?? stored.note + " Neue Rückmeldung.";
       stored = { revision: stored.revision + 1, note };
       showRevisions();
-      status.textContent = `Andere Sitzung hat Revision ${stored.revision} gespeichert.`;
+      const durable = persist(stored, checkpoint);
+      showRecovery();
+      status.textContent = `Andere Sitzung hat Revision ${stored.revision} gespeichert.` +
+        (durable ? "" : " Die lokale Sicherung konnte nicht aktualisiert werden.");
     });
 
     document.querySelector("form").addEventListener("submit", (event) => {
       event.preventDefault();
+      if (pending) return;
       if (stored.revision !== basis.revision) {
         showConflict("Vergleiche die Fassungen und ergänze den Entwurf bei Bedarf.");
         return;
@@ -105,7 +166,10 @@
       compared = undefined;
       byId("conflict").hidden = true;
       showRevisions();
-      status.textContent = `Entwurf als Revision ${stored.revision} gespeichert.`;
+      const durable = persist(stored, null);
+      checkpoint = null;
+      status.textContent = `Entwurf als Revision ${stored.revision} gespeichert.` +
+        (durable ? "" : " Nur in dieser Sitzung. Die lokale Sicherung konnte nicht aktualisiert werden.");
     });
 
     byId("reconcile").addEventListener("click", () => {
@@ -122,7 +186,48 @@
       draft.focus();
     });
 
+    byId("checkpoint").addEventListener("click", () => {
+      const next = { basis, note: draft.value };
+      if (!persist(stored, next)) {
+        status.textContent = "Die Sicherung für den Neustart ist fehlgeschlagen.";
+        return;
+      }
+      checkpoint = next;
+      status.textContent = "Entwurf für Neustart gesichert. Der Prüfauftrag bleibt ungespeichert.";
+    });
+
+    byId("resume-draft").addEventListener("click", () => {
+      basis = checkpoint.basis;
+      draft.value = checkpoint.note;
+      pending = false;
+      showRecovery();
+      showRevisions();
+      if (basis.revision !== stored.revision) {
+        showConflict("Seit der Sicherung wurde eine neuere Fassung gespeichert. Vergleiche beide Fassungen.");
+      } else {
+        status.textContent = "Entwurf wiederaufgenommen. Der Prüfauftrag bleibt ungespeichert.";
+        draft.focus();
+      }
+    });
+
+    byId("discard-draft").addEventListener("click", () => {
+      if (!persist(stored, null)) {
+        status.textContent = "Die lokale Sicherung konnte nicht verworfen werden.";
+        return;
+      }
+      checkpoint = null;
+      pending = false;
+      showRecovery();
+      draft.value = stored.note;
+      basis = stored;
+      showRevisions();
+      status.textContent = "Sicherung verworfen. Die gespeicherte Fassung bleibt erhalten.";
+      draft.focus();
+    });
+
     showRevisions();
+    showRecovery();
+    if (storageProblem) status.textContent = "Lokale Sicherung konnte nicht gelesen werden.";
   </script>
 </body>
 </html>
