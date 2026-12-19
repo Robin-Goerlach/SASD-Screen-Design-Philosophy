@@ -32,4 +32,12 @@ Zwei ähnlich benannte Einträge verwenden. A beginnt auf Revision 7. Eine gefil
 | A fällt nach erfolgreichem Speichern aus dem aktiven Filter | Die Liste behält den ursprünglichen Filter und erklärt das Verschwinden. Der Fokus wandert zu einem erreichbaren Ziel. |
 | Schließen oder Neustart mit offenem Entwurf von A | Bei vorhandener Wiederherstellung werden Zugriff und Revision erneut geprüft. Andernfalls warnt die Anwendung vor dem Verlust. |
 
-Der [RM-02-Mustereditor](../examples/rm-02/SASD-RM-02-Mustereditor.html) und sein [technischer Prüfbericht](../research/DESKTOP-EXPANDER-PILOT.de.md) zeigen getrennte Entwürfe und die Rückkehr zur Suche innerhalb eines Tabs. Revisionskonflikte und Neustart sind Prüfvorgaben für eine spätere Umsetzung. H-C08 und das Verhalten im Produkt bleiben offen.
+Der [RM-02-Mustereditor](../examples/rm-02/SASD-RM-02-Mustereditor.html) und sein [technischer Prüfbericht](../research/DESKTOP-EXPANDER-PILOT.de.md) zeigen getrennte Entwürfe und die Rückkehr zur Suche innerhalb eines Tabs. Der Revisionskonflikt wurde gesondert durchgespielt. Neustart, H-C08 und das Verhalten im Produkt bleiben offen.
+
+## Technischer Probelauf zum Revisionskonflikt
+
+In der [HTML-Musteroberfläche](../examples/rm-05/SASD-RM-05-Revisionskonflikt.html) simuliert eine zweite Sitzung die Speicherung in denselben flüchtigen Datensatz. Der Entwurf auf Revision 7 blieb erhalten, als Revision 8 gespeichert wurde. Die Konfliktansicht zeigte Ausgangs- und aktuelle Fassung. Eine erneute Änderung auf Revision 9 machte den offenen Vergleich ungültig. Nach Bestätigung des Abgleichs blockierte eine weitere Änderung vor dem Speichern erneut. Erst nach erneutem Vergleich und ausdrücklich bestätigtem Abgleich ließ sich der zusammengeführte Text speichern. Die Bestätigung allein speicherte keinen Text.
+
+Die [Playwright-Prüfung](../examples/rm-05/check-revision-conflict.cjs) bestand in Chromium bei 1.100 und 320 CSS-Pixeln. Sie prüft auch den Fokus auf der Konfliktüberschrift sowie die Rückkehr zum Entwurfsfeld. Mit installiertem Playwright und Chromium lässt sich der Ablauf über `node examples/rm-05/check-revision-conflict.cjs` wiederholen. Optional zeigt `SDP_CHROMIUM_PATH` auf die Chromium-Datei.
+
+Die Revisionen gelten nur für diese Sitzung und simulieren einen bedingten Schreibvorgang. Gleichzeitige Zugriffe auf einen echten Dienst, Wiederherstellung nach Neustart und gesprochene Screenreader-Meldungen sind offen.

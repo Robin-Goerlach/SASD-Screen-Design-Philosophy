@@ -158,7 +158,7 @@ Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DA
 
 ## Stand zu RM-05
 
-SDP-026: [Entwurf und Rückkehrkontext](architecture/WORK-CONTINUITY.de.md) sind konkretisiert. Revisionskonflikte, Neustart und Produkttransfer sind offen.
+SDP-026: [Entwurf und Rückkehrkontext](architecture/WORK-CONTINUITY.de.md) sind konkretisiert. Wiederholte Revisionskonflikte und der getrennte Abgleich wurden im Browserprototyp geprüft. Neustart und Produkttransfer sind offen.
 
 ## 14. Arbeitsstand zur vorgeschlagenen Iteration 0.2 — 2026-12-18
 

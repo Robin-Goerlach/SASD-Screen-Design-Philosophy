@@ -157,7 +157,7 @@ RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOAR
 
 ## RM-05 progress
 
-SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specified. Revision conflicts, restart and product transfer remain open.
+SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specified. Repeated revision conflicts and explicit reconciliation were checked in the browser prototype. Restart and product transfer remain open.
 
 ## 14. Progress on the proposed 0.2 iteration — 2026-12-18
 

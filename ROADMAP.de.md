@@ -153,7 +153,7 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Nutzen des vorhandenen Proportionalitätsmodells P1–P5 prüfen: einfaches Werkzeug bis konfigurierbarer Workspace, keine Qualitätsrangfolge oder Pflicht zum Bau eines universellen Fenstermanagers.
 - Fehlerpfade und Regressionen untersuchen: falscher aktiver Kontext, gleichzeitige Bearbeitung, geschlossene oder ungültige Fensterpositionen, verschiedene Monitore, veraltete Präferenzen, Neustart, Layout-/Versionswechsel und Fallback.
 
-**Arbeitsstand:** [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Zustandsgrenzen und vier Prüffällen ausgearbeitet. Revisionskonflikte und Neustart bleiben an einer Umsetzung zu prüfen.
+**Arbeitsstand:** [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Zustandsgrenzen und vier Prüffällen ausgearbeitet. Revisionskonflikte wurden im Browserprototyp geprüft. Neustart und Produkttransfer sind offen.
 
 **Ergebnisse:** Architekturentscheidungshilfe, bei Nutzen UML-/Modulverantwortungsskizzen, Risiko- und Testmatrix, Beispiel-Use-Cases ohne werkzeugspezifische Vorgaben. Endgültige Architekturentscheidungen bei separater Freigabe im betreffenden Produkt treffen.
 

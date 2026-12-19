@@ -58,6 +58,8 @@ Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser ö
 - [Dashboard, Filter und Archiv](examples/rm-03/SASD-RM-03-Dashboard.html)
 - [Aufgabenbezogene Ansichten](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
 
+- [Revisionskonflikt und Entwurfserhalt](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
 ## Arbeitsmodell
 
 Klein anfangen, nutzen, beobachten, wissenschaftlich hinterfragen, verbessern. Forschungsstränge werden in eigenen Projektchats entwickelt und anhand stabiler Aufgabenkennungen in diese Dokumentation zurückgeführt. Reihenfolge und Umfang sind flexibel. Erkenntnisse können in den [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) und das [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit) einfließen; spätere Verbindlichkeit wird erst bei ausreichender Reife entschieden. Der informative Vorschlag zur Berücksichtigung bei Desktopprojekten wird im [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) verfolgt.

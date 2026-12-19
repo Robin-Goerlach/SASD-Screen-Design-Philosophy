@@ -32,4 +32,12 @@ Start with two similarly named records. A starts at revision 7. A filtered list 
 | A leaves the active filter after a successful save | The list retains the original filter and explains the disappearance. Focus moves to a reachable target. |
 | Close or restart while A has an unsaved draft | An available recovery path rechecks access and revision. Otherwise the application warns before the user loses the draft. |
 
-The [RM-02 mock editor](../examples/rm-02/SASD-RM-02-Mustereditor.html) and its [technical record](../research/DESKTOP-EXPANDER-PILOT.md) illustrate distinct drafts and the return to a search during a tab session. The revision-conflict and restart cases above are specifications for a later implementation. H-C08 and production behavior remain open.
+The [RM-02 mock editor](../examples/rm-02/SASD-RM-02-Mustereditor.html) and its [technical record](../research/DESKTOP-EXPANDER-PILOT.md) illustrate distinct drafts and the return to a search during a tab session. The revision-conflict case was exercised separately. Restart, H-C08 and production behavior remain open.
+
+## Technical walkthrough for revision conflicts
+
+In the [HTML mock interface](../examples/rm-05/SASD-RM-05-Revisionskonflikt.html), a second session simulates saving to the same in-memory record. The draft based on revision 7 remained when revision 8 was saved. The conflict view showed the original and current text. Another change to revision 9 invalidated the open comparison. After reconciliation, a further change before save blocked the write again. A new comparison and explicit reconciliation allowed the merged text to be saved. Reconciliation alone was not a save.
+
+The [Playwright check](../examples/rm-05/check-revision-conflict.cjs) passed in Chromium at 1,100 and 320 CSS pixels. It also checks focus on the conflict heading and return to the draft field. With Playwright and Chromium installed, run `node examples/rm-05/check-revision-conflict.cjs`. Optionally set `SDP_CHROMIUM_PATH` to the Chromium executable.
+
+Revisions last for the current session and simulate a conditional write. Concurrent access to a real service, restart recovery and spoken screen-reader output remain open.

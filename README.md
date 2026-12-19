@@ -58,6 +58,8 @@ Download the examples as HTML files and open them locally in a browser.
 - [Dashboard, filters and archive](examples/rm-03/SASD-RM-03-Dashboard.html)
 - [Task-specific views](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
 
+- [Revision conflict and draft continuity](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
 ## Working model
 
 Start small, use, observe, scientifically question and improve. Research workstreams are explored in separate project conversations and findings returned to this repository through stable task IDs. Order and extent remain flexible. Findings may inform the [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) and [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit); any later binding status is decided only after sufficient maturity. The informative desktop adoption proposal is tracked in [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8).

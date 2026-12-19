@@ -153,7 +153,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Evaluate whether the existing proportionality model P1–P5 is useful: simple tool to configurable workspace, not a quality ranking or a requirement to construct a universal window manager.
 - Investigate error paths and regression cases: wrong active context, simultaneous edits, closed or invalid window positions, different monitors, stale preferences, app restart, changed layout/version and fallback.
 
-**Progress:** [Draft continuity across views](architecture/WORK-CONTINUITY.md) specifies state boundaries and four review cases. Revision conflicts and restart still need an implementation check.
+**Progress:** [Draft continuity across views](architecture/WORK-CONTINUITY.md) specifies state boundaries and four review cases. Revision conflicts passed in the browser prototype. Restart and product transfer remain open.
 
 **Outputs:** architecture decision aid, UML/module responsibility sketches if useful, risk and test matrix, example use cases without tool-specific mandates. Record final architecture decisions in the respective product when separately authorized.
 
