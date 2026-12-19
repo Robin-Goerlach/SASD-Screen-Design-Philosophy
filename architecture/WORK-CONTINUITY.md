@@ -1,0 +1,35 @@
+# Draft continuity across views
+
+[Deutsch](WORK-CONTINUITY.de.md)
+
+Working draft for [RM-05](../ROADMAP.md) and SDP-026. It covers the first architecture decision in this milestone: where a draft and its return context belong when the user moves from a list to an editor and back.
+
+## Choose a host for the task
+
+A single editor is a useful starting point when records are handled one at a time. Add a tab or split view when the user routinely returns to several unfinished records or compares them directly. A separate window earns its place when the workflow benefits from independent positioning or multiple monitors. Carry the same record identity and save rules across these hosts. Choose the simplest host that supports the actual working sequence.
+
+| State | Owner and lifetime |
+|---|---|
+| Saved record and revision | The domain or persistence layer. Validate authorization, domain rules and expected revision on save. |
+| Draft and its original revision | An edit session identified by workspace and stable record ID. A changed filter or similar title leaves the draft associated with its original record. If two editable sessions for the same record are allowed, use distinct edit session IDs and reconcile competing saves. |
+| Return context | The originating list view. Preserve search, sort and selection where helpful. If a changed record leaves the list, retain its scope and focus a visible list heading or next item, with an explanation. |
+| Layout and presentation preferences | The workspace, tab or window. Restoring a view preserves the separate draft and saved revision. Recheck access before exposing a recovered record. |
+
+## Guard the save and recovery paths
+
+- Track unsaved edits against the version on which they began. Background refresh can update the surrounding list. A refreshed record must leave any unsaved edit and its base revision intact until the conflict is resolved.
+- Save using the draft's expected revision. If another save wins, preserve the draft and show that the stored record changed. Offer compare or copy where authorized, then reload or reconcile based on the user's decision. A failed save keeps the unsaved or conflicting state visible.
+- Decide separately whether the app keeps drafts after restart. Before offering recovery, check identity, current access and revision. If persistent recovery is absent, give a clear leave-or-discard choice at the boundary where work would be lost. Follow the product’s retention and access rules for any locally stored draft.
+
+## Walkthrough for architecture review
+
+Start with two similarly named records. A starts at revision 7. A filtered list opens its editor, then the user makes an unsaved change. Use these cases to review a proposed implementation before choosing a windowing model.
+
+| Case | Expected outcome |
+|---|---|
+| Open B and return to A | B has its own draft and identity. Returning to A recovers its unsaved text. |
+| A changes to revision 8 elsewhere | The save from revision 7 reports a conflict. Revision 8 and A’s draft both survive. |
+| A leaves the active filter after a successful save | The list retains the original filter and explains the disappearance. Focus moves to a reachable target. |
+| Close or restart while A has an unsaved draft | An available recovery path rechecks access and revision. Otherwise the application warns before the user loses the draft. |
+
+The [RM-02 mock editor](../examples/rm-02/SASD-RM-02-Mustereditor.html) and its [technical record](../research/DESKTOP-EXPANDER-PILOT.md) illustrate distinct drafts and the return to a search during a tab session. The revision-conflict and restart cases above are specifications for a later implementation. H-C08 and production behavior remain open.

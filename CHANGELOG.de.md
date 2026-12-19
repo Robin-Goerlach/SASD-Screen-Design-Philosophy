@@ -7,6 +7,11 @@
 - Lokale Musteroberfläche und reproduzierbaren Browserdurchlauf für TV-1 bis TV-5 ergänzt. Alle Fälle bestanden bei 1.100 und 320 CSS-Pixeln.
 - Dashboard-Musteroberfläche und reproduzierbaren Browserdurchlauf für Zähler, Filter, Archiv und Tastatur ergänzt. Sechs Schritte bestanden bei 1.100 und 320 CSS-Pixeln.
 
+## In Arbeit — RM-05
+
+- [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Prüffällen für Datensatzwechsel, Revisionskonflikte, Filter und Neustart ausgearbeitet.
+- Den dokumentierten RM-02-Mustereditor bytegenau ins Repository übernommen.
+
 ## In Arbeit — Vorschlag für Iteration 0.2
 
 - Auswahlkriterien und Beispiele zu Navigation, Orientierung, Wiederaufnahme und bedarfsgerechter Sichtbarkeit ergänzt.
