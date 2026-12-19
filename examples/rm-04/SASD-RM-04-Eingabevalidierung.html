@@ -63,7 +63,8 @@
           </details>
         </details>
 
-        <button type="submit">Prüfauftrag speichern</button>
+        <button type="submit" id="save" aria-keyshortcuts="Control+Enter Meta+Enter" aria-describedby="save-shortcut">Prüfauftrag speichern</button>
+        <p class="hint" id="save-shortcut">Im Formular auch mit Strg+Enter oder Befehlstaste+Enter speichern.</p>
         <p id="status" role="status">Bereit zur Eingabe.</p>
       </form>
     </section>
@@ -155,7 +156,16 @@
       });
     }
 
-    document.querySelector("form").addEventListener("submit", (event) => {
+    const form = document.querySelector("form");
+    const save = element("save");
+    form.addEventListener("keydown", (event) => {
+      if (event.defaultPrevented || event.isComposing || event.key !== "Enter" ||
+          event.ctrlKey === event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      if (!event.repeat) form.requestSubmit(save);
+    });
+
+    form.addEventListener("submit", (event) => {
       event.preventDefault();
       for (const field of [subject, duration]) updateError(field);
       renderErrors();

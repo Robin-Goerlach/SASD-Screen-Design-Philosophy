@@ -44,6 +44,8 @@ Proposed working decision D-22 (RM-04). [The mock form](../guidelines/INPUT-VALI
 
 Proposed working decision D-23 (RM-04). [Input help](../guidelines/INPUT-VALIDATION.md) keeps required information alongside the field and names the source of an optional suggestion. Adoption or replacement requires an explicit action. The browser check confirms this behavior in the mock form. Its value in real workflows remains open.
 
+Proposed working decision D-24 (RM-04). [The alternative save command](../guidelines/INPUT-VALIDATION.md) is scoped to the form and shares the visible button’s submit path. The shortcut is checked in the prototype. Conflicts on target platforms remain to be checked.
+
 ## Open organizational decisions
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?

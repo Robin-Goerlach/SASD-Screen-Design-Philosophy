@@ -24,6 +24,12 @@ The field displays its required status and allowed range directly. “Hilfe und 
 
 The additional browser pass at 1,100 and 320 CSS pixels opened help by keyboard and confirmed that the field initially stayed blank. Explicit adoption entered 30 and returned focus to Duration. A manual value of 45 survived reopening help and changed only through the named replace action. The note was retained. Spoken screen-reader announcements and usefulness in practice remain open.
 
+## Two ways to save
+
+The save button stays visible and operable by keyboard or pointer. The hint names Ctrl+Enter and Command+Enter. Both shortcuts apply only while focus is inside the form. The button and shortcuts invoke the same submit operation, including validation, error recovery and save status. Plain Enter still inserts a newline in the note. Input composition and key repeats do not trigger an additional save.
+
+The browser check at 1,100 and 320 CSS pixels observed the same error summary after Ctrl+Enter and a pointer click. After correction, Command+Enter succeeded with Chromium's simulated Meta-key signal. The check also covered multiline notes, focus outside the form, and synthetic composition and repeat events. Real operating-system shortcut conflicts and spoken assistive output remain open.
+
 ## Technical walkthrough — 2026-12-19
 
 The [HTML mock interface](../examples/rm-04/SASD-RM-04-Eingabevalidierung.html) uses fictional data and shows save state within the session. The [Playwright check](../examples/rm-04/check-validation.cjs) exercises these cases in Chromium at 1,100 and 320 CSS pixels.

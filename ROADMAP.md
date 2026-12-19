@@ -139,7 +139,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Support keyboard shortcuts, focus order, alternative paths and discoverable commands where appropriate. Avoid automatic reassignment of established shortcuts.
 - Make accessibility and individual needs cross-cutting: visual, motor and cognitive requirements, contrast, readable type, target sizes, OS preferences and assistive technologies, keyboard and non-color signals. Do not require diagnosis or treat red–green deficiency as the only case.
 
-**Progress:** [Input validation](guidelines/INPUT-VALIDATION.md) has a mock form and browser check. Accessible help and explicit adoption of a suggested value were checked in the same form. Alternative command paths and comparative evidence remain open.
+**Progress:** [Input validation](guidelines/INPUT-VALIDATION.md) has a mock form and browser check. Accessible help and explicit adoption of a suggested value were checked in the same form. The save button and keyboard shortcut share a tested path. Comparative evidence and assistive-technology checks remain open.
 
 **Outputs:** supportive input guideline, feedback/validation state examples, alternative-path review, example tasks and a scoped comparison of one interaction detail.
 

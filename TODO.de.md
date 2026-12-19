@@ -165,4 +165,4 @@ Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DA
 
 ## Stand zu RM-04 — 2026-12-19
 
-SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im Browserprototyp geprüft. Gesprochene Screenreader-Rückmeldung und Belastungsvergleich stehen aus. Für SDP-021 und SDP-022 ist eine tastaturzugängliche Hilfe mit sichtbarer Vorlagenherkunft und ausdrücklicher Übernahme im Musterformular geprüft. SDP-023 bleibt für weitere Befehlswege und Tastaturprüfungen offen.
+SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im Browserprototyp geprüft. Gesprochene Screenreader-Rückmeldung und Belastungsvergleich stehen aus. Für SDP-021 und SDP-022 ist eine tastaturzugängliche Hilfe mit sichtbarer Vorlagenherkunft und ausdrücklicher Übernahme im Musterformular geprüft. Für SDP-023 ist Speichern über Schaltfläche und formularbezogenes Kürzel geprüft. Weitere Befehlswege, Lernbarkeit und reale Kürzelkonflikte stehen aus.

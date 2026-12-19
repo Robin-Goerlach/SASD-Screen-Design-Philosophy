@@ -24,6 +24,12 @@ Pflichtangabe und zulässiger Bereich stehen direkt am Feld. Zusatzhilfe und Vor
 
 Im zusätzlichen Browserdurchlauf bei 1.100 und 320 CSS-Pixeln wurde die Hilfe per Tastatur geöffnet. Das Feld blieb zunächst leer. Die ausdrückliche Übernahme setzte 30 und führte den Fokus zum Dauerfeld zurück. Ein manuell eingetragener Wert von 45 blieb beim erneuten Anzeigen erhalten und wurde erst durch den benannten Ersetzen-Befehl geändert. Die Notiz blieb erhalten. Gesprochene Screenreader-Ansagen und der Nutzen in der Praxis stehen aus.
 
+## Speichern über zwei Befehlswege
+
+„Prüfauftrag speichern“ bleibt sichtbar und per Tastatur oder Zeiger erreichbar. Der Hinweis am Befehl nennt Strg+Enter und Befehlstaste+Enter. Beide Kürzel gelten nur bei Fokus im Formular. Schaltfläche und Kürzel lösen denselben Submit-Vorgang aus, einschließlich Validierung, Fehlersprung und Speicherstatus. Einfaches Enter bleibt in der Notiz ein Zeilenumbruch. Laufende Eingabekomposition und automatische Tastenwiederholungen lösen keinen zusätzlichen Speichervorgang aus.
+
+Die Browserprüfung bei 1.100 und 320 CSS-Pixeln bestätigte dieselbe Fehlerzusammenfassung nach Strg+Enter und einem Klick. Nach der Korrektur funktionierte Befehlstaste+Enter über das simulierte Meta-Tastensignal in Chromium. Geprüft wurden außerdem die mehrzeilige Notiz, Fokus außerhalb des Formulars und synthetische Kompositions- und Wiederholungsereignisse. Reale Betriebssystem-Kürzelkonflikte und gesprochene Assistenzmeldungen stehen aus.
+
 ## Technischer Probelauf — 2026-12-19
 
 Die [HTML-Musteroberfläche](../examples/rm-04/SASD-RM-04-Eingabevalidierung.html) arbeitet mit fiktiven Daten und zeigt den Speicherstatus innerhalb der Sitzung. Die [Playwright-Prüfung](../examples/rm-04/check-validation.cjs) spielt diese Fälle in Chromium bei 1.100 und 320 CSS-Pixeln durch.

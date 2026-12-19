@@ -103,6 +103,49 @@ async function checkForm(browser, width) {
     await fits();
     console.log(`PASS form lifecycle, keyboard, collapsed error and range at ${width} CSS px`);
     console.log(`PASS keyboard help, explicit suggestion adoption and replacement at ${width} CSS px`);
+    await page.goto("about:blank");
+    await page.setContent(source);
+    assert.equal(await save.getAttribute("aria-keyshortcuts"), "Control+Enter Meta+Enter");
+    await page.evaluate(() => {
+      window.submissions = [];
+      document.querySelector("form").addEventListener("submit", (event) => {
+        window.submissions.push(event.submitter?.id);
+      });
+      document.querySelector("h1").tabIndex = -1;
+      document.querySelector("h1").focus();
+    });
+    const submissions = () => page.evaluate(() => window.submissions);
+    await page.keyboard.press("Control+Enter");
+    assert.deepEqual(await submissions(), []);
+    await note.fill("Erste Zeile");
+    await note.press("Enter");
+    await page.keyboard.type("Zweite Zeile");
+    assert.equal(await note.inputValue(), "Erste Zeile\nZweite Zeile");
+    assert.deepEqual(await submissions(), []);
+    for (const flags of [{ isComposing: true }, { repeat: true }, { shiftKey: true }]) {
+      await note.dispatchEvent("keydown", { key: "Enter", ctrlKey: true, cancelable: true, ...flags });
+    }
+    assert.deepEqual(await submissions(), []);
+
+    await note.press("Control+Enter");
+    await focused("issues-title");
+    const keyboardErrors = await summary.innerText();
+    assert.match(keyboardErrors, /2 Fehler beim Speichern/);
+    await save.click();
+    assert.equal(await summary.innerText(), keyboardErrors);
+    await focused("issues-title");
+    await subject.fill("Werkstatt prüfen");
+    await page.getByRole("link", { name: /Dauer/ }).press("Enter");
+    await duration.fill("30");
+    await duration.press("Meta+Enter");
+    assert.match(await status.innerText(), /in diesem Probelauf gespeichert/);
+    assert.equal(await summary.isHidden(), true);
+    assert.equal(await note.inputValue(), "Erste Zeile\nZweite Zeile");
+    assert.deepEqual(await submissions(), ["save", "save", "save"]);
+    assert.deepEqual(errors, []);
+    await fits();
+    console.log(`PASS pointer and keyboard share validation and save at ${width} CSS px`);
+
   } finally {
     await page.close();
   }

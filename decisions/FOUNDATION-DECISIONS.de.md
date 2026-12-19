@@ -44,6 +44,8 @@ Vorgeschlagene Arbeitsentscheidung D-22 (RM-04). [Im Musterformular](../guidelin
 
 Vorgeschlagene Arbeitsentscheidung D-23 (RM-04). [Die Eingabehilfe](../guidelines/INPUT-VALIDATION.de.md) hält Pflichtangaben beim Feld sichtbar und benennt die Herkunft eines optionalen Vorschlags. Übernehmen oder Ersetzen setzt einen ausdrücklichen Befehl voraus. Der Browserdurchlauf bestätigt den Ablauf im Musterformular. Der Nutzen in echten Arbeitsvorgängen bleibt offen.
 
+Vorgeschlagene Arbeitsentscheidung D-24 (RM-04). [Der alternative Speichern-Befehl](../guidelines/INPUT-VALIDATION.de.md) bleibt auf das Formular beschränkt und nutzt denselben Submit-Vorgang wie die sichtbare Schaltfläche. Die Wahl der Tastenkombination ist im Prototyp geprüft. Konflikte auf Zielplattformen bleiben zu prüfen.
+
 ## Offene organisatorische Entscheidungen
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?
