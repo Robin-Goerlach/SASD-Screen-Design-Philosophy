@@ -38,3 +38,7 @@
 - Compared [standard and pinned keyboard paths](guidelines/WORKSPACE-PREFERENCES.md#keyboard-comparison-for-h-c09) and recorded a walkthrough for a later pilot.
 - Distinguished the two review buttons by name and verified the quick-access heading, focus and status regions in Chromium.
 - Completed the [RM-07 technical work package](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome), fixed narrow-layout overflow at 200% root text size, and checked forced colors and partial storage failures.
+
+## Unreleased — RM-08
+
+- Completed the [design and evidence review](guidelines/ADAPTIVE-WORKSPACES.md), with a static fallback, manual precedence, three research summaries, ten paper test cases and a bounded comparison plan.

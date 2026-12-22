@@ -73,6 +73,8 @@ This document preserves outstanding ideas from the discussion to date. It is not
 
 RM-07 technical work package complete (AUI-001, AUI-004, AUI-010). The [RM-07 outcome](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome) documents configurations, the comparison and restoration evidence. The associated tasks stay open for individual accessibility needs, product transfer and acceptance.
 
+RM-08 design and evidence review complete. See the [static fallback, evidence and comparison plan](guidelines/ADAPTIVE-WORKSPACES.md). Implementation, validation with users and AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 and AUI-009 remain open.
+
 ## 6. Further independent investigations
 
 - [ ] **SDP-020** Supportive input validation: timing of errors, neutral required fields, positive confirmation and clear correction guidance; not color alone.

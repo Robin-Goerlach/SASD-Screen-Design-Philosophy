@@ -200,6 +200,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Prüfkriterium:** messbarer Nutzen über Neuigkeitsreiz hinaus, keine unvertretbare Störung oder Datenschutzgefahr, stabile Bedienelemente und Nutzerkontrolle erhalten. Wenn Nutzen oder Machbarkeit unzureichend, Negativergebnis dokumentieren oder Umsetzung zurückstellen; übrige SDP bleibt nutzbar.
 
+**Entwurfs- und Evidenzprüfung abgeschlossen.** Die [RM-08-Prüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) beschreibt den statischen Rückfall und den manuellen Vorrang, trennt Signalarten und Forschung und spielt zehn fiktive Fälle durch. Die feste Ansicht bleibt der Ausgangspunkt. Ein erklärbarer, widerrufbarer Vorschlag an fester Stelle bleibt Vergleichskandidat. Umsetzung und Tests mit Teilnehmenden sind zurückgestellt. H-C07 bleibt offen.
+
 ### RM-09 — Konsolidierung, Design Patterns und Produkttransfer (0.9)
 
 **Zweck:** reife Teile vorangegangener Arbeit konsolidieren, ohne die Philosophie zu einem übergroßen Toolkit zu machen oder alle bestehenden Produkte zu belasten.

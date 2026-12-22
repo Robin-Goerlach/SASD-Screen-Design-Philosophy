@@ -34,3 +34,5 @@ Investigate conflicting data, thresholds, averaging, hysteresis, manual lock, pr
 What data is required and justified by the benefit? How can learning remain local, data-minimizing and transparent? How can we distinguish habit, routine, domain importance and interaction errors? When is a suggestion helpful, when disruptive? Can users reject, undo, reset and switch off at any time? Which models or simple heuristics suffice? What long-term effects do suggestions, configuration and positional stability have on acceptance and work performance? No automatic assessment of individuals and no changes to permissions. No covert learning.
 
 Start research with small reproducible variants: stable view, user-configured quick access, subtle highlighting, explainable suggestion. Discuss further automated adaptation only with sufficient evidence. The actual technical architecture and roadmap remain open.
+
+**RM-08 outcome:** See the [design and evidence review](../guidelines/ADAPTIVE-WORKSPACES.md) for conditional patterns, the static fallback, paper cases and the proposed H-C07 comparison.

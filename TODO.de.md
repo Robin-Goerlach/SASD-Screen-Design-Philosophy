@@ -73,6 +73,8 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 
 Technisches Arbeitspaket RM-07 abgeschlossen (AUI-001, AUI-004, AUI-010). Das [RM-07-Ergebnis](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) dokumentiert Konfigurationen, Vergleich und Wiederherstellungsnachweise. Die Aufgaben bleiben für individuelle Zugänglichkeit, Produkttransfer und Akzeptanz offen.
 
+Entwurfs- und Evidenzprüfung zu RM-08 abgeschlossen. Siehe [statischen Rückfall, Evidenz und Vergleichsplan](guidelines/ADAPTIVE-WORKSPACES.de.md). Umsetzung, Prüfung mit Nutzenden sowie AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 und AUI-009 bleiben offen.
+
 ## 6. Weitere eigenständige Vertiefungen
 
 - [ ] **SDP-020** Unterstützende Eingabevalidierung: Zeitpunkt der Fehleranzeige, neutrale Pflichtfelder, positive Bestätigung, verständliche Korrekturhinweise; Farbe nicht als einziges Signal.

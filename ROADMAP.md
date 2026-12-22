@@ -200,6 +200,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 
 **Review criterion:** measured benefit beyond novelty, no unacceptable disruption or privacy risk, stable controls and user control maintained. If benefit or feasibility is insufficient, document the negative result or defer implementation; the rest of SDP remains usable.
 
+**Design and evidence review complete.** The [RM-08 review](guidelines/ADAPTIVE-WORKSPACES.md) specifies a static fallback and manual override, separates signal types and research, and walks through ten synthetic cases. The fixed view remains the baseline. An explainable, reversible suggestion in a fixed region is a comparison candidate. Implementation and participant testing are deferred. H-C07 remains open.
+
 ### RM-09 — Consolidation, design patterns and product transfer (0.9)
 
 **Purpose:** consolidate the mature parts of prior work without turning the philosophy into an oversized toolkit or burdening all existing products.

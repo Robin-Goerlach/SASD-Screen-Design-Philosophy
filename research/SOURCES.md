@@ -44,3 +44,7 @@ The original leads are listed above, with an update on SRC-003. The following en
 - Concepts in README files are partly drafts, not validated UI findings. A complete visual review of all projects and websites remains open.
 
 For systematic review, create a separate entry per source using the [literature template](../templates/LITERATURE.md); do not infer universal design rules from a URL or abstract alone.
+
+## Full texts reviewed for RM-08
+
+The [RM-08 evidence table](../guidelines/ADAPTIVE-WORKSPACES.md#3-evidence-from-separate-research-areas) records the primary sources reviewed on 2026-12-22, including the author full text for SRC-010 and the limits of transfer from AUI, VIS and URT.

@@ -44,3 +44,7 @@ Die ursprünglichen Rechercheansätze stehen oben, ergänzt um den Prüfstand zu
 - Konzepte in README-Dateien sind teilweise Entwürfe, keine validierten UI-Befunde. Eine vollständige visuelle Prüfung sämtlicher Projekte und Webseiten ist offen.
 
 Für systematische Auswertung je Quelle ein eigenes Blatt nach [Literaturvorlage](../templates/LITERATURE.de.md) anlegen; nicht allein aus einer URL oder einem Abstract universelle Gestaltungsregeln ableiten.
+
+## Für RM-08 geprüfte Volltexte
+
+Die [Evidenztabelle zu RM-08](../guidelines/ADAPTIVE-WORKSPACES.de.md#3-befunde-aus-getrennten-forschungssträngen) dokumentiert die am 22.12.2026 geprüften Primärquellen einschließlich der vollständigen Autorenfassung zu SRC-010 sowie Übertragungsgrenzen für AUI, VIS und URT.
