@@ -181,7 +181,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Explore configuration costs, discoverability, user explanation, preview/reset, manual override and safe fallback. Consider version migration and restoration of a familiar layout/accessible default.
 - Compare conventional fixed layout, user-managed quick access and customized views before considering automatic movement. Use H-C09 to assess benefits versus setup effort.
 
-**Progress:** Browser checks cover [workspace density](guidelines/WORKSPACE-PREFERENCES.md) preview, remembering and reset, plus optional per-workspace quick access. The keyboard comparison from the draft note found two extra Tab presses for the pinned path. Chromium checks cover distinct button names, the quick-access heading and status semantics. A manual pilot is documented. Acceptance, individual accessibility and setup effort remain open.
+**Technical work package complete.** The [RM-07 outcome](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome) documents the configuration model and compares the fixed default, compact view and pinned command. Chromium checks cover restoration, migration, storage failures, narrow layouts with enlarged text and forced colors, and accessibility tree semantics. The pinned command takes two extra Tab presses from the note. Keep the standard command as the baseline and the pin as a comparison variant. The manual pilot, screen-reader use, individual accessibility needs and H-C09 acceptance remain open.
 
 **Outputs:** configuration model and interaction guidance, restoration/compatibility test cases, one scoped comparison or decision against unnecessary configuration. No workspace platform mandated.
 

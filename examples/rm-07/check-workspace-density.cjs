@@ -89,6 +89,46 @@ async function compareKeyboardPaths(page, width) {
   console.log(`PASS keyboard comparison at ${width} CSS px: standard ${standardPath.length}, first pinned ${setupPath.length + firstPinnedPath.length} (including setup), reused pin ${repeatedPath.length} Tab presses`);
 }
 
+async function checkDisplayPreferences(page, width) {
+  await page.emulateMedia({ forcedColors: "active" });
+  await page.evaluate(() => { document.documentElement.style.fontSize = "200%"; });
+  assert.equal(await page.evaluate(() => matchMedia("(forced-colors: active)").matches), true);
+  assert.equal(await page.locator("body").evaluate((body) => getComputedStyle(body).fontSize), "32px");
+  const density = page.locator("#density");
+  const note = page.locator("#note");
+  const review = page.locator("#review");
+  const pin = page.locator("#pin-review");
+  const shortcut = page.locator("#quick-review");
+  const draft = "Entwurf bei vergrößerter Schrift.";
+  const checkFit = async () => {
+    const dimensions = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
+    assert.ok(dimensions[0] <= dimensions[1], `content width ${dimensions[0]} exceeds viewport ${dimensions[1]}`);
+  };
+
+  await checkFit();
+  await pin.press("Enter");
+  await note.fill(draft);
+  for (const mode of ["standard", "compact"]) {
+    await density.selectOption(mode);
+    await checkFit();
+    await note.focus();
+    await page.keyboard.press("Tab");
+    assert.equal(await review.evaluate((button) => button === document.activeElement), true);
+    assert.equal(await review.evaluate((button) => button.matches(":focus-visible")), true);
+    assert.equal(await review.evaluate((button) => getComputedStyle(button).outlineStyle), "solid");
+    await page.keyboard.press("Tab");
+    await page.keyboard.press("Tab");
+    assert.equal(await shortcut.evaluate((button) => button === document.activeElement), true);
+    await page.keyboard.press("Enter");
+    assert.match(await page.locator("#work-status").innerText(), /zur Prüfung markiert/);
+    assert.equal(await note.inputValue(), draft);
+    await checkFit();
+  }
+  await pin.press("Enter");
+  await page.emulateMedia({ forcedColors: null });
+  console.log(`PASS 200% root text size and forced colors at ${width} CSS px`);
+}
+
 async function check(browser, width) {
   const page = await browser.newPage({ viewport: { width, height: 720 } });
   const errors = [];
@@ -111,6 +151,8 @@ async function check(browser, width) {
     await page.route(url, (route) => route.fulfill({ contentType: "text/html; charset=utf-8", body: source }));
     await page.goto(url);
     await compareKeyboardPaths(page, width);
+    await page.reload();
+    await checkDisplayPreferences(page, width);
     await page.reload();
     assert.equal(await select.inputValue(), "standard");
     assert.equal(await quick.isVisible(), false);
@@ -204,6 +246,40 @@ async function check(browser, width) {
     assert.equal(await quick.isVisible(), false);
     assert.match(await quickStatus.innerText(), /unbekannt/);
     assert.equal(await page.evaluate((k) => localStorage.getItem(k), quickKey("inspection")), "retired-command");
+
+    // Loading valid values can succeed even when a later storage operation fails.
+    await page.evaluate(({ densityKey, pinnedKey }) => {
+      localStorage.setItem(densityKey, '{"version":2,"density":"compact"}');
+      localStorage.setItem(pinnedKey, "mark-for-review");
+    }, { densityKey: key("inspection"), pinnedKey: quickKey("inspection") });
+    await page.reload();
+    assert.equal(await select.inputValue(), "compact");
+    assert.equal(await quick.isVisible(), true);
+    await page.evaluate(() => {
+      Storage.prototype.setItem = () => { throw new DOMException("Test write failure", "QuotaExceededError"); };
+      Storage.prototype.removeItem = () => { throw new DOMException("Test removal failure", "SecurityError"); };
+    });
+    await note.fill("Entwurf bei Speicherfehler.");
+    await reset.press("Enter");
+    assert.equal(await select.inputValue(), "standard");
+    assert.match(await status.innerText(), /konnte nicht entfernt werden/);
+    await remember.press("Enter");
+    assert.match(await status.innerText(), /konnte nicht gemerkt werden/);
+    await pin.press("Enter");
+    assert.equal(await quick.isVisible(), false);
+    assert.match(await quickStatus.innerText(), /nur bis zum nächsten Laden/);
+    assert.equal(await note.inputValue(), "Entwurf bei Speicherfehler.");
+    assert.equal(await local("inspection"), '{"version":2,"density":"compact"}');
+    await page.reload();
+    assert.equal(await select.inputValue(), "compact");
+    assert.equal(await quick.isVisible(), true);
+
+    await page.evaluate((k) => localStorage.setItem(k, "{"), key("inspection"));
+    await page.reload();
+    assert.equal(await select.inputValue(), "standard");
+    assert.match(await status.innerText(), /nicht lesbar/);
+    assert.equal(await local("inspection"), "{");
+    assert.equal(await quick.isVisible(), true);
 
     await page.goto("about:blank");
     await page.setContent(source);

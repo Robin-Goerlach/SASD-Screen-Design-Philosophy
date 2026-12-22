@@ -2,7 +2,7 @@
 
 [Deutsch](WORKSPACE-PREFERENCES.de.md)
 
-First design slice for [RM-07](../ROADMAP.md), AUI-001, AUI-004 and AUI-010. The prototype provides two independent, user-controlled preferences to investigate H-C09. The standard view is ready to use on the first visit.
+Technical work package for [RM-07](../ROADMAP.md), AUI-001, AUI-004 and AUI-010. The prototype provides two independent, user-controlled preferences to investigate H-C09. The standard view is ready to use on the first visit.
 
 | Action | Behavior |
 |---|---|
@@ -42,6 +42,31 @@ The automated check inspects Chromium's accessibility tree at 320 and 1,100 CSS 
 3. With the participant's usual assistive technology where applicable, find “Schnellzugriff” using region or heading navigation. After pinning, check whether the screen reader exposes both button names in its list of controls and whether the shortcut is reachable from the heading. On an unmarked order, activate the shortcut and check for the confirmation from the order section. Unpin and check whether focus remains on the settings button, the removal feedback is announced and the shortcut disappears from the controls list. Record the browser, assistive technology and input method with the observation.
 
 The pilot is pending. Apply the [provisional ethics review](../ethics/RESEARCH-ETHICS.md) before involving people and keep personal observations out of the public repository. Evaluate acceptance, discovery and accessibility separately from the Tab counts.
+
+## RM-07 work package outcome
+
+The prototype uses a stable core: workspace and order identification, the standard review command and its effect, and the draft and filter for the current order. List spacing and the optional second route belong to the configurable presentation. Preferences are stored independently per workspace in the local browser. Restore Standard clears density only. Unpin clears quick access only. Both operations preserve in-page work. Product implementations must keep authorization, safety-critical controls and domain state independent of presentation settings.
+
+| Compared choice | Observed in the prototype | Disposition |
+| --- | --- | --- |
+| Standard density, standard command | Usable on first open. One Tab from the note to the command. | Use as the prototype baseline. |
+| Compact density, standard command | Shorter list rows with the same records, text size, command and keyboard order. Preview and reset are reversible. | Retain as an optional view. A denser list may help with overview; individual benefit remains open. |
+| Pinned command, either density | Same review action. Three Tabs from the note after setup. Discoverability from other starting points is still open. | Keep as a comparison variant. This position offers no sequential keyboard saving and provides no basis for enabling the pin by default. |
+
+Favorites beyond the demonstrated pin, saved filter views, workspace rearrangement and task-specific expert depth remain product-dependent candidates. Choose a candidate when a recurring task supplies an observable problem and a fixed default is available for comparison. The prototype uses no context signals or learning.
+
+| Restoration and compatibility case | Expected behavior, reproduced in Chromium |
+| --- | --- |
+| Preview, remember, reload | Reload restores the explicitly saved density. Temporary preview changes stay within the page session. |
+| Switch workspace; reset density or unpin | The active workspace gets its own preferences. The independent or other workspace setting and the draft remain intact. |
+| Known older density format | Read version 1 and write version 2 on explicit save. |
+| Unknown or malformed stored data | Load the default or omit the unknown pin. Preserve the stored value until an explicit save or reset for that preference. |
+| Storage unavailable; writes or removals fail | Give feedback. Current-page changes remain usable. If removal failed, a saved preference may appear again on reload. |
+| 200% root text size with forced colors | At 320 and 1,100 CSS pixels, both density modes fit horizontally. The standard action and pin are keyboard operable and the standard command retains a focus outline. |
+
+The browser check initially reproduced horizontal overflow at 320 CSS pixels with 200% root text size. Wrapping long text and bounding padding and button widths resolved it in the rerun. Forced colors and text sizing were browser emulations. They provide targeted technical evidence for AUI-004 and AUI-010. Product transfer, actual assistive technology and H-C09 acceptance require separate evidence.
+
+For RM-08, carry forward the stable default, manual override and scoped reset as design inputs. The first design comparison can contrast a fixed view with a predictable, reversible suggestion while keeping command positions stable. Reuse the RM-07 focus, fallback and continuity checks. Any behavior-based or environment-based prototype follows the authorization and evidence gates in the [roadmap](../ROADMAP.md#rm-08--adaptive-interfaces-and-integration-of-optional-research-08).
 
 ## Technical walkthrough — 2026-12-19
 

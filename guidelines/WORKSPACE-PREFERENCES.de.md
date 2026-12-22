@@ -2,7 +2,7 @@
 
 [English](WORKSPACE-PREFERENCES.md)
 
-Erster Ausschnitt für [RM-07](../ROADMAP.de.md), AUI-001, AUI-004 und AUI-010. Das Muster bietet zwei unabhängige, benutzergesteuerte Einstellungen zur Untersuchung von H-C09. Die Standardansicht ist beim ersten Aufruf direkt nutzbar.
+Technisches Arbeitspaket für [RM-07](../ROADMAP.de.md), AUI-001, AUI-004 und AUI-010. Das Muster bietet zwei unabhängige, benutzergesteuerte Einstellungen zur Untersuchung von H-C09. Die Standardansicht ist beim ersten Aufruf direkt nutzbar.
 
 | Aktion | Verhalten |
 |---|---|
@@ -42,6 +42,31 @@ Die automatisierte Prüfung liest bei 320 und 1.100 CSS-Pixeln den Barrierefreih
 3. Wo zutreffend, mit dem gewohnten Hilfsmittel der Person „Schnellzugriff“ über Bereiche oder Überschriften aufsuchen. Nach dem Anheften prüfen, ob der Screenreader beide Namen in seiner Schaltflächenliste bereitstellt und ob der Schnellzugriff von der Überschrift aus erreichbar ist. Auf einem unmarkierten Auftrag den Schnellzugriff ausführen und auf die Bestätigung aus dem Auftragsbereich achten. Aktion lösen und prüfen, ob der Fokus auf der Einstellschaltfläche bleibt, die Rückmeldung angesagt wird und der Schnellzugriff aus der Schaltflächenliste verschwindet. Browser, Hilfsmittel und Eingabemethode zur Beobachtung festhalten.
 
 Der Pilotversuch steht aus. Vor der Beteiligung von Personen die [vorläufige Ethikprüfung](../ethics/RESEARCH-ETHICS.de.md) anwenden und personenbezogene Beobachtungen außerhalb des öffentlichen Repositorys halten. Akzeptanz, Auffindbarkeit und Zugänglichkeit getrennt von den Tab-Schritten beurteilen.
+
+## Ergebnis des Arbeitspakets RM-07
+
+Der stabile Kern des Musters umfasst die Erkennung von Arbeitsbereich und Auftrag, den Standardbefehl und seine Wirkung sowie Entwurf und Filter des aktuellen Auftrags. Listenabstände und der optionale zweite Zugang gehören zur konfigurierbaren Darstellung. Die Präferenzen werden getrennt je Arbeitsbereich im lokalen Browser gespeichert. „Standard wiederherstellen“ löscht nur die Dichteinstellung, „Prüfaktion lösen“ nur den Schnellzugriff. Beide Vorgänge erhalten die laufende Arbeit auf der Seite. In Produkten müssen Berechtigungen, sicherheitskritische Befehle und Fachdaten von Darstellungspräferenzen unabhängig bleiben.
+
+| Verglichene Variante | Beobachtung im Muster | Schlussfolgerung |
+| --- | --- | --- |
+| Standarddichte, Standardbefehl | Beim ersten Aufruf direkt nutzbar. Ein Tab-Schritt von der Notiz zum Befehl. | Als Ausgangspunkt des Musters verwenden. |
+| Kompakte Dichte, Standardbefehl | Kürzere Listenzeilen bei gleichen Einträgen, Schriftgrößen, Befehlen und gleicher Tab-Reihenfolge. Vorschau und Rückkehr zum Standard sind möglich. | Als optionale Ansicht beibehalten. Eine dichtere Liste kann den Überblick unterstützen. Der individuelle Nutzen bleibt offen. |
+| Angehefteter Befehl, beide Dichten | Dieselbe Prüfaktion. Auch nach der Einrichtung drei Tab-Schritte ab der Notiz. Die Auffindbarkeit von anderen Ausgangspunkten bleibt offen. | Als Vergleichsvariante beibehalten. Diese Position spart beim Tabben keine Schritte und liefert keinen Grund für ein Anheften ab Werk. |
+
+Weitere Favoriten, gespeicherte Filteransichten, frei anordenbare Arbeitsbereiche und aufgabenbezogene Expertentiefe bleiben produktabhängige Kandidaten. Eine Variante lohnt sich zur Prüfung, wenn bei einer wiederkehrenden Aufgabe ein beobachtbares Problem vorliegt und ein fester Standard als Vergleich verfügbar ist. Das Muster nutzt keine Kontextsignale und kein Lernen.
+
+| Wiederherstellungs- und Kompatibilitätsfall | Erwartetes und in Chromium reproduziertes Verhalten |
+| --- | --- |
+| Vorschau, Merken, Neuladen | Beim Neuladen wird die ausdrücklich gemerkte Dichte wiederhergestellt. Eine Vorschau gilt für die laufende Seite. |
+| Arbeitsbereich wechseln, Dichte zurücksetzen oder Aktion lösen | Jeder Arbeitsbereich hat eigene Präferenzen. Die jeweils andere Einstellung, die Einstellungen des anderen Arbeitsbereichs und der Entwurf bleiben erhalten. |
+| Bekanntes älteres Format für die Dichte | Version 1 lesen und beim ausdrücklichen Merken Version 2 schreiben. |
+| Unbekannte oder beschädigte gespeicherte Daten | Standard laden oder unbekannten Schnellzugriff ausblenden. Den gespeicherten Wert bis zum ausdrücklichen Merken oder Zurücksetzen der betroffenen Einstellung erhalten. |
+| Speicher fehlt, Schreiben oder Löschen scheitert | Rückmeldung geben. Änderungen für die laufende Seite bleiben nutzbar. Nach erfolglosem Löschen kann eine gemerkte Einstellung beim Neuladen erneut erscheinen. |
+| 200 % Grundschriftgröße mit erzwungenen Systemfarben | Beide Dichten passen bei 320 und 1.100 CSS-Pixeln horizontal ins Fenster. Standardbefehl und Schnellzugriff lassen sich per Tastatur bedienen. Der Standardbefehl behält einen sichtbaren Fokusrahmen. |
+
+Die Browserprüfung zeigte zunächst horizontalen Überlauf bei 320 CSS-Pixeln und 200 % Grundschriftgröße. Nach dem Umbruch langer Texte und der Begrenzung von Innenabständen und Schaltflächenbreiten trat er im erneuten Test nicht mehr auf. Grundschriftgröße und Systemfarben wurden im Browser emuliert. Die Prüfung liefert technische Evidenz für AUI-004 und AUI-010. Produkttransfer, tatsächliche Hilfsmittelnutzung und Akzeptanz gemäß H-C09 brauchen eigene Nachweise.
+
+Für RM-08 dienen der stabile Standard, der manuelle Vorrang und das gezielte Zurücksetzen als Ausgangspunkte. Ein erster Designvergleich kann einer festen Ansicht einen vorhersehbaren, widerrufbaren Vorschlag bei stabilen Befehlspositionen gegenüberstellen. Die RM-07-Prüfungen zu Fokus, Rückfall und Arbeitskontinuität lassen sich wiederverwenden. Für einen verhaltens- oder umgebungsbezogenen Prototyp gelten die Freigabe- und Prüfschritte der [Roadmap](../ROADMAP.de.md#rm-08--adaptive-oberflächen-und-integration-optionaler-forschung-08).
 
 ## Technischer Probelauf — 2026-12-19
 

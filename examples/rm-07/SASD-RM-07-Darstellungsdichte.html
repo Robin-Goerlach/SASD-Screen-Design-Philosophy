@@ -8,15 +8,15 @@
   <style>
     :root { font: 1rem/1.5 system-ui, sans-serif; color: #162936; background: #edf2f5; }
     * { box-sizing: border-box; }
-    body { margin: 0; }
-    main { max-width: 44rem; margin: auto; padding: 1rem; }
-    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; overflow-wrap: anywhere; }
+    body { margin: 0; overflow-wrap: anywhere; }
+    main { max-width: 44rem; margin: auto; padding: min(1rem, 5vw); }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; }
     h2 { font-size: 1.15rem; margin: 0; }
     p { margin: .25rem 0 .75rem; }
     .card { padding: clamp(.85rem, 3vw, 1.35rem); border: 1px solid #bacbd5; border-radius: .6rem; background: white; }
     .row { display: flex; flex-wrap: wrap; gap: .55rem; margin: .7rem 0; }
     button, select, textarea { font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .35rem .65rem; background: white; }
-    button { cursor: pointer; font-weight: 650; }
+    button { max-width: 100%; cursor: pointer; font-weight: 650; }
     .primary { color: white; background: #143f55; }
     :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
     label { display: block; font-weight: 650; }

@@ -37,3 +37,4 @@
 - Freiwilligen [Schnellzugriff je Arbeitsbereich](guidelines/WORKSPACE-PREFERENCES.de.md) ergänzt und im Browser geprüft.
 - [Standardbefehl und Schnellzugriff per Tastatur](guidelines/WORKSPACE-PREFERENCES.de.md#tastaturvergleich-für-h-c09) verglichen und den Ablauf für einen späteren Pilotversuch dokumentiert.
 - Die beiden Schaltflächen für die Prüfaktion unterscheidbar beschriftet und Überschrift, Fokus und Statusbereiche in Chromium geprüft.
+- Das [technische Arbeitspaket RM-07](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) abgeschlossen, Überlauf bei 200 % Grundschriftgröße im schmalen Fenster behoben und erzwungene Systemfarben sowie teilweise Speicherfehler geprüft.

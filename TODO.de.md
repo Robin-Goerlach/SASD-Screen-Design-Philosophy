@@ -71,7 +71,7 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 - [ ] **AUI-007** Benutzergesteuerte Anpassung, kontextabhängige Regeln, lernende Vorschläge und automatische Änderungen unterscheiden. Selbstlernende Verfahren als eigenständige Forschung behandeln.
 - [ ] **AUI-008** Vorschläge erklärbar, ablehnbar, widerrufbar und abschaltbar gestalten; seltene wichtige Funktionen niemals aufgrund ihrer Nutzungshäufigkeit automatisch entfernen. Datenschutz für lokale Nutzungsmodelle untersuchen.
 
-Stand zu RM-07 (AUI-001, AUI-004, AUI-010): [Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) und freiwilliger Schnellzugriff je Arbeitsbereich technisch geprüft. Produkttransfer und Akzeptanzprüfung sind offen.
+Technisches Arbeitspaket RM-07 abgeschlossen (AUI-001, AUI-004, AUI-010). Das [RM-07-Ergebnis](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) dokumentiert Konfigurationen, Vergleich und Wiederherstellungsnachweise. Die Aufgaben bleiben für individuelle Zugänglichkeit, Produkttransfer und Akzeptanz offen.
 
 ## 6. Weitere eigenständige Vertiefungen
 
