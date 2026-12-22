@@ -31,6 +31,7 @@ Every active document has a complete English and German version. Both are mainta
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | Practical design | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Candidate patterns and transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Tasks and open questions | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Decisions | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
 | Presentation architecture | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |

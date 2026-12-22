@@ -42,3 +42,7 @@
 ## In Arbeit — RM-08
 
 - Die [Entwurfs- und Evidenzprüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) mit statischem Rückfall, manuellem Vorrang, drei Forschungszusammenfassungen, zehn Prüffällen auf Papier und einem abgegrenzten Vergleichsplan abgeschlossen.
+
+## In Arbeit — RM-09
+
+- [Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) und [Produkttransferprüfung](guidelines/PRODUCT-TRANSFER.de.md) ergänzt. Acht Browser-Prüfskripte erneut ausgeführt, den Desktop-Vorschlag für den Development Standard geprüft und seine ausstehende Einbindung festgehalten.

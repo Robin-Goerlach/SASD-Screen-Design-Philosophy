@@ -42,3 +42,7 @@
 ## Unreleased — RM-08
 
 - Completed the [design and evidence review](guidelines/ADAPTIVE-WORKSPACES.md), with a static fallback, manual precedence, three research summaries, ten paper test cases and a bounded comparison plan.
+
+## Unreleased — RM-09
+
+- Added the [candidate pattern catalog](guidelines/DESIGN-PATTERNS.md) and [product transfer review](guidelines/PRODUCT-TRANSFER.md). Reran eight browser scripts, verified the Development Standard desktop proposal and recorded its outstanding integration.

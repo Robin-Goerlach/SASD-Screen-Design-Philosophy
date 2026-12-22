@@ -216,6 +216,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Prüfkriterium:** praktische Rückmeldungen und Grenzen fließen in Patterns ein; widersprechende Evidenz und Änderungen bleiben nachvollziehbar; Architektur- und Forschungsvorschläge bleiben angemessen.
 
+**Konsolidierung zur Prüfung abgeschlossen.** Der [RM-09-Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) enthält fünf Kandidaten mit Evidenz und Grenzen. Die [Transferprüfung](guidelines/PRODUCT-TRANSFER.de.md) berücksichtigt kleine Werkzeuge und komplexe Arbeitsbereiche, priorisiert Produktprüfungen, verifiziert den informativen Desktop-Vorschlag und hält Zuständigkeiten sowie künftige Routing-Prüfungen fest. Acht Browser-Prüfskripte wurden erneut ausgeführt. Produktänderungen, Evidenz mit Teilnehmenden und die automatische Prompt-Auswahl bleiben offen.
+
 ### RM-10 — Entscheidung über reife Philosophie (1.0)
 
 **Zweck:** entscheiden, ob eine stabile 1.0-Fassung gerechtfertigt ist und wie sie sich zu anderen SASD-Standards verhält.

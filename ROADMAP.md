@@ -216,6 +216,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 
 **Review criterion:** practical feedback and limitations inform the patterns; conflicting evidence and changes are traceable; architectural and research proposals remain proportionate.
 
+**Consolidation complete for review.** The [RM-09 pattern catalog](guidelines/DESIGN-PATTERNS.md) records five candidates, evidence and limits. The [transfer review](guidelines/PRODUCT-TRANSFER.md) distinguishes small tools and complex workspaces, prioritizes product reviews, verifies the informative desktop proposal and records responsibility and future routing checks. Eight browser scripts were rerun. Product changes, participant evidence and automated prompt routing remain open.
+
 ### RM-10 — Mature philosophy decision (1.0)
 
 **Purpose:** decide whether a stable 1.0 edition is justified and how it should relate to other SASD standards.

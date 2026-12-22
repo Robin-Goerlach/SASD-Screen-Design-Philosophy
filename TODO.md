@@ -75,6 +75,8 @@ RM-07 technical work package complete (AUI-001, AUI-004, AUI-010). The [RM-07 ou
 
 RM-08 design and evidence review complete. See the [static fallback, evidence and comparison plan](guidelines/ADAPTIVE-WORKSPACES.md). Implementation, validation with users and AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 and AUI-009 remain open.
 
+RM-09 consolidation complete for review (SDP-041, SDP-043). See the [five candidates](guidelines/DESIGN-PATTERNS.md) and [prioritized transfer review](guidelines/PRODUCT-TRANSFER.md). Product verification and future pattern revisions remain open.
+
 ## 6. Further independent investigations
 
 - [ ] **SDP-020** Supportive input validation: timing of errors, neutral required fields, positive confirmation and clear correction guidance; not color alone.

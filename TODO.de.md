@@ -75,6 +75,8 @@ Technisches Arbeitspaket RM-07 abgeschlossen (AUI-001, AUI-004, AUI-010). Das [R
 
 Entwurfs- und Evidenzprüfung zu RM-08 abgeschlossen. Siehe [statischen Rückfall, Evidenz und Vergleichsplan](guidelines/ADAPTIVE-WORKSPACES.de.md). Umsetzung, Prüfung mit Nutzenden sowie AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 und AUI-009 bleiben offen.
 
+Konsolidierung zu RM-09 zur Prüfung abgeschlossen (SDP-041, SDP-043). Siehe [fünf Musterkandidaten](guidelines/DESIGN-PATTERNS.de.md) und [priorisierte Transferprüfung](guidelines/PRODUCT-TRANSFER.de.md). Produktprüfung und künftige Überarbeitung der Muster bleiben offen.
+
 ## 6. Weitere eigenständige Vertiefungen
 
 - [ ] **SDP-020** Unterstützende Eingabevalidierung: Zeitpunkt der Fehleranzeige, neutrale Pflichtfelder, positive Bestätigung, verständliche Korrekturhinweise; Farbe nicht als einziges Signal.
