@@ -34,3 +34,4 @@
 ## Unreleased — RM-07
 
 - Added and browser-tested [optional workspace density](guidelines/WORKSPACE-PREFERENCES.md) with independent preferences, preview, reset and migration.
+- Added and browser-tested [optional per-workspace quick access](guidelines/WORKSPACE-PREFERENCES.md).

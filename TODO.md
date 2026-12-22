@@ -71,7 +71,7 @@ This document preserves outstanding ideas from the discussion to date. It is not
 - [ ] **AUI-007** Distinguish user-controlled adaptation, contextual rules, learned suggestions and automatic changes. Treat self-learning methods as separate research.
 - [ ] **AUI-008** Make suggestions explainable, rejectable, reversible and switchable off; never automatically remove important rare functions because of their frequency of use. Investigate privacy for local usage models.
 
-RM-07 progress (AUI-001, AUI-004, AUI-010): [workspace density](guidelines/WORKSPACE-PREFERENCES.md) with explicit adoption and standard reset was technically checked. Product transfer and acceptance remain open.
+RM-07 progress (AUI-001, AUI-004, AUI-010): [workspace density](guidelines/WORKSPACE-PREFERENCES.md) and optional per-workspace quick access were technically checked. Product transfer and acceptance remain open.
 
 ## 6. Further independent investigations
 

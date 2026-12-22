@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
-  <title>RM-07 · Darstellungsdichte</title>
+  <title>RM-07 · Darstellungsdichte und Schnellzugriff</title>
   <style>
     :root { font: 1rem/1.5 system-ui, sans-serif; color: #162936; background: #edf2f5; }
     * { box-sizing: border-box; }
@@ -26,6 +26,9 @@
     .records li { padding: .75rem 0; border-top: 1px solid #bacbd5; }
     .compact .records li { padding-block: .3rem; }
     .preferences { margin-top: .9rem; }
+    .quick-access { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid #bacbd5; }
+    #quick-review { margin-top: .4rem; }
+    #pin-review { margin-top: .4rem; }
     .hint { color: #435969; }
   </style>
 </head>
@@ -59,6 +62,12 @@
       <textarea id="note" rows="3"></textarea>
       <button id="review" class="primary" type="button">Auftrag zur Prüfung markieren</button>
       <p id="work-status" role="status"></p>
+      <section class="quick-access" aria-labelledby="quick-title">
+        <h2 id="quick-title">Schnellzugriff</h2>
+        <button id="pin-review" type="button">Prüfaktion anheften</button>
+        <button id="quick-review" type="button" hidden>Auftrag zur Prüfung markieren</button>
+        <p id="quick-status" role="status"></p>
+      </section>
     </section>
   </main>
   <script>
@@ -74,6 +83,10 @@
         entries: ["Ersatzteil bestellen", "Termin abstimmen", "Wartungsbericht ergänzen"], draft: "", marked: false }
     };
     const storageKey = (id) => "SASD-RM-07:density:" + id;
+    const pinReview = byId("pin-review");
+    const quickReview = byId("quick-review");
+    const quickKey = (id) => "SASD-RM-07:quick-access:" + id;
+    const reviewCommand = "mark-for-review";
     const current = () => workspaces[workspace.value];
     const validDensity = (value) => value === "standard" || value === "compact";
 
@@ -100,6 +113,23 @@
       byId("preference-status").textContent = message;
     }
 
+    function readQuickAccess(id) {
+      try {
+        const value = localStorage.getItem(quickKey(id));
+        if (value === reviewCommand) return { pinned: true, quickMessage: "Prüfaktion angeheftet." };
+        if (value !== null) return { pinned: false, quickMessage: "Gespeicherte Aktion ist unbekannt." };
+      } catch {
+        return { pinned: false, quickMessage: "Schnellzugriff konnte nicht geladen werden." };
+      }
+      return { pinned: false, quickMessage: "Keine Aktion angeheftet." };
+    }
+
+    function showQuickAccess() {
+      quickReview.hidden = !current().pinned;
+      pinReview.textContent = current().pinned ? "Prüfaktion lösen" : "Prüfaktion anheften";
+      byId("quick-status").textContent = current().quickMessage;
+    }
+
     function renderWorkspace() {
       const context = current();
       byId("work-title").textContent = context.title;
@@ -113,9 +143,12 @@
       note.value = context.draft;
       byId("work-status").textContent = context.marked ? "Auftrag ist zur Prüfung markiert." : "";
       showDensity(context.message);
+      showQuickAccess();
     }
 
-    for (const [id, context] of Object.entries(workspaces)) Object.assign(context, readPreference(id));
+    for (const [id, context] of Object.entries(workspaces)) {
+      Object.assign(context, readPreference(id), readQuickAccess(id));
+    }
     workspace.addEventListener("change", renderWorkspace);
     note.addEventListener("input", () => { current().draft = note.value; });
     density.addEventListener("change", () => {
@@ -142,10 +175,27 @@
       }
       showDensity(current().message);
     });
-    byId("review").addEventListener("click", () => {
+    pinReview.addEventListener("click", () => {
+      const context = current();
+      context.pinned = !context.pinned;
+      const key = quickKey(workspace.value);
+      const message = context.pinned ? "Prüfaktion angeheftet." : "Prüfaktion gelöst.";
+      try {
+        if (context.pinned) localStorage.setItem(key, reviewCommand);
+        else localStorage.removeItem(key);
+        context.quickMessage = message;
+      } catch {
+        context.quickMessage = message + " Änderung gilt nur bis zum nächsten Laden.";
+      }
+      showQuickAccess();
+    });
+
+    function markForReview() {
       current().marked = true;
       byId("work-status").textContent = "Auftrag ist zur Prüfung markiert.";
-    });
+    }
+    byId("review").addEventListener("click", markForReview);
+    quickReview.addEventListener("click", markForReview);
     renderWorkspace();
   </script>
 </body>

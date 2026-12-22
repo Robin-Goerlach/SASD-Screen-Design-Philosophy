@@ -34,3 +34,4 @@
 ## In Arbeit — RM-07
 
 - [Optionale Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) mit getrennten Einstellungen, Vorschau, Reset und Versionswechsel im Browser geprüft.
+- Freiwilligen [Schnellzugriff je Arbeitsbereich](guidelines/WORKSPACE-PREFERENCES.de.md) ergänzt und im Browser geprüft.
