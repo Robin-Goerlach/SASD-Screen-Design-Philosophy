@@ -16,6 +16,7 @@ async function compareKeyboardPaths(page, width) {
   const quickStatus = quickRegion.getByRole("status");
   const workStatus = page.locator("#work").getByRole("status").filter({ hasText: /zur Prüfung markiert/ });
   const commandName = "Auftrag zur Prüfung markieren";
+  const shortcutName = commandName + " (Schnellzugriff)";
   const draft = "Dichtung zuerst prüfen.";
   const focusPath = async (expectedIds) => {
     for (const id of expectedIds) {
@@ -25,8 +26,19 @@ async function compareKeyboardPaths(page, width) {
     await page.keyboard.press("Enter");
   };
 
+  const accessibility = await page.context().newCDPSession(page);
+  const readTree = async () => {
+    const { nodes } = await accessibility.send("Accessibility.getFullAXTree");
+    return nodes.filter((node) => !node.ignored);
+  };
+  const property = (node, name) => node.properties.find((entry) => entry.name === name)?.value.value;
+  const initialTree = await readTree();
+  const region = initialTree.find((node) => node.role.value === "region" && node.name?.value === "Schnellzugriff");
+  assert.ok(region);
+  assert.ok(initialTree.some((node) => node.parentId === region.nodeId &&
+    node.role.value === "heading" && node.name.value === "Schnellzugriff" && property(node, "level") === 2));
   assert.equal(await page.getByRole("button", { name: commandName, exact: true }).count(), 1);
-  assert.doesNotMatch(await quickRegion.ariaSnapshot(), new RegExp(commandName));
+  assert.equal(await quickRegion.getByRole("button", { name: shortcutName, exact: true }).count(), 0);
   await note.fill(draft);
   const standardPath = ["review"];
   await focusPath(standardPath);
@@ -39,7 +51,23 @@ async function compareKeyboardPaths(page, width) {
   await focusPath(setupPath);
   assert.equal(await workStatus.count(), 0);
   assert.match(await quickStatus.innerText(), /angeheftet/);
-  assert.match(await quickRegion.ariaSnapshot(), new RegExp('button "' + commandName + '"'));
+  assert.equal(await quickRegion.getByRole("button", { name: shortcutName, exact: true }).count(), 1);
+  assert.equal(await page.getByRole("button", { name: commandName, exact: true }).count(), 1);
+  const pinnedTree = await readTree();
+  const pinnedRegion = pinnedTree.find((node) => node.role.value === "region" && node.name?.value === "Schnellzugriff");
+  assert.ok(pinnedRegion);
+  const regionNodes = pinnedTree.filter((node) => node.parentId === pinnedRegion.nodeId);
+  assert.ok(regionNodes.some((node) => node.role.value === "button" &&
+    node.name.value === shortcutName && property(node, "focusable")));
+  assert.ok(regionNodes.some((node) => node.role.value === "button" &&
+    node.name.value === "Prüfaktion lösen" && property(node, "focused")));
+  const quickFeedback = regionNodes.find((node) => node.role.value === "status");
+  const orderFeedback = pinnedTree.find((node) => node.role.value === "status" && node.parentId === pinnedRegion.parentId);
+  for (const feedback of [quickFeedback, orderFeedback]) {
+    assert.ok(feedback);
+    assert.equal(property(feedback, "live"), "polite");
+    assert.equal(property(feedback, "atomic"), true);
+  }
   assert.equal(await note.inputValue(), draft);
   const firstPinnedPath = ["quick-review"];
   await focusPath(firstPinnedPath);
@@ -54,7 +82,10 @@ async function compareKeyboardPaths(page, width) {
   await page.keyboard.press("Shift+Tab");
   await page.keyboard.press("Enter");
   assert.match(await quickStatus.innerText(), /gelöst/);
-  assert.doesNotMatch(await quickRegion.ariaSnapshot(), new RegExp(commandName));
+  assert.equal(await quickRegion.getByRole("button", { name: shortcutName, exact: true }).count(), 0);
+  assert.equal(await page.getByRole("button", { name: commandName, exact: true }).count(), 1);
+  await accessibility.detach();
+  console.log(`PASS Chromium accessibility tree at ${width} CSS px: named region and heading, distinct commands, focus and live regions`);
   console.log(`PASS keyboard comparison at ${width} CSS px: standard ${standardPath.length}, first pinned ${setupPath.length + firstPinnedPath.length} (including setup), reused pin ${repeatedPath.length} Tab presses`);
 }
 

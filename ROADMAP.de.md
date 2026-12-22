@@ -181,7 +181,7 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Konfigurationskosten, Auffindbarkeit, Erklärbarkeit, Vorschau/Reset, manuelle Übersteuerung und sicheren Fallback betrachten. Versionsmigration und Wiederherstellung vertrauter Anordnung/zugänglicher Standardansicht berücksichtigen.
 - Konventionelles festes Layout, nutzergesteuerten Schnellzugriff und individuell konfigurierte Ansichten vor automatischen Positionsänderungen vergleichen. Mit H-C09 Nutzen gegen Einrichtungsaufwand prüfen.
 
-**Arbeitsstand:** [Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) und freiwilliger Schnellzugriff je Arbeitsbereich im Browser geprüft. Von der Entwurfsnotiz aus benötigt der Schnellzugriff zwei zusätzliche Tab-Schritte. Ein manueller Pilotversuch ist dokumentiert. Akzeptanz, individuelle Zugänglichkeit und Einrichtungsaufwand bleiben offen.
+**Arbeitsstand:** [Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) und freiwilliger Schnellzugriff je Arbeitsbereich im Browser geprüft. Von der Entwurfsnotiz aus benötigt der Schnellzugriff zwei zusätzliche Tab-Schritte. Chromium-Prüfungen decken unterscheidbare Schaltflächennamen, die Überschrift des Schnellzugriffs und die Auszeichnung der Statusmeldungen ab. Ein manueller Pilotversuch ist dokumentiert. Akzeptanz, individuelle Zugänglichkeit und Einrichtungsaufwand bleiben offen.
 
 **Ergebnisse:** Konfigurationsmodell und Interaktionsempfehlungen, Testfälle zu Wiederherstellung/Kompatibilität, ein begrenzter Vergleich oder Entscheidung gegen unnötige Konfiguration. Keine Pflicht-Workspace-Plattform.
 

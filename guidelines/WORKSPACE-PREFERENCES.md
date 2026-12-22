@@ -29,13 +29,17 @@ Each run starts from the focused draft note on the same unmarked fictional order
 | First use of quick access, including pinning | 3 | 2 |
 | Use of the saved pin after reload | 3 | 1 |
 
-The pinned command takes two extra Tab presses from the note even after setup. That result applies to this layout and starting point. The browser check also verifies that the named quick-access region exposes the button only while it is pinned. Browser semantics give a basis for a screen reader check in a real setup.
+The pinned command takes two extra Tab presses from the note even after setup. That result applies to this layout and starting point. The browser check also verifies that the named quick-access region exposes the button only while it is pinned.
+
+Chromium exposes “Schnellzugriff” as a named region with a level-two heading. After pinning, its command appears as “Auftrag zur Prüfung markieren (Schnellzugriff)”. The standard command retains “Auftrag zur Prüfung markieren”. The extra text identifies the route in a list of buttons that omits surrounding context. Both buttons invoke the same action.
+
+The automated check inspects Chromium's accessibility tree at 320 and 1,100 CSS pixels. It confirms the two button names, focus on the pin control after pinning, the absence of the shortcut after unpinning, and that both feedback elements are polite, atomic status regions. Actual screen-reader navigation and speech output remain to be checked.
 
 ### Manual walkthrough for a later pilot
 
 1. Open a fresh browser session with browser storage available and standard density. In workspace “Prüfung”, type the same fictional note for each run. Ask the person to mark the order using the standard command in one condition and via quick access in the other. Let them first find the controls unaided. Vary condition order across participants with a fresh session per condition and record which came first.
 2. In the quick-access condition, reload after the first mark and enter the same note again before using the saved pin. Then unpin and verify that the action remains available through the standard control. Record separately whether the person could discover, set up, reuse and remove the pin, what help they needed and whether it disrupted their task.
-3. With the participant's usual assistive technology where applicable, check whether navigating by region or heading changes the route, whether the two controls can be understood in context, and whether focus and feedback are perceptible when pinning, invoking and unpinning. Record the browser, assistive technology and input method with the observation.
+3. With the participant's usual assistive technology where applicable, find “Schnellzugriff” using region or heading navigation. After pinning, check whether the screen reader exposes both button names in its list of controls and whether the shortcut is reachable from the heading. On an unmarked order, activate the shortcut and check for the confirmation from the order section. Unpin and check whether focus remains on the settings button, the removal feedback is announced and the shortcut disappears from the controls list. Record the browser, assistive technology and input method with the observation.
 
 The pilot is pending. Apply the [provisional ethics review](../ethics/RESEARCH-ETHICS.md) before involving people and keep personal observations out of the public repository. Evaluate acceptance, discovery and accessibility separately from the Tab counts.
 
