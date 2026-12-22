@@ -35,3 +35,4 @@
 
 - [Optionale Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) mit getrennten Einstellungen, Vorschau, Reset und Versionswechsel im Browser geprüft.
 - Freiwilligen [Schnellzugriff je Arbeitsbereich](guidelines/WORKSPACE-PREFERENCES.de.md) ergänzt und im Browser geprüft.
+- [Standardbefehl und Schnellzugriff per Tastatur](guidelines/WORKSPACE-PREFERENCES.de.md#tastaturvergleich-für-h-c09) verglichen und den Ablauf für einen späteren Pilotversuch dokumentiert.

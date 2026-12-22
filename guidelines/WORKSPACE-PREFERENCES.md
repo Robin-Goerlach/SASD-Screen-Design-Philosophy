@@ -19,7 +19,25 @@ No action is pinned on first use. The quick-access section lets users pin and un
 
 The browser stores the selection per workspace. Resetting density preserves the pinned action. The prototype ignores an unknown stored command until the user makes a new selection. If storage fails, the interface reports that the change applies until the next load.
 
-For a later H-C09 comparison, use the standard command and then complete the same review task after independently pinning the command. Assess discovery, setup effort, repeated use and removal in the relevant workflow. The technical check covers keyboard focus, switching workspaces, reloading and use without available storage.
+## Keyboard comparison for H-C09
+
+Each run starts from the focused draft note on the same unmarked fictional order. The [Playwright check](../examples/rm-07/check-workspace-density.cjs) uses forward Tab navigation and verifies identical review feedback on all three paths.
+
+| Path from the focused note | Tab presses | Enter presses |
+| --- | ---: | ---: |
+| Standard command | 1 | 1 |
+| First use of quick access, including pinning | 3 | 2 |
+| Use of the saved pin after reload | 3 | 1 |
+
+The pinned command takes two extra Tab presses from the note even after setup. That result applies to this layout and starting point. The browser check also verifies that the named quick-access region exposes the button only while it is pinned. Browser semantics give a basis for a screen reader check in a real setup.
+
+### Manual walkthrough for a later pilot
+
+1. Open a fresh browser session with browser storage available and standard density. In workspace “Prüfung”, type the same fictional note for each run. Ask the person to mark the order using the standard command in one condition and via quick access in the other. Let them first find the controls unaided. Vary condition order across participants with a fresh session per condition and record which came first.
+2. In the quick-access condition, reload after the first mark and enter the same note again before using the saved pin. Then unpin and verify that the action remains available through the standard control. Record separately whether the person could discover, set up, reuse and remove the pin, what help they needed and whether it disrupted their task.
+3. With the participant's usual assistive technology where applicable, check whether navigating by region or heading changes the route, whether the two controls can be understood in context, and whether focus and feedback are perceptible when pinning, invoking and unpinning. Record the browser, assistive technology and input method with the observation.
+
+The pilot is pending. Apply the [provisional ethics review](../ethics/RESEARCH-ETHICS.md) before involving people and keep personal observations out of the public repository. Evaluate acceptance, discovery and accessibility separately from the Tab counts.
 
 ## Technical walkthrough — 2026-12-19
 

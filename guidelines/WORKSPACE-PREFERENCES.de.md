@@ -19,7 +19,25 @@ Beim ersten Aufruf ist keine Aktion angeheftet. Im Bereich „Schnellzugriff“ 
 
 Die Auswahl wird pro Arbeitsbereich im Browser gespeichert. Beim Zurücksetzen der Dichte bleibt die angeheftete Aktion erhalten. Eine unbekannte gespeicherte Aktion wird übergangen, bis die Person eine neue Auswahl trifft. Falls das Speichern fehlschlägt, meldet die Oberfläche, dass die Änderung nur bis zum nächsten Laden gilt.
 
-Für einen späteren Vergleich unter H-C09 dieselbe Prüfaufgabe einmal über den Standardbefehl und einmal nach eigenständigem Anheften ausführen. Auffindbarkeit, Aufwand der Einrichtung, wiederholte Nutzung und Lösen im jeweiligen Arbeitsablauf beurteilen. Die technische Prüfung deckt Tastaturfokus, Arbeitsbereichswechsel, Wiederherstellung nach Neuladen und den Betrieb ohne verfügbaren Speicher ab.
+## Tastaturvergleich für H-C09
+
+Jeder Durchlauf beginnt mit dem Fokus in der Entwurfsnotiz desselben unmarkierten fiktiven Auftrags. Die [Playwright-Prüfung](../examples/rm-07/check-workspace-density.cjs) verwendet die Tabulatortaste in Vorwärtsrichtung und prüft auf allen drei Wegen dieselbe Rückmeldung zur Markierung.
+
+| Weg ab fokussierter Notiz | Tab | Eingabetaste |
+| --- | ---: | ---: |
+| Standardbefehl | 1 | 1 |
+| Erster Schnellzugriff einschließlich Anheften | 3 | 2 |
+| Gemerkter Schnellzugriff nach dem Neuladen | 3 | 1 |
+
+Der angeheftete Befehl erfordert von der Notiz aus auch nach der Einrichtung zwei zusätzliche Tab-Schritte. Das Ergebnis gilt für diese Anordnung und diesen Ausgangspunkt. Die Browserprüfung bestätigt außerdem, dass der benannte Bereich „Schnellzugriff“ den Befehl nur im angehefteten Zustand bereitstellt. Die geprüfte Browsersemantik dient als Grundlage für eine Prüfung mit einem Screenreader in einer realen Umgebung.
+
+### Manueller Ablauf für einen späteren Pilotversuch
+
+1. Eine frische Browsersitzung mit verfügbarem Browserspeicher und Standarddichte öffnen. Für jeden Durchlauf im Arbeitsbereich „Prüfung“ dieselbe fiktive Notiz eingeben. Die Person soll den Auftrag einmal über den Standardbefehl und einmal über den Schnellzugriff markieren und beide Bedienelemente zunächst selbst finden. Die Reihenfolge zwischen den Teilnehmenden variieren und je Variante eine frische Sitzung verwenden. Festhalten, welche Variante zuerst kam.
+2. In der Variante mit Schnellzugriff nach der ersten Markierung neu laden, dieselbe Notiz eingeben und die gemerkte Aktion erneut verwenden. Danach die Aktion lösen und prüfen, ob sie über den Standardbefehl erreichbar bleibt. Getrennt festhalten, ob die Person den Schnellzugriff finden, einrichten, erneut verwenden und lösen konnte, ob sie Hilfe brauchte und ob der Ablauf die Aufgabe unterbrach.
+3. Wo zutreffend, mit dem gewohnten Hilfsmittel der Person prüfen, ob Navigation über Bereiche oder Überschriften den Weg verändert, ob die beiden Schaltflächen im Kontext verständlich sind und ob Fokus und Rückmeldung beim Anheften, Ausführen und Lösen wahrnehmbar bleiben. Browser, Hilfsmittel und Eingabemethode zur Beobachtung festhalten.
+
+Der Pilotversuch steht aus. Vor der Beteiligung von Personen die [vorläufige Ethikprüfung](../ethics/RESEARCH-ETHICS.de.md) anwenden und personenbezogene Beobachtungen außerhalb des öffentlichen Repositorys halten. Akzeptanz, Auffindbarkeit und Zugänglichkeit getrennt von den Tab-Schritten beurteilen.
 
 ## Technischer Probelauf — 2026-12-19
 

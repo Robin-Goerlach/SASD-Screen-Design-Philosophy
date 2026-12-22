@@ -35,3 +35,4 @@
 
 - Added and browser-tested [optional workspace density](guidelines/WORKSPACE-PREFERENCES.md) with independent preferences, preview, reset and migration.
 - Added and browser-tested [optional per-workspace quick access](guidelines/WORKSPACE-PREFERENCES.md).
+- Compared [standard and pinned keyboard paths](guidelines/WORKSPACE-PREFERENCES.md#keyboard-comparison-for-h-c09) and recorded a walkthrough for a later pilot.

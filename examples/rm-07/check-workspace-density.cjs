@@ -10,6 +10,54 @@ const url = "https://rm07.example.invalid/workspace";
 const quickKey = (name) => "SASD-RM-07:quick-access:" + name;
 const key = (name) => "SASD-RM-07:density:" + name;
 
+async function compareKeyboardPaths(page, width) {
+  const note = page.getByRole("textbox", { name: "Entwurfsnotiz für diesen Auftrag" });
+  const quickRegion = page.getByRole("region", { name: "Schnellzugriff" });
+  const quickStatus = quickRegion.getByRole("status");
+  const workStatus = page.locator("#work").getByRole("status").filter({ hasText: /zur Prüfung markiert/ });
+  const commandName = "Auftrag zur Prüfung markieren";
+  const draft = "Dichtung zuerst prüfen.";
+  const focusPath = async (expectedIds) => {
+    for (const id of expectedIds) {
+      await page.keyboard.press("Tab");
+      assert.equal(await page.evaluate(() => document.activeElement.id), id);
+    }
+    await page.keyboard.press("Enter");
+  };
+
+  assert.equal(await page.getByRole("button", { name: commandName, exact: true }).count(), 1);
+  assert.doesNotMatch(await quickRegion.ariaSnapshot(), new RegExp(commandName));
+  await note.fill(draft);
+  const standardPath = ["review"];
+  await focusPath(standardPath);
+  const standardFeedback = await workStatus.innerText();
+
+  // Start each comparison at the same note on a fresh, unmarked record.
+  await page.reload();
+  await note.fill(draft);
+  const setupPath = ["review", "pin-review"];
+  await focusPath(setupPath);
+  assert.equal(await workStatus.count(), 0);
+  assert.match(await quickStatus.innerText(), /angeheftet/);
+  assert.match(await quickRegion.ariaSnapshot(), new RegExp('button "' + commandName + '"'));
+  assert.equal(await note.inputValue(), draft);
+  const firstPinnedPath = ["quick-review"];
+  await focusPath(firstPinnedPath);
+  assert.equal(await workStatus.innerText(), standardFeedback);
+
+  await page.reload();
+  await note.fill(draft);
+  const repeatedPath = ["review", "pin-review", "quick-review"];
+  await focusPath(repeatedPath);
+  assert.equal(await workStatus.innerText(), standardFeedback);
+  assert.equal(await note.inputValue(), draft);
+  await page.keyboard.press("Shift+Tab");
+  await page.keyboard.press("Enter");
+  assert.match(await quickStatus.innerText(), /gelöst/);
+  assert.doesNotMatch(await quickRegion.ariaSnapshot(), new RegExp(commandName));
+  console.log(`PASS keyboard comparison at ${width} CSS px: standard ${standardPath.length}, first pinned ${setupPath.length + firstPinnedPath.length} (including setup), reused pin ${repeatedPath.length} Tab presses`);
+}
+
 async function check(browser, width) {
   const page = await browser.newPage({ viewport: { width, height: 720 } });
   const errors = [];
@@ -31,6 +79,8 @@ async function check(browser, width) {
   try {
     await page.route(url, (route) => route.fulfill({ contentType: "text/html; charset=utf-8", body: source }));
     await page.goto(url);
+    await compareKeyboardPaths(page, width);
+    await page.reload();
     assert.equal(await select.inputValue(), "standard");
     assert.equal(await quick.isVisible(), false);
     await pin.press("Enter");
