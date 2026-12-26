@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RM-16 – Kontrollierte Auftragssteuerung</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#152735;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:clamp(12px,3vw,32px)}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}
+h2{font-size:1.15rem;margin:0 0 .6rem}p{margin:.5rem 0}section{background:white;border:1px solid #c5ced5;border-radius:8px;padding:1rem;margin:1rem 0}
+button,select{font:inherit;max-width:100%;padding:.45rem .7rem;border:1px solid #6c8494;border-radius:5px;background:white;color:#152735}button{cursor:pointer}button:disabled,select:disabled{opacity:.6;cursor:default}
+.primary{background:#154f6c;color:white}:focus-visible{outline:3px solid #146f96;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}label{display:block}progress{width:100%;height:1.2rem;accent-color:#154f6c}ul{padding:0;list-style:none}li{padding:.65rem 0;border-top:1px solid #d6dee4;overflow-wrap:anywhere;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+.meta{font-size:.92rem;color:#395366}#notice{min-height:1.5em}#cancel-review{border-left:4px solid #154f6c;padding-left:.6rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<h1>Dokumentindexierung</h1>
+<p>Ein simulierter Auftrag über fünf Dokumente. Anhalten oder abbrechen ist nur an sicheren Schrittgrenzen möglich.</p>
+<section aria-labelledby="job-heading"><h2 id="job-heading" tabindex="-1">Auftrag und Fortschritt</h2>
+<p id="identity">Noch kein Auftrag gestartet.</p>
+<p id="phase" role="status" aria-atomic="true"></p>
+<label for="progress">Bestätigt abgeschlossene Einzelschritte (einschließlich Ablehnungen)</label>
+<progress id="progress" value="0" max="5"></progress>
+<p id="counts"></p><p id="active"></p>
+<div class="controls"><button id="start" class="primary">Auftrag starten</button><button id="pause">Pause anfordern</button><button id="resume">Fortsetzen</button><button id="cancel">Abbruch prüfen</button></div>
+<div id="cancel-review" hidden><p>Auftrag beenden, sobald der laufende Schritt geklärt ist? Bereits ausgeführte Wirkungen werden nicht rückgängig gemacht. Nicht begonnene Schritte entfallen.</p><div class="controls"><button id="keep">Auftrag beibehalten</button><button id="confirm-cancel">Abbruch anfordern</button></div></div>
+<p id="notice"></p>
+</section>
+<section aria-labelledby="results-heading"><h2 id="results-heading">Einzelergebnisse</h2><ul id="rows"></ul></section>
+<section aria-labelledby="test-heading"><h2 id="test-heading">Teststeuerung (nur Muster)</h2><p>Die manuelle Teststeuerung simuliert Schrittbeginn und Dienstantwort ohne Zeitgeber, Hintergrunddienst oder echte Dateien.</p>
+<div class="controls"><button id="begin">Nächsten Schritt beginnen</button><div><label for="mode">Schrittantwort</label><select id="mode"><option value="normal">Bestätigter Erfolg</option><option value="reject">Bestätigte Ablehnung</option><option value="lost">Antwort nach Wirkung verloren</option><option value="drop-before">Vor Ausführung verloren</option><option value="wrong">Falsches Ziel im Beleg</option></select></div><button id="deliver">Schrittantwort zustellen</button></div>
+<div class="controls"><button id="lookup">Status abfragen (nur lesend)</button><div><label for="lookup-mode">Statusantwort</label><select id="lookup-mode"><option value="normal">Normal</option><option value="lost">Antwort verloren</option><option value="wrong">Falsche Abfrage-ID</option></select></div><button id="deliver-lookup">Statusantwort zustellen</button></div>
+<details><summary>Testorakel: ausgeführte Wirkungen (kein Bestätigungsbeleg)</summary><pre id="oracle"></pre></details>
+</section>
+</main><script src="job-model.js"></script><script>
+'use strict';
+const m=JobModel.create(),$=id=>document.getElementById(id);
+const phases={idle:'Bereit',running:'Läuft',pausing:'Pause angefordert – laufender Schritt noch offen',paused:'Pausiert – Fortsetzung möglich',canceling:'Abbruch angefordert – laufender Schritt noch offen',canceled:'Abgebrochen – Teilergebnisse bleiben erhalten',blocked:'Ungeklärter Schritt – Verarbeitung gesperrt',completed:'Alle Schritte bestätigt abgeschlossen'};
+const states={success:'Erfolg bestätigt',rejected:'Ablehnung bestätigt','in-flight':'Laufend – Antwort ausstehend',unknown:'Ungeklärt','not-run':'Nicht ausgeführt',waiting:'Noch nicht begonnen'};
+let cancelReview=false,notice='';
+function render(focusId){
+  const v=m.view();$('identity').textContent=v.job?'Auftrag '+v.job.id+' · feste Zielliste: '+v.total+' Dokumente':'Noch kein Auftrag gestartet.';
+  $('phase').textContent=phases[v.phase]+(v.phase==='completed'&&v.rejected?' (mit Ablehnungen)':'')+(v.phase==='blocked'&&v.intent?' · '+(v.intent==='cancel'?'Abbruch':'Pause')+' angefordert, noch nicht bestätigt':'');
+  $('progress').value=v.confirmed;
+  $('counts').textContent=v.confirmed+' / '+v.total+' bestätigt abgeschlossen · '+v.success+' erfolgreich · '+v.rejected+' abgelehnt · '+v.waiting+' noch nicht begonnen · '+v.notRun+' nicht ausgeführt';
+  $('active').textContent=v.pending?'Laufend: '+v.pending.target+' / '+v.pending.stepId:v.uncertain?'Ungeklärt: '+v.uncertain.target+' / '+v.uncertain.stepId+(v.checking?' · Statusabfrage '+v.checking.lookupId+' ausstehend':' · Status abfragen; nicht erneut ausführen.'):'Kein laufender oder ungeklärter Schritt.';
+  $('rows').replaceChildren();for(const r of v.rows){const li=document.createElement('li'),title=document.createElement('strong'),status=document.createElement('span');li.dataset.target=r.id;title.textContent=r.name+' ('+r.id+')';status.textContent=states[r.status];li.append(title,status);$('rows').append(li);}
+  $('start').disabled=v.phase!=='idle';$('pause').disabled=v.phase!=='running';$('resume').disabled=v.phase!=='paused';
+  $('cancel').disabled=!['running','pausing','paused','blocked'].includes(v.phase)||v.intent==='cancel';
+  $('cancel-review').hidden=!cancelReview;$('notice').textContent=notice;
+  // While cancellation preview is open, freeze other harness and job commands.
+  $('begin').disabled=cancelReview||v.phase!=='running'||!!v.pending;
+  $('deliver').disabled=cancelReview||!v.pending;$('mode').disabled=cancelReview||!v.pending;
+  $('lookup').disabled=cancelReview||v.phase!=='blocked'||!!v.checking;
+  $('deliver-lookup').disabled=cancelReview||!v.checking;$('lookup-mode').disabled=cancelReview||!v.checking;
+  if(cancelReview)for(const id of ['start','pause','resume','cancel'])$(id).disabled=true;
+  $('oracle').textContent=v.oracle.length?v.oracle.join('\n'):'Keine Wirkung.';
+  if(focusId)$(focusId).focus();
+}
+function act(fn,message){if(fn()){notice=message;render('job-heading');}}
+$('start').onclick=()=>act(m.start,'Auftrag angelegt; noch kein Schritt bestätigt.');
+$('pause').onclick=()=>act(m.requestPause,'Pause gilt erst nach einer geklärten Schrittgrenze.');
+$('resume').onclick=()=>act(m.resume,'Fortsetzung desselben Auftrags.');
+$('cancel').onclick=()=>{cancelReview=true;render('keep');};
+$('keep').onclick=()=>{cancelReview=false;notice='Abbruch nicht angefordert.';render('cancel');};
+$('confirm-cancel').onclick=()=>{cancelReview=false;act(m.requestCancel,'Abbruchentscheidung erfasst; Teilergebnisse bleiben erhalten.');};
+$('begin').onclick=()=>act(m.begin,'Ein Schritt begonnen; noch nicht als abgeschlossen gezählt.');
+$('deliver').onclick=()=>{const s=m.view().pending;if(s)act(()=>m.settle(s,m.execute(s,$('mode').value)),'Schrittantwort ausgewertet.');};
+$('lookup').onclick=()=>act(m.beginLookup,'Nur lesende Statusabfrage; kein weiterer Schritt gestartet.');
+$('deliver-lookup').onclick=()=>{const l=m.view().checking;if(l)act(()=>m.settleLookup(l,m.read(l,$('lookup-mode').value)),'Statusantwort ausgewertet; keine automatische Fortsetzung.');};
+render();
+</script></body></html>
