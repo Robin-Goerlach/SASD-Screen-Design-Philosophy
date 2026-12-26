@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## Integriert — RM-18 (26.12.2026)
+
+- PR #19 mit erhaltener Abstammung gemergt. [Merge- und Branchprüfung](decisions/RM-18-MERGE-REVIEW.de.md): 135/135 Dateien überprüft, 119/119 Nicht-Browsertests erneut bestanden, gehostete 23/23 Prüfscripte am unveränderten technischen Stand bestätigt; 19 Branches ohne exklusive Commits. Keine Löschung ausgeführt. Kein Release oder normative Übernahme.
+
+
 ## In Arbeit — RM-18-Abschlusskandidat (26.12.2026)
 
 - [Reifeprüfung](decisions/RM-18-READINESS.de.md) für beide Phasen; kumulative Abstammung #12–#18, erhobene Vertragsgrenzen, D-32 und offene RM-10-Gates bewahrt.

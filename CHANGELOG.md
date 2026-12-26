@@ -1,5 +1,10 @@
 # Changelog
 
+## Integrated — RM-18 (2026-12-26)
+
+- PR #19 merged with ancestry preserved. [Merge and branch audit](decisions/RM-18-MERGE-REVIEW.md): 135/135 files verified, 119/119 non-browser tests rerun successfully, hosted 23/23 scripts confirmed at unchanged technical revision; 19 branches without unique commits. No deletion performed. No release or normative adoption.
+
+
 ## In progress — RM-18 closeout candidate (2026-12-26)
 
 - [Readiness review](decisions/RM-18-READINESS.md) across both phases; cumulative ancestry #12–#18, reconciled contract boundaries, D-32 and open RM-10 gates preserved.

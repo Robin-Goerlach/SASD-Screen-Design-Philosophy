@@ -104,3 +104,5 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 **RM-17 working proposal:** [Context-sensitive notification, warning and error management](../guidelines/NOTICE-MANAGEMENT.md) derived from RM-12/RM-13/RM-16. Alternatives considered; synthetic candidate with stable condition identity, separate state and acknowledgement, revision-bound resolution and contextual channel routing. No binding notice policy, demonstrated burden reduction or actual service guarantee; owner review pending. D-32 unchanged.
 
 **RM-18 working proposal (D-32 addendum):** [consolidation and readiness](RM-18-READINESS.md) with verified cumulative history, contract comparison, targeted RM-12 correction and [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md). 23/23 scripts passed, but no actual P/U evidence, binding change or 1.0. Keep Foundation 0.1; owner decides merge, status, naming and any release.
+
+**RM-18 integration addendum (2026-12-26, D-32):** [PR #19 merge and cleanup review](RM-18-MERGE-REVIEW.md) documents the authorized repository merge, not a binding adoption. Version, name, open product and release gates unchanged.

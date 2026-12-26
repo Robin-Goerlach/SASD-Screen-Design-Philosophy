@@ -38,7 +38,7 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **New milestone candidate:** [RM-17 — Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md). Technical and documentary work completed; 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed. Owner and product/service/assistive review pending.
 
-**Second-phase closeout candidate:** [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md) with [15-check template](templates/PRODUCT-TRANSFER-CHECKLIST.md) for implementation, merge and release. 23/23 scripts passed; RM-12 uncertainty gap corrected. Technical/documentary candidate; owner review, integration, actual product/assistive evidence and release pending.
+**Second-phase closeout candidate:** [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md) with [15-check template](templates/PRODUCT-TRANSFER-CHECKLIST.md) for implementation, merge and release. 23/23 scripts passed; RM-12 uncertainty gap corrected. Technically/documentarily reviewed and integrated into main through PR #19. [Merge and branch audit](decisions/RM-18-MERGE-REVIEW.md); actual product/assistive evidence, maintenance ownership and release pending.
 
 ## Documentation and research
 

@@ -38,7 +38,7 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Neuer Meilensteinkandidat:** [RM-17 — Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md). Technisch und dokumentarisch bearbeitet; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
 
-**Abschlusskandidat zweite Phase:** [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md) mit [15-Punkte-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) für Entwicklung, Merge und Release. 23/23 Prüfscripte bestanden; RM-12-Lücke bei ungewissem Ausgang korrigiert. Technischer/dokumentarischer Kandidat; Inhaberprüfung, Integration, reale Produkt-/Hilfsmittelnachweise und Freigabe offen.
+**Abschlusskandidat zweite Phase:** [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md) mit [15-Punkte-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) für Entwicklung, Merge und Release. 23/23 Prüfscripte bestanden; RM-12-Lücke bei ungewissem Ausgang korrigiert. Technisch/dokumentarisch geprüft und durch PR #19 in main integriert. [Merge- und Branchprüfung](decisions/RM-18-MERGE-REVIEW.de.md); reale Produkt-/Hilfsmittelnachweise, Pflegeverantwortung und Freigabe offen.
 
 ## Dokumentation und Forschung
 
