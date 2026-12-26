@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-15-Kandidat (26.12.2026)
+
+- [Sichere Rücknahme bestätigter Aktionen](guidelines/ACTION-REVERSAL.de.md) als vorgeschlagener Folgemeilenstein: beleggebundene Einzelziel-Kompensation mit neuer Revision und eigener Auftrags-ID, Konflikt/Ablehnung/Ungewissheit getrennt; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-15-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
 ## In Arbeit — RM-14-Kandidat (26.12.2026)
 
 - [Expliziter Auswahlumfang und sichere Sammelaktionen](guidelines/BATCH-SCOPE.de.md) als vorgeschlagener Folgemeilenstein: fester Geltungsbereich, seitenübergreifende Auswahl, unveränderliche Ziel-/Revisionsliste, zielbezogene Ergebnisse und lokale Sperre ungeklärter IDs; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich.

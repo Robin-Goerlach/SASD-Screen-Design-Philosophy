@@ -1,5 +1,11 @@
 # Changelog
 
+## In progress — RM-15 candidate (2026-12-26)
+
+- [Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md) as proposed follow-on milestone: receipt-bound single-target compensation with new revision and distinct command ID, conflict/rejection/uncertainty distinct; 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-15 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
 ## In progress — RM-14 candidate (2026-12-26)
 
 - [Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md) as proposed follow-on milestone: fixed scope, cross-page selection, immutable target/revision list, per-target results and local unresolved-ID lock; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed.

@@ -74,3 +74,7 @@ The simulation calculates placement. Native monitor events, scaling and multi-wi
 ## Complementary selection and batch action contract (RM-14)
 
 [Explicit selection scope and safe batch actions](../guidelines/BATCH-SCOPE.md) extends stable identity to multiple records in one submitted search scope. Selection persists across pages and is cleared by filter change/refresh; confirmation binds exact IDs and revisions. Per-target results, unresolved IDs locked in the mock. Authorization, real processing and durable reconciliation remain product service responsibilities.
+
+## Complementary reversal contract (RM-15)
+
+[Safe reversal of confirmed actions](../guidelines/ACTION-REVERSAL.md) extends the action contract with a distinct receipt-bound domain action with expected revision and new outcome. No global rollback or replay on uncertainty. Authorization, downstream effects, atomic processing and durable reconciliation remain product service responsibilities.

@@ -193,3 +193,5 @@ Nach Integration: [RM-10-Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md)
 [RM-13-Kandidat](guidelines/UNCERTAIN-OPERATION.de.md) ergänzt technischen Nachweis für SDP-024, SDP-025, SDP-026 und SDP-028 (15/15 Modelltests, 6/6 Browserdurchgänge); keine dieser oder anderer Originalaufgaben abgeschlossen. Dauerhafter Dienst und tatsächliche Ergonomie-/Hilfsmittelnachweise offen.
 
 [RM-14-Kandidat](guidelines/BATCH-SCOPE.de.md) ergänzt technischen Nachweis für SDP-024, SDP-026, SDP-027 und SDP-028 (16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.
+
+[RM-15-Kandidat](guidelines/ACTION-REVERSAL.de.md) ergänzt technischen Nachweis für SDP-024, SDP-025, SDP-026, SDP-027 und SDP-028 (16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.

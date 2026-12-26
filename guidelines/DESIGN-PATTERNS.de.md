@@ -55,3 +55,7 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 ## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-03
 
 [RM-14-Auswahlumfang](BATCH-SCOPE.de.md) unterscheidet Treffer, sichtbare Seite, Gesamtauswahl und exakte Zielbestätigung. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-03
+
+[RM-15-Rücknahme](ACTION-REVERSAL.de.md) unterscheidet Abbruch, bestätigte Archivierung und eigenständige Reaktivierung mit neuer Revision. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.

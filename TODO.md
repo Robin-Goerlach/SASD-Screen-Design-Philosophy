@@ -192,3 +192,5 @@ After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) reco
 [RM-13 candidate](guidelines/UNCERTAIN-OPERATION.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026 and SDP-028 (15/15 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Durable service and actual ergonomic/assistive evidence pending.
 
 [RM-14 candidate](guidelines/BATCH-SCOPE.md) adds technical evidence relevant to SDP-024, SDP-026, SDP-027 and SDP-028 (16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-15 candidate](guidelines/ACTION-REVERSAL.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.

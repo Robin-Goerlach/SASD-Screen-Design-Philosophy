@@ -55,3 +55,7 @@ Use these candidates in a design review when there is a concrete task or frictio
 ## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
 
 [RM-14 selection scope](BATCH-SCOPE.md) distinguishes matches, visible page, total selection and exact target confirmation. 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
+
+[RM-15 reversal](ACTION-REVERSAL.md) distinguishes cancellation, confirmed archive and separate reactivation with a new revision. 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.

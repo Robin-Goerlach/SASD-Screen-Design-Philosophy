@@ -74,3 +74,7 @@ Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung
 ## Ergänzender Auswahl- und Sammelaktionsvertrag (RM-14)
 
 [Expliziter Auswahlumfang und sichere Sammelaktionen](../guidelines/BATCH-SCOPE.de.md) überträgt stabile Identität auf mehrere Datensätze im bestätigten Suchumfang. Die Auswahl ist seitenübergreifend, bei Filterwechsel/Refresh verworfen; Bestätigung bindet exakte IDs und Revisionen. Je Ziel getrennte Ergebnisse, ungeklärte IDs im Muster gesperrt. Berechtigungen, reale Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.
+
+## Ergänzender Rücknahmevertrag (RM-15)
+
+[Sichere Rücknahme bestätigter Aktionen](../guidelines/ACTION-REVERSAL.de.md) ergänzt den Aktionsvertrag um eine beleggebundene eigenständige Fachaktion mit erwarteter Revision und neuem Ergebnis. Keine globale Rücksetzung oder Wiederholung bei Ungewissheit. Rechteprüfung, Folgeeffekte, atomare Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.
