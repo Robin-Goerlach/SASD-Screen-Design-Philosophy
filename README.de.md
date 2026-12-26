@@ -24,7 +24,9 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Aktueller Stand (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) wurde durch PR #11 in main integriert. Die [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert 9/9 erfolgreiche Browserskripte nach Testkorrektur, begrenzten PIMS-Quellcodereview und verbleibende Praxis-/Freigabekriterien. Foundation 0.1 und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
 
-**Nächster Meilensteinkandidat:** [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md). Dokumentarisch ausgearbeitet, Inhaberprüfung und native Erprobung offen.
+**Meilensteinkandidat:** [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md). Dokumentarisch ausgearbeitet, Inhaberprüfung und native Erprobung offen.
+
+**Neuer Meilensteinkandidat:** [RM-12 — Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md). Technisch und dokumentarisch bearbeitet; 12 Modelltests und sechs neue Browserdurchgänge erfolgreich. Inhaberprüfung und native Erprobung offen.
 
 ## Dokumentation und Forschung
 
@@ -71,6 +73,8 @@ Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser ö
 - [Eingabevalidierung, Hilfe und Speicherweg](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
 - [VAL-01-Validierungsvergleich](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
 - [Arbeitsbereichsdichte und Schnellzugriff](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
+
+- [Kontextintegrität bei asynchroner Suche und Archivierung](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — zusätzlich [Modellskript](examples/rm-12/context-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 ## Arbeitsmodell
 

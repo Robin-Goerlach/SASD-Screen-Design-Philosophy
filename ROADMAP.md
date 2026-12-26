@@ -429,4 +429,8 @@ The RM-02 handover above is retained as historical planning and a concrete pendi
 
 ## 11. Second phase — proposed RM-11
 
-Under the instruction to continue development, [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) is added as a completed documentary candidate: RM-11.01 review depth, RM-11.02 evidence record, RM-11.03 interaction paths, RM-11.04 eight paper cases, RM-11.05 handover and maintenance. Owner review of the assignment and native rehearsal pending; no bypass of RM-10 gates. RM-12–RM-18 not yet defined.
+Under the instruction to continue development, [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) is added as a completed documentary candidate: RM-11.01 review depth, RM-11.02 evidence record, RM-11.03 interaction paths, RM-11.04 eight paper cases, RM-11.05 handover and maintenance. Owner review of the assignment and native rehearsal pending; no bypass of RM-10 gates. RM-12 is proposed in the follow-on step; RM-13–RM-18 not yet defined.
+
+## 12. Second phase — proposed RM-12
+
+[RM-12 — context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md) addresses the risk hypothesis from RM-10 and RM-11. RM-12.01 problem/alternatives, RM-12.02 state contract, RM-12.03 synthetic mock, RM-12.04 reproducible checks, RM-12.05 handover. Technical/documentary work completed: 12/12 model tests including six response orders each, 6/6 new browser walkthroughs, 9/9 older browser scripts passed again in the hosted run. No actual PIMS change or confirmed PIMS defect. Owner and native assistive/product review remain open. RM-10 gates and Foundation 0.1 unchanged; RM-13–RM-18 not yet defined.

@@ -90,3 +90,5 @@ Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../gu
 **Nachtrag 26.12.2026 zu D-32:** PR #11 integriert; [Nachprüfung](../research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis (9/9), PIMS-Quellcodereview und verbleibende Grenzen. Keine Änderung des Vorschlagsstatus.
 
 **RM-11-Arbeitsvorschlag:** [Review- und Evidenzpraxis](../guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) aus offenen RM-10-Praxis- und Pflegefragen entwickelt, als freiwilliger Kandidat, nicht als angenommener Standard. Zuordnung, Verantwortlichkeit und tatsächliche Nutzung zur Prüfung durch Inhaber offen.
+
+**RM-12-Arbeitsvorschlag:** [Kontextintegrität](../guidelines/CONTEXT-INTEGRITY.de.md) aus Risikohypothese asynchroner Antworten abgeleitet. Bloßen Abbruch und serielle Sperre als Alternativen erwogen; ausgewählten Kandidaten aus Anfragegeneration, stabiler Identität und ausdrücklicher Aktionsbindung technisch geprüft. Ergebnis synthetisch, kein nachgewiesener PIMS-Fehler, keine Pflichtvorgabe; Inhaberprüfung offen. D-32 unverändert.

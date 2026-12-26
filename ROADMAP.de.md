@@ -429,4 +429,8 @@ Die obige Übergabe zu RM-02 bleibt als historische Planung und konkrete offene 
 
 ## 11. Zweite Phase — Vorschlag RM-11
 
-Auf den Auftrag zur Weiterentwicklung hin ist [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als dokumentarisch bearbeiteter Kandidat ergänzt: RM-11.01 Prüftiefe, RM-11.02 Evidenzdatensatz, RM-11.03 Interaktionspfade, RM-11.04 acht Papierfälle, RM-11.05 Übergabe und Pflege. Inhaberprüfung der Zuordnung und native Erprobung offen; kein Umgehen der RM-10-Gates. RM-12–RM-18 noch nicht festgelegt.
+Auf den Auftrag zur Weiterentwicklung hin ist [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als dokumentarisch bearbeiteter Kandidat ergänzt: RM-11.01 Prüftiefe, RM-11.02 Evidenzdatensatz, RM-11.03 Interaktionspfade, RM-11.04 acht Papierfälle, RM-11.05 Übergabe und Pflege. Inhaberprüfung der Zuordnung und native Erprobung offen; kein Umgehen der RM-10-Gates. RM-12 ist im Folgeschritt vorgeschlagen; RM-13–RM-18 noch nicht festgelegt.
+
+## 12. Zweite Phase — Vorschlag RM-12
+
+[RM-12 — Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md) greift die Risikohypothese aus RM-10 und RM-11 auf. RM-12.01 Problem/Alternativen, RM-12.02 Zustandsvertrag, RM-12.03 synthetisches Muster, RM-12.04 reproduzierbare Prüfungen, RM-12.05 Übergabe. Technisch/dokumentarisch abgeschlossen: 12/12 Modelltests einschließlich je sechs Antwortreihenfolgen, 6/6 neue Browserdurchgänge, 9/9 ältere Browserskripte im gehosteten Lauf erneut bestanden. Keine reale PIMS-Änderung oder bestätigter PIMS-Defekt. Inhaberprüfung und native Hilfsmittel-/Produktprüfung offen. RM-10-Gates und Foundation 0.1 unverändert; RM-13–RM-18 noch nicht festgelegt.

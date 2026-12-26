@@ -1,5 +1,11 @@
 # Changelog
 
+## In progress — RM-12 candidate (2026-12-26)
+
+- [Context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md) as proposed follow-on milestone: state contract, local catalog, shared model, 12/12 model tests, 6/6 new browser walkthroughs and 9/9 older scripts successful.
+- Extended existing targeted GitHub Actions workflow for the exact RM-12 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
 ## In progress — RM-11 candidate (2026-12-26)
 
 - [Practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) as proposed follow-on milestone; five documentary subpackages, three review depths, seven workflow paths and eight paper cases. No new binding requirement or empirical validation; RM-10 gates remain.

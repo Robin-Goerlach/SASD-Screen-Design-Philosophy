@@ -186,3 +186,5 @@ The [maturity review](decisions/RM-10-READINESS.md) documents ten subpackages RM
 After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence and pending practical/owner criteria; all 74 checkboxes unchanged.
 
 [RM-11 candidate](guidelines/REVIEW-EVIDENCE-PRACTICE.md) supplements optional evidence handover; no new obligation and no change to original tasks.
+
+[RM-12 candidate](guidelines/CONTEXT-INTEGRITY.md) adds technical evidence relevant to SDP-024, SDP-026 and SDP-027 (12/12 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Native product/assistive evidence pending.

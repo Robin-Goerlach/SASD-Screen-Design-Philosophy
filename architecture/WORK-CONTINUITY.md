@@ -62,3 +62,7 @@ The presentation host restores window geometry independently of the active work 
 The [HTML simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) exposes seven configurations by keyboard. The [Playwright check](../examples/rm-05/check-window-recovery.cjs) passed at 1,100 and 320 CSS pixels. It compares target monitor and position after a disconnect, smaller area, valid negative position, overlapping replacement monitor, old layout, invalid size and unavailable configuration. Saved geometry and focus on the action were preserved. Run `node examples/rm-05/check-window-recovery.cjs` with Playwright and Chromium installed.
 
 The simulation calculates placement. Native monitor events, scaling and multi-window lifecycle remain product checks.
+
+## Complementary asynchronous context contract (RM-12)
+
+[Context integrity](../guidelines/CONTEXT-INTEGRITY.md) extends draft/revision continuity with request generations, stable action target binding and reload of current scope after a confirmed action. This is a technically checked synthetic candidate; atomic persistence, permissions and conflict handling remain product-service responsibilities.

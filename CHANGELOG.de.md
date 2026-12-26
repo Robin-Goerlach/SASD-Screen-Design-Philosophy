@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-12-Kandidat (26.12.2026)
+
+- [Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md) als vorgeschlagener Folgemeilenstein: Zustandsvertrag, lokaler Katalog, gemeinsames Modell, 12/12 Modelltests, 6/6 neue Browserdurchgänge und 9/9 ältere Skripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für den exakten RM-12-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
 ## In Arbeit — RM-11-Kandidat (26.12.2026)
 
 - [Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als vorgeschlagener Folgemeilenstein; fünf dokumentarische Teilpakete, drei Prüftiefen, sieben Arbeitsablaufpfade und acht Papierfälle. Keine neue verbindliche Vorgabe oder empirische Validierung; RM-10-Gates bleiben bestehen.

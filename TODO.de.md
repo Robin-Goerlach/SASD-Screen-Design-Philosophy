@@ -187,3 +187,5 @@ Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) dokumentiert zehn Teilpaket
 Nach Integration: [RM-10-Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis und offene Praxis-/Inhaberkriterien; alle 74 Checkboxen unverändert.
 
 [RM-11-Kandidat](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) ergänzt freiwillige Evidenzübergabe; keine neue Pflicht, keine Änderung der Originalaufgaben.
+
+[RM-12-Kandidat](guidelines/CONTEXT-INTEGRITY.de.md) ergänzt technischen Nachweis für SDP-024, SDP-026 und SDP-027 (12/12 Modelltests, 6/6 Browserdurchgänge); keine dieser oder anderer Originalaufgaben abgeschlossen. Nativer Produkt-/Hilfsmittelnachweis offen.

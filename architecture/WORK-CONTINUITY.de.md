@@ -62,3 +62,7 @@ Der Präsentationshost stellt Fenstergeometrie und aktiven Arbeitskontext getren
 In der [HTML-Simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) kann der Ablauf für sieben vorbereitete Konfigurationen per Tastatur ausgelöst werden. Die [Playwright-Prüfung](../examples/rm-05/check-window-recovery.cjs) bestand bei 1.100 und 320 CSS-Pixeln. Sie vergleicht Zielmonitor und Position nach Trennung, Verkleinerung, gültiger negativer Position, Ersatzmonitor, altem Layout, ungültiger Größe und ausstehender Konfiguration. Die gespeicherten Werte und der Fokus auf der Aktion blieben erhalten. Wiederholbar mit `node examples/rm-05/check-window-recovery.cjs` bei installiertem Playwright und Chromium.
 
 Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung und Lebenszyklus mehrerer Fenster bleiben Prüfaufgaben des Produkts.
+
+## Ergänzender asynchroner Kontextvertrag (RM-12)
+
+[Kontextintegrität](../guidelines/CONTEXT-INTEGRITY.de.md) ergänzt die Entwurfs-/Revisionskontinuität um Anfragegenerationen, stabile Aktionszielbindung und Neuladen des aktuellen Umfangs nach einer bestätigten Aktion. Dies ist ein technisch geprüfter synthetischer Kandidat; atomare Persistenz, Rechte und Konfliktbehandlung bleiben Verantwortung des Produktdienstes.

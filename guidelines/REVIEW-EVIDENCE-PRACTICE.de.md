@@ -83,3 +83,5 @@ Papierprobelaufergebnis: Alle acht Klassifikationen unterscheiden Methode, Ergeb
 | RM-11.05 | Zuständigkeitsgrenze, zweisprachige Pflege und sichere Übergabe dokumentiert. |
 
 Alle fünf dokumentarischen Abnahmekriterien bearbeitet. Inhaberprüfung dieses vorgeschlagenen Meilensteins und tatsächliche Anwendung in nativem Produktreview bleiben erforderlich, bevor Praxistauglichkeit behauptet wird. Keine Originalaufgabe wird automatisch abgeschlossen. Nächste konkrete Praxisaufgabe bleibt der RM-10-Windows-/Hilfsmittelprobelauf; diese Evidenzkonvention für die Übergabe nutzen. Spätere RM erst bei bestimmtem Bedarf und Inhaberentscheidung definieren, nicht um RM-10-Gates zu umgehen.
+
+**Nachtrag RM-12:** [Kontextintegrität](CONTEXT-INTEGRITY.de.md) greift RC-05 in einer synthetischen Prüfung auf (12/12 Modelltests, 6/6 Browserdurchgänge). PIMS-Risiko weiterhin nicht nativ reproduziert; kein produktweiter Erfolg oder Defekt behauptet.

@@ -24,7 +24,9 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Current status (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) was integrated into main through PR #11. The [follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records 9/9 successful browser scripts after a test correction, bounded PIMS source review and remaining practical/release gates. Foundation 0.1 and the informative status remain unchanged. No 1.0 release.
 
-**Next milestone candidate:** [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md). Documented; owner review and native rehearsal pending.
+**Milestone candidate:** [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md). Documented; owner review and native rehearsal pending.
+
+**New milestone candidate:** [RM-12 — context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md). Technical and documentary work completed; twelve model tests and six new browser walkthroughs passed. Owner review and native rehearsal pending.
 
 ## Documentation and research
 
@@ -71,6 +73,8 @@ Download the examples as HTML files and open them locally in a browser.
 - [Input validation, help and save path](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
 - [VAL-01 validation comparison](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
 - [Workspace density and quick access](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
+
+- [Context integrity during asynchronous search and archive](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — also download the [model script](examples/rm-12/context-model.js) into the same local directory.
 
 ## Working model
 

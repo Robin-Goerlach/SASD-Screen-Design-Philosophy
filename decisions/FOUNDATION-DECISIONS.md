@@ -90,3 +90,5 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 **Addendum 2026-12-26 to D-32:** PR #11 integrated; [follow-up](../research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence (9/9), PIMS source review and remaining limitations. Proposal status unchanged.
 
 **RM-11 working proposal:** [Review and evidence practice](../guidelines/REVIEW-EVIDENCE-PRACTICE.md) developed from open RM-10 practical and maintenance questions as an optional candidate, not an accepted standard. Assignment, responsibility and actual use pending owner review.
+
+**RM-12 working proposal:** [Context integrity](../guidelines/CONTEXT-INTEGRITY.md) derived from the asynchronous-response risk hypothesis. Considered cancellation-only and serial blocking alternatives; technically tested the selected request-generation, stable-identity and explicit-action-binding candidate. Synthetic evidence, no demonstrated PIMS defect or binding requirement; owner review pending. D-32 unchanged.
