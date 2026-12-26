@@ -117,6 +117,8 @@ Die [Gestaltungshilfe zu aufgabenbezogenen Ansichten](TASK-VIEWS.de.md) konkreti
 
 Ein roter Rahmen kann hilfreich, aber auch belastend sein. Ein grüner Rahmen kann Sicherheit vermitteln, aber viele grüne Rahmen erzeugen neue visuelle Unruhe. Nicht ausschließlich Farbe verwenden; auch Text, Symbol und zugängliche Zustandsbeschreibung. Keine Fehlermeldungswüste beim ersten Öffnen. Validität einer Formateingabe bedeutet nicht fachliche Richtigkeit. Vorbelegung (Datum, Projekt, zuletzt genutzter Wert, Vorlagen), Autovervollständigung und Vorschläge können Arbeit sparen; Herkunft und Verbindlichkeit müssen klar sein, folgenschwere Entscheidungen nicht unbemerkt übernehmen.
 
+Die [Gestaltungshilfe zur Eingabevalidierung](INPUT-VALIDATION.de.md) zeigt den Ablauf von der neutralen Pflichtfeldkennzeichnung bis zum erfolgreichen Speichern.
+
 ## 8. Tooltips, Tastatur und alternative Wege
 
 Prägnante Tooltips erläutern Zweck, Wirkung, Voraussetzungen oder Konsequenzen; sie wiederholen nicht nur die Beschriftung. Beispiel: „Projekt archivieren – entfernt das Projekt aus der aktiven Übersicht; es bleibt wiederherstellbar.“ Ein Tastaturkürzel kann ergänzend angezeigt werden. Wichtige Informationen bleiben ohne Maus/Tooltip zugänglich. Konsistente Tastaturkürzel, Fokusführung, Menüs, Kontextmenüs, Schnellzugriff und Befehlssuche dort einsetzen, wo sie Nutzen bringen. Keine überraschende automatische Umbelegung. Nicht jeder Befehl braucht alle Wege.
@@ -124,6 +126,8 @@ Prägnante Tooltips erläutern Zweck, Wirkung, Voraussetzungen oder Konsequenzen
 ## 9. Visuelle Ruhe, Barrierefreiheit und Anpassung
 
 Kein Corporate-Design-Zwang. Lesbarkeit, Kontrast, Hierarchie, Größen, angemessene Dichte, Fokusindikatoren und alternative Bedienwege unterstützen Aufgaben. Kleine Notebooks, große Monitore, Touch, Desktop und Web gesondert betrachten. Motorische, kognitive und visuelle Bedürfnisse können sich unterscheiden; nicht auf Rot-Grün-Sehschwäche beschränken. Betriebssystempräferenzen und individuelle Einstellungen respektieren. Automatisches Farbschema und adaptive Hervorhebung sind optional und separat zu erforschen; keine überraschend wandernden Schaltflächen. Siehe [Adaptive Interfaces](../subprojects/ADAPTIVE-INTERFACES.de.md).
+
+Das [RM-07-Beispiel zur Darstellungsdichte](WORKSPACE-PREFERENCES.de.md) zeigt eine umkehrbare Darstellungspräferenz bei unverändertem Arbeitskontext.
 
 ## 10. Produktentwicklung und Review
 

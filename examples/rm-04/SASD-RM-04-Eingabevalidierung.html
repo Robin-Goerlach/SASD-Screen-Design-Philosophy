@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-04 · Prüfauftrag</title>
+  <style>
+    :root { color-scheme: light; font: 1rem/1.5 system-ui, sans-serif; color: #172635; background: #edf2f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 39rem; margin: auto; padding: 1rem; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    p { margin: .25rem 0 .75rem; }
+    .card { padding: clamp(.85rem, 3vw, 1.4rem); border: 1px solid #bacbd5; border-radius: .6rem; background: #fff; }
+    .hint { color: #435969; }
+    label { display: block; font-weight: 650; margin-top: .75rem; }
+    input, textarea, button { font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #6c8493; border-radius: .35rem; padding: .35rem .65rem; background: #fff; }
+    input, textarea { display: block; width: min(100%, 28rem); margin: .25rem 0 .5rem; }
+    textarea { min-height: 4.5rem; resize: vertical; }
+    button, summary { cursor: pointer; font-weight: 650; }
+    button { color: #fff; background: #143f55; border-color: #143f55; margin: .5rem 0; }
+    a { color: #15508d; text-underline-offset: .15em; }
+    :focus-visible { outline: 3px solid #176a9b; outline-offset: 3px; }
+    details { margin-top: 1rem; border-top: 1px solid #bacbd5; padding-top: .6rem; }
+    .error { color: #87282e; }
+    #issues { border-left: .25rem solid #a02731; padding: .5rem .75rem; margin: .7rem 0; }
+    #issues ul { padding-left: 1.25rem; margin: .4rem 0; }
+    [aria-invalid="true"] { border-color: #a02731; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="form-title">
+      <h1 id="form-title">Prüfauftrag</h1>
+      <p class="hint">Musterformular mit fiktiven Daten.</p>
+      <form novalidate>
+        <section id="issues" aria-labelledby="issues-title" hidden>
+          <h2 id="issues-title" tabindex="-1"></h2>
+          <ul id="issues-list"></ul>
+        </section>
+
+        <label for="subject">Bezeichnung (Pflichtfeld)</label>
+        <input id="subject" required>
+        <p class="error" id="subject-error" hidden>Eine Bezeichnung eingeben.</p>
+
+        <label for="note">Notiz (optional)</label>
+        <textarea id="note" rows="3"></textarea>
+
+        <details id="scope">
+          <summary>Prüfumfang <span class="error" id="scope-error" hidden>· 1 Fehler</span></summary>
+          <label for="duration">Dauer in Minuten (Pflichtfeld)</label>
+          <p class="hint" id="duration-hint">Ganze Zahl von 15 bis 120.</p>
+          <input id="duration" inputmode="numeric" required aria-describedby="duration-hint">
+          <p class="error" id="duration-error" hidden></p>
+          <details id="duration-help">
+            <summary>Hilfe und Vorschlag zur Dauer</summary>
+            <p>Plane die Zeit für die Prüfung ein. Die Dauer wird erst beim Speichern Teil des Prüfauftrags.</p>
+            <p id="duration-source">Vorschlag aus der Mustervorlage „Standardprüfung“ · 30 Minuten</p>
+            <button type="button" id="apply-duration" aria-describedby="duration-source">30 Minuten übernehmen</button>
+          </details>
+        </details>
+
+        <button type="submit" id="save" aria-keyshortcuts="Control+Enter Meta+Enter" aria-describedby="save-shortcut">Prüfauftrag speichern</button>
+        <p class="hint" id="save-shortcut">Im Formular auch mit Strg+Enter oder Befehlstaste+Enter speichern.</p>
+        <p id="status" role="status">Bereit zur Eingabe.</p>
+      </form>
+    </section>
+  </main>
+  <script>
+    "use strict";
+
+    const element = (id) => document.getElementById(id);
+    const subject = element("subject");
+    const duration = element("duration");
+    const scope = element("scope");
+    const status = element("status");
+    const errors = new Map();
+    const applyDuration = element("apply-duration");
+    const suggestedDuration = "30";
+
+    function updateDurationAction() {
+      const current = duration.value.trim();
+      applyDuration.textContent = current && current !== suggestedDuration
+        ? "Eingabe durch 30 Minuten ersetzen"
+        : "30 Minuten übernehmen";
+      applyDuration.disabled = current === suggestedDuration;
+    }
+
+    applyDuration.addEventListener("click", () => {
+      duration.value = suggestedDuration;
+      duration.dispatchEvent(new Event("input", { bubbles: true }));
+      duration.focus();
+    });
+    duration.addEventListener("input", updateDurationAction);
+
+    function problem(field) {
+      const value = field.value.trim();
+      if (field === subject) return value ? "" : "Eine Bezeichnung eingeben.";
+      if (!value) return "Dauer in Minuten eingeben.";
+      if (!/^[0-9]+$/.test(value) || Number(value) < 15 || Number(value) > 120) {
+        return "Eine ganze Zahl von 15 bis 120 eingeben.";
+      }
+      return "";
+    }
+
+    function updateError(field) {
+      const message = problem(field);
+      if (message) errors.set(field, message);
+      else errors.delete(field);
+    }
+
+    function renderErrors() {
+      const list = element("issues-list");
+      list.replaceChildren();
+      for (const field of [subject, duration]) {
+        const message = errors.get(field);
+        const error = element(field.id + "-error");
+        error.textContent = message || "";
+        error.hidden = !message;
+        const descriptions = field === duration ? ["duration-hint"] : [];
+        if (message) {
+          field.setAttribute("aria-invalid", "true");
+          descriptions.push(error.id);
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = "#" + field.id;
+          link.textContent = (field === subject ? "Bezeichnung" : "Dauer") + " · " + message;
+          link.addEventListener("click", (event) => {
+            event.preventDefault();
+            if (field === duration) scope.open = true;
+            field.focus();
+          });
+          item.append(link);
+          list.append(item);
+        } else {
+          field.removeAttribute("aria-invalid");
+        }
+        if (descriptions.length) field.setAttribute("aria-describedby", descriptions.join(" "));
+        else field.removeAttribute("aria-describedby");
+      }
+      element("scope-error").hidden = !errors.has(duration);
+      element("issues").hidden = errors.size === 0;
+      element("issues-title").textContent = errors.size === 1 ? "1 Fehler beim Speichern" : `${errors.size} Fehler beim Speichern`;
+    }
+
+    for (const field of [subject, duration, element("note")]) {
+      field.addEventListener("input", () => {
+        if (errors.has(field) && errors.get(field) !== problem(field)) {
+          updateError(field);
+          renderErrors();
+        }
+        if (status.textContent !== "Ungespeicherte Eingaben.") status.textContent = "Ungespeicherte Eingaben.";
+      });
+    }
+
+    const form = document.querySelector("form");
+    const save = element("save");
+    form.addEventListener("keydown", (event) => {
+      if (event.defaultPrevented || event.isComposing || event.key !== "Enter" ||
+          event.ctrlKey === event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      if (!event.repeat) form.requestSubmit(save);
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      for (const field of [subject, duration]) updateError(field);
+      renderErrors();
+      if (errors.size) {
+        status.textContent = "Prüfauftrag noch nicht gespeichert.";
+        element("issues-title").focus();
+      } else {
+        status.textContent = "Prüfauftrag in diesem Probelauf gespeichert.";
+      }
+    });
+  </script>
+</body>
+</html>

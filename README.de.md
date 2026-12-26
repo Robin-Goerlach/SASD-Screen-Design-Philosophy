@@ -31,6 +31,7 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 | Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Entwicklungsplanung | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | Praktische Gestaltung | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Musterkandidaten und Transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Aufgaben und offene Fragen | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Entscheidungen | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
 | Präsentationsarchitektur | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
@@ -49,6 +50,18 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 | Repository-Einrichtung und Herkunft | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
 | Historischer Fortsetzungsprompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
 | Frühere Entwürfe (nur historisch) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
+
+## HTML-Musteroberflächen
+
+Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser öffnen.
+
+- [Mustereditor für Navigation und Expander](examples/rm-02/SASD-RM-02-Mustereditor.html)
+- [Dashboard, Filter und Archiv](examples/rm-03/SASD-RM-03-Dashboard.html)
+- [Aufgabenbezogene Ansichten](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
+
+- [Revisionskonflikt und Entwurfserhalt](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
+- [Fenster nach Monitorwechsel wiederherstellen](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
 
 ## Arbeitsmodell
 

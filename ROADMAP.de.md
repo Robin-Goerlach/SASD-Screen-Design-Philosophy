@@ -139,6 +139,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Tastaturkürzel, Fokusreihenfolge, alternative Bedienwege und auffindbare Befehle sinnvoll unterstützen. Keine automatische Umbelegung etablierter Kürzel.
 - Barrierefreiheit und individuelle Bedürfnisse als Querschnitt: visuelle, motorische und kognitive Anforderungen, Kontrast, lesbare Schrift, Zielgrößen, OS-Einstellungen und assistive Technik, Tastatur sowie nichtfarbliche Signale. Keine Diagnose voraussetzen und Rot-Grün-Schwäche nicht als einzigen Fall betrachten.
 
+**Arbeitsstand:** [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung ausgearbeitet. Zugängliche Hilfe und die ausdrückliche Übernahme eines Vorschlagswerts sind im selben Formular geprüft. Schaltfläche und Kürzel zum Speichern verwenden denselben geprüften Ablauf. Vergleichsbefunde und Prüfungen mit assistiver Technik stehen aus.
+
 **Ergebnisse:** Guideline für unterstützende Eingaben, Beispiele für Rückmeldungs-/Validierungszustände, Review alternativer Bedienwege, Beispielaufgaben und begrenzter Vergleich eines Interaktionsdetails.
 
 **Prüfkriterium:** keine vermeidbaren kritischen Fehler oder Zugangsbarrieren im untersuchten Kontext; Abschluss und Fehlerbehebung geprüft; Belastung, Vertrauen und Präferenz nicht aus Geschwindigkeit abgeleitet. H-C06-Ergebnisse und verbleibende Barrierefreiheitsgrenzen festhalten. Barrierefreiheit ist ab 0.2 Arbeitsbedingung, kein bis zu diesem Meilenstein aufgeschobenes Feature.
@@ -152,6 +154,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Explizite Kontexte, Konfliktbehandlung versionierter Daten, Entwurfs- und Dirty-State-Verwaltung, Schutz ungespeicherter Änderungen, Aktualisierungsregeln, Sitzungswiederherstellung und Recovery planen. Entwürfe nicht unbemerkt überschreiben oder veraltete Arbeit blind wiederherstellen.
 - Nutzen des vorhandenen Proportionalitätsmodells P1–P5 prüfen: einfaches Werkzeug bis konfigurierbarer Workspace, keine Qualitätsrangfolge oder Pflicht zum Bau eines universellen Fenstermanagers.
 - Fehlerpfade und Regressionen untersuchen: falscher aktiver Kontext, gleichzeitige Bearbeitung, geschlossene oder ungültige Fensterpositionen, verschiedene Monitore, veraltete Präferenzen, Neustart, Layout-/Versionswechsel und Fallback.
+
+**Arbeitsstand:** [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Zustandsgrenzen und vier Prüffällen ausgearbeitet. Revisionskonflikte wurden im Browserprototyp geprüft. Entwurfswiederherstellung nach Browserneustart wurde ebenfalls geprüft. Fensterwiederherstellung nach Monitor- oder Layoutwechsel ist simuliert und browsergetestet. Nativer Fensterlebenszyklus und Produkttransfer sind offen.
 
 **Ergebnisse:** Architekturentscheidungshilfe, bei Nutzen UML-/Modulverantwortungsskizzen, Risiko- und Testmatrix, Beispiel-Use-Cases ohne werkzeugspezifische Vorgaben. Endgültige Architekturentscheidungen bei separater Freigabe im betreffenden Produkt treffen.
 
@@ -168,6 +172,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Prüfen, ob Forschungsmethoden selbst Belastung erzeugen oder Verhalten beeinflussen. Unnötige Stressversuche vermeiden; wo möglich kontrollierte synthetische Aufgaben verwenden. Unabhängige Rückmeldung insbesondere bei erhöhten Risiken erwägen.
 - Kleinen wiederholbaren Review und Evidenzmatrix pro ausgewählter Guideline entwickeln. Empfehlung kann vorläufig bleiben, auf Kontext beschränkt, überarbeitet oder verworfen werden. Keine universelle Wirksamkeit aus individuellem Selbsttest oder kleiner explorativer Stichprobe ableiten.
 
+**Arbeitsstand:** [Evidenzregister und VAL-01](research/VALIDATION-EVIDENCE.de.md) verbinden vorhandene Prüfungen mit offenen Hypothesen. Zwei Quellen zur Formularvalidierung mit jeweiligem Zugriffsstand ergänzt. Beide Varianten wurden im Browser durchgespielt. Befunde mit Teilnehmenden stehen aus.
+
 **Ergebnisse:** strukturierte Quellen- und Erkenntniseinträge, Protokolle und anonymisierte/nicht personenbezogene Ergebnisse, Hypothesenstatusübersicht, dokumentierte Grenzen und aktualisierte Empfehlungen. Zunächst kein eigenes Softwaresystem erforderlich.
 
 **Prüfkriterium:** Prüfer können Aussagen auf Quellen oder Experimente zurückführen, Grenzen und Begründung nachvollziehen und widersprechende Befunde erkennen. Ethik und Barrierefreiheit sind integriert; Forschungsleitplanken nicht bis 0.6 aufschieben.
@@ -180,6 +186,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Konfigurierbare Präferenzen von kontextabhängigen Regeln und gelernten Vorschlägen unterscheiden. **Stable Core – Adaptive Workspace** als Hypothese verwenden: stabile Navigation, Orientierungspunkte, grundlegende Position/Bedeutung von Befehlen und sicherheitskritische Funktionen; ausgewählte Detailbereiche oder Ansichten können variieren.
 - Konfigurationskosten, Auffindbarkeit, Erklärbarkeit, Vorschau/Reset, manuelle Übersteuerung und sicheren Fallback betrachten. Versionsmigration und Wiederherstellung vertrauter Anordnung/zugänglicher Standardansicht berücksichtigen.
 - Konventionelles festes Layout, nutzergesteuerten Schnellzugriff und individuell konfigurierte Ansichten vor automatischen Positionsänderungen vergleichen. Mit H-C09 Nutzen gegen Einrichtungsaufwand prüfen.
+
+**Technisches Arbeitspaket abgeschlossen.** Das [RM-07-Ergebnis](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) dokumentiert das Konfigurationsmodell und vergleicht festen Standard, kompakte Ansicht und angehefteten Befehl. Die Chromium-Prüfungen decken Wiederherstellung, Migration, Speicherfehler, schmale Fenster mit vergrößerter Schrift und erzwungenen Systemfarben sowie die Semantik im Barrierefreiheitsbaum ab. Der angeheftete Befehl erfordert von der Notiz aus zwei zusätzliche Tab-Schritte. Der Standardbefehl bleibt der Ausgangspunkt, das Anheften eine Vergleichsvariante. Manueller Pilotversuch, Screenreader-Nutzung, individuelle Zugänglichkeit und Akzeptanz gemäß H-C09 bleiben offen.
 
 **Ergebnisse:** Konfigurationsmodell und Interaktionsempfehlungen, Testfälle zu Wiederherstellung/Kompatibilität, ein begrenzter Vergleich oder Entscheidung gegen unnötige Konfiguration. Keine Pflicht-Workspace-Plattform.
 
@@ -198,6 +206,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Prüfkriterium:** messbarer Nutzen über Neuigkeitsreiz hinaus, keine unvertretbare Störung oder Datenschutzgefahr, stabile Bedienelemente und Nutzerkontrolle erhalten. Wenn Nutzen oder Machbarkeit unzureichend, Negativergebnis dokumentieren oder Umsetzung zurückstellen; übrige SDP bleibt nutzbar.
 
+**Entwurfs- und Evidenzprüfung abgeschlossen.** Die [RM-08-Prüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) beschreibt den statischen Rückfall und den manuellen Vorrang, trennt Signalarten und Forschung und spielt zehn fiktive Fälle durch. Die feste Ansicht bleibt der Ausgangspunkt. Ein erklärbarer, widerrufbarer Vorschlag an fester Stelle bleibt Vergleichskandidat. Umsetzung und Tests mit Teilnehmenden sind zurückgestellt. H-C07 bleibt offen.
+
 ### RM-09 — Konsolidierung, Design Patterns und Produkttransfer (0.9)
 
 **Zweck:** reife Teile vorangegangener Arbeit konsolidieren, ohne die Philosophie zu einem übergroßen Toolkit zu machen oder alle bestehenden Produkte zu belasten.
@@ -211,6 +221,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 **Ergebnisse:** pflegbare Pattern-Sammlung, eindeutige Geltungsbereichs-/Evidenzkennzeichnung, Kompatibilitäts- und Transferhinweise, projektübergreifende Referenzen und priorisierte Verbesserungsvorschläge. Kein verbindliches Release-Gate für Produkte.
 
 **Prüfkriterium:** praktische Rückmeldungen und Grenzen fließen in Patterns ein; widersprechende Evidenz und Änderungen bleiben nachvollziehbar; Architektur- und Forschungsvorschläge bleiben angemessen.
+
+**Konsolidierung zur Prüfung abgeschlossen.** Der [RM-09-Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) enthält fünf Kandidaten mit Evidenz und Grenzen. Die [Transferprüfung](guidelines/PRODUCT-TRANSFER.de.md) berücksichtigt kleine Werkzeuge und komplexe Arbeitsbereiche, priorisiert Produktprüfungen, verifiziert den informativen Desktop-Vorschlag und hält Zuständigkeiten sowie künftige Routing-Prüfungen fest. Acht Browser-Prüfskripte wurden erneut ausgeführt. Produktänderungen, Evidenz mit Teilnehmenden und die automatische Prompt-Auswahl bleiben offen.
 
 ### RM-10 — Entscheidung über reife Philosophie (1.0)
 

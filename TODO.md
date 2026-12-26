@@ -71,6 +71,12 @@ This document preserves outstanding ideas from the discussion to date. It is not
 - [ ] **AUI-007** Distinguish user-controlled adaptation, contextual rules, learned suggestions and automatic changes. Treat self-learning methods as separate research.
 - [ ] **AUI-008** Make suggestions explainable, rejectable, reversible and switchable off; never automatically remove important rare functions because of their frequency of use. Investigate privacy for local usage models.
 
+RM-07 technical work package complete (AUI-001, AUI-004, AUI-010). The [RM-07 outcome](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome) documents configurations, the comparison and restoration evidence. The associated tasks stay open for individual accessibility needs, product transfer and acceptance.
+
+RM-08 design and evidence review complete. See the [static fallback, evidence and comparison plan](guidelines/ADAPTIVE-WORKSPACES.md). Implementation, validation with users and AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 and AUI-009 remain open.
+
+RM-09 consolidation complete for review (SDP-041, SDP-043). See the [five candidates](guidelines/DESIGN-PATTERNS.md) and [prioritized transfer review](guidelines/PRODUCT-TRANSFER.md). Product verification and future pattern revisions remain open.
+
 ## 6. Further independent investigations
 
 - [ ] **SDP-020** Supportive input validation: timing of errors, neutral required fields, positive confirmation and clear correction guidance; not color alone.
@@ -92,6 +98,8 @@ This document preserves outstanding ideas from the discussion to date. It is not
 - [ ] **RES-005** Create a provisional privacy and ethics checklist for experiments: purpose, consent, data flow, retention, deletion, risks, stopping, third parties in camera view, no employee surveillance. Apply it before experiments involving people.
 - [ ] **RES-006** Integrate the SASD Ethics Standard later. Until then, self-assessment and decision logs; seek independent feedback for higher-risk research where possible. Do not claim independent oversight or legal compliance.
 - [ ] **RES-007** Develop a common format for small A/B experiments, task descriptions, success criteria, measurement limits, acceptance and documented negative results. Label individual tests exploratory.
+
+RM-06 progress (RES-001, RES-002, RES-007): the [evidence register and VAL-01 protocol draft](research/VALIDATION-EVIDENCE.md) are available. Variants A and B have been technically checked. Participant findings are pending.
 
 ## 8. Later organizational decisions
 
@@ -155,9 +163,17 @@ SDP-040: repository and complete English/German documentation established. See [
 
 RM-03 progress (SDP-007, SDP-008, SDP-027): The [design aid](guidelines/DASHBOARD-SCOPE.md) and expected outcomes for the synthetic case are available. For SDP-014 and SDP-031, the [task view design aid](guidelines/TASK-VIEWS.md) specifies state, access and focus checks. The five task-view cases passed in the browser prototype. The [six dashboard and filter steps](guidelines/DASHBOARD-SCOPE.md#technical-walkthrough--2026-12-18) also passed in the browser prototype. Usability and product transfer remain open.
 
+## RM-05 progress
+
+SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specified. Repeated revision conflicts and explicit reconciliation were checked in the browser prototype. Recovery after a browser restart was also checked. Seven window recovery cases passed in the simulation. Production authorization and native window lifecycle remain open.
+
 ## 14. Progress on the proposed 0.2 iteration — 2026-12-18
 
 - SDP-003, SDP-024, SDP-026 and SDP-027: the [guidelines](guidelines/SCREEN-DESIGN.md) now cover choices for orientation, navigation, resumption and component visibility. Product decisions and supporting evidence remain open.
 - SDP-002: the [review](templates/SCREEN-DESIGN-REVIEW.md) includes a short walkthrough from direct entry and after interruption. Application in a product cycle is pending.
 - SDP-004, SDP-005 and SDP-010–012: the [protocol](research/DESKTOP-EXPANDER-PILOT.md) for a single desktop expander is ready for review. The [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) with synthetic data is documented. Manual browser, keyboard and screen-reader checks are pending. Acceptance after habituation (SDP-013) and expert views (SDP-014) remain separate questions.
 - SDP-001 remains open for joint review. The original 74 tasks retain their open status.
+
+## RM-04 progress — 2026-12-19
+
+SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked in the browser prototype. Spoken screen-reader feedback and workload comparison remain open. For SDP-021 and SDP-022, the mock form exercises keyboard-accessible help with a visible template source and explicit adoption. For SDP-023, the save button and form-scoped shortcut were checked. Other command paths, learnability and real shortcut conflicts remain open.

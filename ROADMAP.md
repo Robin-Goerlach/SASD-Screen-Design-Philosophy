@@ -139,6 +139,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Support keyboard shortcuts, focus order, alternative paths and discoverable commands where appropriate. Avoid automatic reassignment of established shortcuts.
 - Make accessibility and individual needs cross-cutting: visual, motor and cognitive requirements, contrast, readable type, target sizes, OS preferences and assistive technologies, keyboard and non-color signals. Do not require diagnosis or treat red–green deficiency as the only case.
 
+**Progress:** [Input validation](guidelines/INPUT-VALIDATION.md) has a mock form and browser check. Accessible help and explicit adoption of a suggested value were checked in the same form. The save button and keyboard shortcut share a tested path. Comparative evidence and assistive-technology checks remain open.
+
 **Outputs:** supportive input guideline, feedback/validation state examples, alternative-path review, example tasks and a scoped comparison of one interaction detail.
 
 **Review criterion:** no avoidable critical errors or accessibility barriers within the examined context; completion and error recovery checked; pressure, confidence and preference not inferred from speed. Record H-C06 results and any remaining accessibility limitations. Accessibility remains a condition of work from 0.2 onward, not a feature postponed until this milestone.
@@ -152,6 +154,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Plan explicit contexts, versioned data conflict handling, draft and dirty-state management, unsaved-change protection, refresh rules, session restoration and recovery. Do not silently overwrite drafts or restore stale work blindly.
 - Evaluate whether the existing proportionality model P1–P5 is useful: simple tool to configurable workspace, not a quality ranking or a requirement to construct a universal window manager.
 - Investigate error paths and regression cases: wrong active context, simultaneous edits, closed or invalid window positions, different monitors, stale preferences, app restart, changed layout/version and fallback.
+
+**Progress:** [Draft continuity across views](architecture/WORK-CONTINUITY.md) specifies state boundaries and four review cases. Revision conflicts passed in the browser prototype. Draft recovery after a browser restart was also checked. Window recovery after a monitor or layout change was simulated and browser-tested. Native window lifecycle and product transfer remain open.
 
 **Outputs:** architecture decision aid, UML/module responsibility sketches if useful, risk and test matrix, example use cases without tool-specific mandates. Record final architecture decisions in the respective product when separately authorized.
 
@@ -168,6 +172,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Review whether the research methods themselves introduce burden or affect behavior. Avoid unnecessary stress tests; use controlled synthetic tasks where possible. Consider independent feedback, particularly for heightened risks.
 - Develop a small repeatable review and evidence matrix per selected guideline. A recommendation may remain provisional, be restricted to a context, revised or rejected. No claim of universally effective design from an individual self-test or small exploratory sample.
 
+**Progress:** The [evidence register and VAL-01](research/VALIDATION-EVIDENCE.md) link existing checks to open hypotheses. Two form-validation sources include their access status. Both variants passed the browser dry run. Participant findings are pending.
+
 **Outputs:** structured source and findings records, protocols and anonymized/non-personal results, hypothesis status register, documented limitations and guidance updates. Initially no dedicated software system required.
 
 **Review criterion:** a reviewer can trace an assertion to its source or experiment, understand its limitations and reasoning, and identify contradictory findings. Ethics and accessibility are integrated; do not postpone research safeguards until 0.6.
@@ -180,6 +186,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 - Separate configurable preferences from context-driven rules and learned suggestions. Use **Stable Core – Adaptive Workspace** as a hypothesis: stable navigation, orientation landmarks, fundamental command locations/meaning and safety-critical functions; selected detail regions or views may change.
 - Explore configuration costs, discoverability, user explanation, preview/reset, manual override and safe fallback. Consider version migration and restoration of a familiar layout/accessible default.
 - Compare conventional fixed layout, user-managed quick access and customized views before considering automatic movement. Use H-C09 to assess benefits versus setup effort.
+
+**Technical work package complete.** The [RM-07 outcome](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome) documents the configuration model and compares the fixed default, compact view and pinned command. Chromium checks cover restoration, migration, storage failures, narrow layouts with enlarged text and forced colors, and accessibility tree semantics. The pinned command takes two extra Tab presses from the note. Keep the standard command as the baseline and the pin as a comparison variant. The manual pilot, screen-reader use, individual accessibility needs and H-C09 acceptance remain open.
 
 **Outputs:** configuration model and interaction guidance, restoration/compatibility test cases, one scoped comparison or decision against unnecessary configuration. No workspace platform mandated.
 
@@ -198,6 +206,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 
 **Review criterion:** measured benefit beyond novelty, no unacceptable disruption or privacy risk, stable controls and user control maintained. If benefit or feasibility is insufficient, document the negative result or defer implementation; the rest of SDP remains usable.
 
+**Design and evidence review complete.** The [RM-08 review](guidelines/ADAPTIVE-WORKSPACES.md) specifies a static fallback and manual override, separates signal types and research, and walks through ten synthetic cases. The fixed view remains the baseline. An explainable, reversible suggestion in a fixed region is a comparison candidate. Implementation and participant testing are deferred. H-C07 remains open.
+
 ### RM-09 — Consolidation, design patterns and product transfer (0.9)
 
 **Purpose:** consolidate the mature parts of prior work without turning the philosophy into an oversized toolkit or burdening all existing products.
@@ -211,6 +221,8 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 **Outputs:** maintainable pattern collection, explicit scope/evidence labels, compatibility/transfer notes, cross-project references and prioritized improvement proposals. No mandatory release gate for products.
 
 **Review criterion:** practical feedback and limitations inform the patterns; conflicting evidence and changes are traceable; architectural and research proposals remain proportionate.
+
+**Consolidation complete for review.** The [RM-09 pattern catalog](guidelines/DESIGN-PATTERNS.md) records five candidates, evidence and limits. The [transfer review](guidelines/PRODUCT-TRANSFER.md) distinguishes small tools and complex workspaces, prioritizes product reviews, verifies the informative desktop proposal and records responsibility and future routing checks. Eight browser scripts were rerun. Product changes, participant evidence and automated prompt routing remain open.
 
 ### RM-10 — Mature philosophy decision (1.0)
 

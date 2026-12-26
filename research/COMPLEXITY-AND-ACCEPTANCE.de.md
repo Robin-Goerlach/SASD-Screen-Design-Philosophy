@@ -20,6 +20,8 @@ Eine optisch ruhige Oberfläche kann Bedienaufwand an andere Stellen verschieben
 | H-C08 | Wiederaufnahmehinweise reduzieren Aufwand nach Unterbrechung | Wiederherstellung alter Kontexte verwirrt, wenn Arbeit sich verändert hat |
 | H-C09 | Gute Voreinstellungen und konfigurierbare Ansichten erhöhen Akzeptanz | Konfigurationskosten bzw. ungewohnte Anpassung wirken entgegen |
 
+Der [Nachweisstand der ausgewählten Hypothesen](VALIDATION-EVIDENCE.de.md) nennt technische Ergebnisse und offene Validierungsfragen.
+
 ## Erster Vergleichsvorschlag: Desktop-Komponentenreduktion
 
 Ein identischer fachlicher Vorgang, z.B. Datensatz erfassen und seltenes Detail finden. Varianten A dauerhaft sichtbar, B Expander/Akkordeon, C Tabs, D separates Fenster, E kontextbezogenes Panel. Für den ersten Versuch nur zwei Varianten auswählen, Funktionalität, Daten, Labels, Bildschirmgröße und Aufgabe konstant halten. Variante-Reihenfolge wechseln, Vorwissen dokumentieren, Lern- und Ermüdungseffekte berücksichtigen. Auch Fehler in einem eingeklappten Bereich, Tastaturbedienung und Wiederaufnahme nach einer kurzen Unterbrechung testen. Nutzerfeedback nach beiden Varianten, nicht nur Beobachterurteil. Verbreitung von Akkordeons auf Desktop versus Web zunächst recherchieren; technische Verfügbarkeit ist kein ergonomischer Beleg.

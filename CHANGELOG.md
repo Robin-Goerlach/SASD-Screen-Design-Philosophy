@@ -1,11 +1,25 @@
 # Changelog
 
+## Unreleased — RM-04
+
+- Added [input validation](guidelines/INPUT-VALIDATION.md) with a mock form and browser checks for error recovery, draft preservation and save status.
+- Added and browser-tested optional keyboard-accessible help and explicit adoption of a template value.
+- Checked a visible save button and form-scoped keyboard shortcut using the same validation.
+
 ## Unreleased — RM-03 preparation
 
 - Added a [design aid](guidelines/DASHBOARD-SCOPE.md) covering entry views and verifiable dashboard counts, with a synthetic case for filters and archive.
 - Added [task-specific views](guidelines/TASK-VIEWS.md) with walkthrough cases for draft continuity, error recovery, return, access and separate tabs.
 - Added a local mock interface and reproducible browser walkthrough for TV-1 to TV-5. All cases passed at 1,100 and 320 CSS pixels.
 - Added a dashboard mock interface and reproducible browser walkthrough for counts, filters, archive and keyboard use. Six steps passed at 1,100 and 320 CSS pixels.
+
+## Unreleased — RM-05
+
+- Added [draft continuity across views](architecture/WORK-CONTINUITY.md) with review cases for record switches, revision conflicts, filters and restart.
+- Tested revision conflicts, repeated concurrent changes and explicit reconciliation in a [mock interface](examples/rm-05/SASD-RM-05-Revisionskonflikt.html).
+- Tested explicit draft checkpoints and recovery after restarting the browser.
+- Simulated and tested seven window recovery scenarios after monitor or layout changes.
+- Added the exact documented RM-02 mock editor to the repository.
 
 ## Unreleased — proposed 0.2 iteration
 
@@ -14,6 +28,11 @@
 - Reviewed sources on breadcrumbs, expanders and resumption and documented limits to transfer.
 - Updated the backlog and decision register. Results from the planned pilot are pending.
 - Reconciled the roadmap after both merges and documented the local mock editor’s [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18). Manual browser and screen-reader checks are pending.
+
+## Unreleased — RM-06
+
+- Added the [evidence register and VAL-01 comparison draft](research/VALIDATION-EVIDENCE.md) and two form-validation sources.
+- Added the A/B technical check of the first validation trigger as an HTML example and Playwright check.
 
 ## 0.1 — repository initialization and bilingual edition (2026-12-18)
 
@@ -30,3 +49,19 @@
 - Preserved open questions in a stable-ID backlog and separate research briefs.
 - Added presentation architecture considerations, provisional ethics guidelines, a source register, and lightweight review and experiment templates.
 - No product changes, external validation, certification, or research-tool implementation are implied by this documentation baseline.
+
+## Unreleased — RM-07
+
+- Added and browser-tested [optional workspace density](guidelines/WORKSPACE-PREFERENCES.md) with independent preferences, preview, reset and migration.
+- Added and browser-tested [optional per-workspace quick access](guidelines/WORKSPACE-PREFERENCES.md).
+- Compared [standard and pinned keyboard paths](guidelines/WORKSPACE-PREFERENCES.md#keyboard-comparison-for-h-c09) and recorded a walkthrough for a later pilot.
+- Distinguished the two review buttons by name and verified the quick-access heading, focus and status regions in Chromium.
+- Completed the [RM-07 technical work package](guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome), fixed narrow-layout overflow at 200% root text size, and checked forced colors and partial storage failures.
+
+## Unreleased — RM-08
+
+- Completed the [design and evidence review](guidelines/ADAPTIVE-WORKSPACES.md), with a static fallback, manual precedence, three research summaries, ten paper test cases and a bounded comparison plan.
+
+## Unreleased — RM-09
+
+- Added the [candidate pattern catalog](guidelines/DESIGN-PATTERNS.md) and [product transfer review](guidelines/PRODUCT-TRANSFER.md). Reran eight browser scripts, verified the Development Standard desktop proposal and recorded its outstanding integration.

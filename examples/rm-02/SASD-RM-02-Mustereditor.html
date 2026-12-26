@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>RM-02 · Mustereditor</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 1rem/1.5 system-ui, sans-serif;
+      color: #17243b;
+      background: #edf2f7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 1rem; }
+    section, form { min-width: 0; }
+    .surface { border: 1px solid #becbd8; border-radius: .65rem; background: #fff; padding: clamp(1rem, 3vw, 1.75rem); }
+    .quiet { color: #43536a; }
+    h1 { font-size: clamp(1.45rem, 6vw, 1.9rem); margin: 0 0 .4rem; overflow-wrap: anywhere; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    p { margin: .55rem 0 1rem; }
+    legend, label { font-weight: 650; }
+    fieldset { margin: 0 0 1rem; padding: .8rem 1rem; border: 1px solid #8195ac; border-radius: .4rem; }
+    label.field { display: block; margin-top: .75rem; }
+    input:not([type="radio"]), select, button {
+      font: inherit; color: inherit; min-height: 2.75rem; border: 1px solid #8195ac; border-radius: .35rem;
+      background: #fff; padding: .45rem .65rem;
+    }
+    input:not([type="radio"]) { display: block; width: min(100%, 22rem); margin-top: .2rem; }
+    input[readonly] { background: #f0f3f7; }
+    button { cursor: pointer; font-weight: 650; }
+    button.primary { background: #18395c; color: #fff; border-color: #18395c; }
+    :focus-visible { outline: 3px solid #175ea5; outline-offset: 3px; }
+    a { color: #15508d; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    nav ol { list-style: none; padding: 0; display: flex; gap: .35rem .65rem; flex-wrap: wrap; margin: .65rem 0; }
+    .row { display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1rem; }
+    .results { list-style: none; padding: 0; }
+    .results li { padding: .65rem 0; border-top: 1px solid #becbd8; }
+    .details { border: 1px solid #8195ac; border-radius: .4rem; padding: .85rem 1rem; margin: 1rem 0; }
+    .details h2 { min-height: 2.75rem; display: flex; align-items: center; }
+    #detail-toggle { width: 100%; text-align: left; }
+    #state { font-weight: 650; }
+    .error { display: block; color: #962329; margin-top: .35rem; }
+    #error-summary:not(:empty) { border-left: .3rem solid #962329; padding: .5rem .75rem; margin: .7rem 0; }
+    footer { border-top: 1px solid #becbd8; padding-top: .85rem; margin-top: 1.2rem; }
+    #pause { position: fixed; inset: 0; z-index: 1; background: #edf2f7; overflow: auto; padding: 1rem; }
+    #pause .surface { max-width: 34rem; margin: 3rem auto; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main id="workspace">
+    <section class="surface" id="setup">
+      <h1>RM-02 · Mustereditor</h1>
+      <p class="quiet">Lokaler Probelauf mit fiktiven Aufträgen. Der Entwurf bleibt in diesem Tab bis zum Neuladen oder bis ein neuer Fall begonnen wird.</p>
+      <form id="setup-form">
+        <fieldset>
+          <legend>Variante</legend>
+          <div class="row">
+            <label><input type="radio" name="variant" value="A" checked> A · Details offen</label>
+            <label><input type="radio" name="variant" value="B"> B · Details aufklappbar</label>
+          </div>
+        </fieldset>
+        <div class="row">
+          <label for="case">Testfall</label>
+          <select id="case"><option>X</option><option>Y</option></select>
+          <button type="submit" class="primary">Fall starten</button>
+        </div>
+      </form>
+    </section>
+    <section class="surface" id="session" hidden>
+      <form id="search">
+        <h1 id="search-heading" tabindex="-1">Aufträge suchen</h1>
+        <label class="field" for="query">Suchbegriff</label>
+        <div class="row">
+          <input type="search" id="query" value="Filterwechsel">
+          <button type="submit">Suchen</button>
+        </div>
+        <p id="result-count" class="quiet" role="status"></p>
+        <ul class="results" id="results"></ul>
+      </form>
+      <section id="editor" hidden>
+        <a id="back" href="#suche">Zurück zur Suche</a>
+        <nav aria-label="Fachlicher Pfad">
+          <ol>
+            <li><a id="path-project" href="#suche"></a></li>
+            <li id="path-record" aria-current="page"></li>
+          </ol>
+        </nav>
+        <h1 id="record-title" tabindex="-1"></h1>
+        <p id="state" role="status"></p>
+        <form id="record" novalidate>
+          <div id="error-summary" role="alert"></div>
+          <label class="field" for="quantity">Menge</label>
+          <input id="quantity" type="number" step="1" min="1" required>
+          <span id="quantity-error" class="error" hidden>Eine positive ganze Zahl eingeben.</span>
+          <section class="details" aria-labelledby="detail-heading">
+            <h2 id="detail-heading"><span id="detail-label">Lieferdetails</span><button id="detail-toggle" type="button" aria-controls="delivery" aria-expanded="false" hidden>Lieferdetails</button></h2>
+            <div id="delivery">
+              <label class="field" for="reference">Lieferreferenz</label>
+              <input id="reference" readonly>
+              <label class="field" for="delivery-code">Liefercode</label>
+              <input id="delivery-code" required>
+              <span id="code-error" class="error" hidden>Der Liefercode ist ungültig.</span>
+            </div>
+          </section>
+          <button type="submit" class="primary">Auftrag speichern</button>
+        </form>
+      </section>
+      <footer class="row">
+        <button id="interrupt" type="button" aria-keyshortcuts="Alt+Shift+P" title="Alt+Umschalt+P">Probelauf unterbrechen</button>
+        <button id="reset" type="button">Neuen Fall wählen</button>
+      </footer>
+    </section>
+  </main>
+  <section id="pause" aria-labelledby="pause-heading" hidden>
+    <div class="surface">
+      <h1 id="pause-heading" tabindex="-1">Kurze Unterbrechung</h1>
+      <p>Sortiere diese Wörter im Kopf alphabetisch.</p>
+      <p id="words"></p>
+      <p id="resume-status" role="status">Die Rückkehr ist nach 30 Sekunden möglich.</p>
+      <button id="resume" class="primary" type="button" disabled>Zum Auftrag zurückkehren</button>
+    </div>
+  </section>
+  <script>
+    "use strict";
+
+    const byId = (id) => document.getElementById(id);
+    const cases = {
+      X: [
+        { id: "ORD-042", project: "Projekt Erle", reference: "R-17", validCode: "D-08", code: "D-00" },
+        { id: "ORD-048", project: "Projekt Buche", reference: "R-18", validCode: "D-09", code: "D-09" }
+      ],
+      Y: [
+        { id: "ORD-057", project: "Projekt Birke", reference: "R-24", validCode: "D-06", code: "D-00" },
+        { id: "ORD-052", project: "Projekt Linde", reference: "R-25", validCode: "D-07", code: "D-07" }
+      ]
+    };
+
+    let variant;
+    let caseId;
+    let records;
+    let current;
+    let focusBeforePause;
+    let lastEditorFocus;
+    let scrollBeforePause;
+    const searchForm = byId("search");
+    const editor = byId("editor");
+    const quantity = byId("quantity");
+    const code = byId("delivery-code");
+    const toggle = byId("detail-toggle");
+
+    function showResults(focusTarget = "search-heading") {
+      current = undefined;
+      editor.hidden = true;
+      byId("interrupt").hidden = true;
+      searchForm.hidden = false;
+      const query = byId("query").value.trim().toLocaleLowerCase("de");
+      const matches = [...records.values()].filter((item) =>
+        `Filterwechsel ${item.project} ${item.id}`.toLocaleLowerCase("de").includes(query));
+      const list = byId("results");
+      list.replaceChildren();
+      for (const item of matches) {
+        const row = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = `#${item.id}`;
+        link.textContent = `Filterwechsel · ${item.project} · ${item.id}`;
+        row.append(link);
+        list.append(row);
+      }
+      byId("result-count").textContent = `Treffer für „${byId("query").value}“: ${matches.length}`;
+      const returnLink = Array.from(list.querySelectorAll("a"))
+        .find((link) => link.hash === `#${focusTarget}`);
+      (returnLink || byId(focusTarget) || byId("search-heading")).focus();
+    }
+
+    function syncDisclosure() {
+      byId("delivery").hidden = !current.expanded;
+      toggle.setAttribute("aria-expanded", String(current.expanded));
+    }
+
+    function showState() {
+      byId("state").textContent = current.saved ? "Gespeichert" : "Ungespeicherter Entwurf";
+    }
+
+    function showErrors() {
+      const summary = byId("error-summary");
+      summary.replaceChildren();
+      const errors = [
+        [quantity, "quantity-error", current.quantityError, "Menge prüfen"],
+        [code, "code-error", current.codeError, "Lieferdetails · 1 Fehler"]
+      ];
+      for (const [field, errorId, invalid, label] of errors) {
+        byId(errorId).hidden = !invalid;
+        if (!invalid) {
+          field.removeAttribute("aria-invalid");
+          field.removeAttribute("aria-describedby");
+          continue;
+        }
+        field.setAttribute("aria-invalid", "true");
+        field.setAttribute("aria-describedby", errorId);
+        const link = document.createElement("a");
+        link.href = `#${field.id}`;
+        link.textContent = label;
+        link.className = "error";
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          if (field === code) {
+            current.expanded = true;
+            syncDisclosure();
+          }
+          field.focus();
+        });
+        summary.append(link);
+      }
+    }
+
+    function showRecord(item) {
+      current = item;
+      searchForm.hidden = true;
+      editor.hidden = false;
+      byId("interrupt").hidden = false;
+      byId("record-title").textContent = `Filterwechsel · ${item.project} · ${item.id}`;
+      byId("path-project").textContent = item.project;
+      byId("path-record").textContent = item.id;
+      lastEditorFocus = undefined;
+      quantity.value = item.quantity;
+      byId("reference").value = item.reference;
+      code.value = item.code;
+      byId("detail-label").hidden = variant === "B";
+      toggle.hidden = variant === "A";
+      syncDisclosure();
+      showState();
+      showErrors();
+      byId("record-title").focus();
+    }
+
+    byId("setup-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      variant = new FormData(event.currentTarget).get("variant");
+      caseId = byId("case").value;
+      records = new Map(cases[caseId].map((item) => [item.id, {
+        ...item, quantity: "", expanded: variant === "A", saved: false, quantityError: false, codeError: false
+      }]));
+      byId("query").value = "Filterwechsel";
+      byId("setup").hidden = true;
+      byId("session").hidden = false;
+      showResults();
+    });
+
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      showResults("query");
+    });
+
+    byId("results").addEventListener("click", (event) => {
+      const link = event.target.closest("a");
+      if (!link) return;
+      event.preventDefault();
+      showRecord(records.get(link.hash.slice(1)));
+    });
+
+    byId("back").addEventListener("click", (event) => {
+      event.preventDefault();
+      showResults(current.id);
+    });
+
+    byId("path-project").addEventListener("click", (event) => {
+      event.preventDefault();
+      byId("query").value = current.project;
+      showResults();
+    });
+
+    editor.addEventListener("focusin", (event) => {
+      lastEditorFocus = event.target;
+    });
+
+    toggle.addEventListener("click", () => {
+      current.expanded = !current.expanded;
+      syncDisclosure();
+    });
+
+    for (const [field, property] of [[quantity, "quantity"], [code, "code"]]) {
+      field.addEventListener("input", () => {
+        current[property] = field.value;
+        current.saved = false;
+        showState();
+      });
+    }
+
+    byId("record").addEventListener("submit", (event) => {
+      event.preventDefault();
+      current.quantityError = !Number.isInteger(quantity.valueAsNumber) || quantity.valueAsNumber < 1;
+      current.codeError = current.code !== current.validCode;
+      current.saved = !current.quantityError && !current.codeError;
+      showState();
+      showErrors();
+    });
+
+    function beginPause() {
+      focusBeforePause = lastEditorFocus || byId("record-title");
+      scrollBeforePause = window.scrollY;
+      byId("workspace").inert = true;
+      byId("words").textContent = caseId === "X" ? "Wiese, Apfel, Tor, Lampe" : "Tanne, Lampe, Wiese, Apfel";
+      byId("pause").hidden = false;
+      byId("resume").disabled = true;
+      byId("resume-status").textContent = "Die Rückkehr ist nach 30 Sekunden möglich.";
+      byId("pause-heading").focus();
+      window.setTimeout(() => {
+        byId("resume").disabled = false;
+        byId("resume-status").textContent = "Die Aufgabe kann jetzt fortgesetzt werden.";
+      }, 30_000);
+    }
+
+    byId("interrupt").addEventListener("click", beginPause);
+
+    document.addEventListener("keydown", (event) => {
+      if (current && byId("pause").hidden && !byId("session").hidden &&
+          event.code === "KeyP" && event.altKey && event.shiftKey) {
+        event.preventDefault();
+        beginPause();
+      }
+    });
+
+    byId("resume").addEventListener("click", () => {
+      byId("pause").hidden = true;
+      byId("workspace").inert = false;
+      focusBeforePause.focus({ preventScroll: true });
+      window.scrollTo(0, scrollBeforePause);
+    });
+
+    byId("reset").addEventListener("click", () => {
+      byId("session").hidden = true;
+      byId("setup").hidden = false;
+      byId("setup").querySelector("input:checked").focus();
+    });
+  </script>
+</body>
+</html>

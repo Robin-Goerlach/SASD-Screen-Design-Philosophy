@@ -31,6 +31,7 @@ Every active document has a complete English and German version. Both are mainta
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | Practical design | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Candidate patterns and transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Tasks and open questions | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Decisions | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
 | Presentation architecture | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
@@ -49,6 +50,18 @@ Every active document has a complete English and German version. Both are mainta
 | Repository adoption and provenance | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
 | Historical continuation prompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
 | Earlier drafts (historical only) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
+
+## HTML mock interfaces
+
+Download the examples as HTML files and open them locally in a browser.
+
+- [Navigation and expander mock editor](examples/rm-02/SASD-RM-02-Mustereditor.html)
+- [Dashboard, filters and archive](examples/rm-03/SASD-RM-03-Dashboard.html)
+- [Task-specific views](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
+
+- [Revision conflict and draft continuity](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
+- [Window recovery after a monitor change](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
 
 ## Working model
 

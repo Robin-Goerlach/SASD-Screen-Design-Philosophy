@@ -1,11 +1,25 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-04
+
+- [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung für Fehlersprung, Entwurfserhalt und Speicherstatus ergänzt.
+- Tastaturzugängliche Zusatzhilfe und einen ausdrücklich übernehmbaren Vorlagenwert ergänzt und im Browser geprüft.
+- Sichtbare Speichern-Schaltfläche und formularbezogenes Tastaturkürzel mit gemeinsamer Validierung geprüft.
+
 ## In Arbeit — Vorbereitung zu RM-03
 
 - [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) für den Einstieg und prüfbare Dashboard-Zähler mit synthetischem Fall zu Filtern und Archiv ergänzt.
 - [Aufgabenbezogene Ansichten](guidelines/TASK-VIEWS.de.md) mit Prüffällen zu Entwurfserhalt, Fehlersprung, Rückkehr, Zugriff und getrennten Tabs ergänzt.
 - Lokale Musteroberfläche und reproduzierbaren Browserdurchlauf für TV-1 bis TV-5 ergänzt. Alle Fälle bestanden bei 1.100 und 320 CSS-Pixeln.
 - Dashboard-Musteroberfläche und reproduzierbaren Browserdurchlauf für Zähler, Filter, Archiv und Tastatur ergänzt. Sechs Schritte bestanden bei 1.100 und 320 CSS-Pixeln.
+
+## In Arbeit — RM-05
+
+- [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Prüffällen für Datensatzwechsel, Revisionskonflikte, Filter und Neustart ausgearbeitet.
+- Revisionskonflikte mit wiederholtem Parallelstand und getrenntem Abgleich in einer [Musteroberfläche](examples/rm-05/SASD-RM-05-Revisionskonflikt.html) geprüft.
+- Ausdrückliche Entwurfssicherung und Wiederaufnahme nach Browserneustart geprüft.
+- Sieben Szenarien zur Fensterwiederherstellung nach Monitor- oder Layoutwechsel im Browser simuliert und geprüft.
+- Den dokumentierten RM-02-Mustereditor bytegenau ins Repository übernommen.
 
 ## In Arbeit — Vorschlag für Iteration 0.2
 
@@ -14,6 +28,11 @@
 - Quellen zu Breadcrumbs, Expandern und Wiederaufnahme geprüft und Grenzen der Übertragbarkeit dokumentiert.
 - Backlog und Entscheidungsregister fortgeschrieben. Ergebnisse aus dem geplanten Versuch stehen aus.
 - Roadmap nach beiden Merges abgeglichen und [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) für den lokalen Mustereditor dokumentiert. Manuelle Browser- und Screenreader-Prüfung steht aus.
+
+## In Arbeit — RM-06
+
+- [Evidenzregister und Vergleichsentwurf VAL-01](research/VALIDATION-EVIDENCE.de.md) sowie zwei Quellen zur Formularvalidierung ergänzt.
+- Den A/B-Probelauf zur ersten Fehlermeldung als HTML-Beispiel und Playwright-Prüfung ergänzt.
 
 ## 0.1 — Repository-Initialisierung und zweisprachige Fassung (2026-12-18)
 
@@ -30,3 +49,19 @@
 - Offene Fragen in einem Backlog mit stabilen Kennungen und gesonderten Forschungsbriefen gesichert.
 - Überlegungen zur Präsentationsarchitektur, vorläufige Ethikleitlinien, Quellenregister und leichtgewichtige Review- und Experimentvorlagen ergänzt.
 - Mit dieser Dokumentationsgrundlage sind keine Produktänderungen, externe Validierung, Zertifizierung oder Implementierung eines Forschungswerkzeugs verbunden.
+
+## In Arbeit — RM-07
+
+- [Optionale Darstellungsdichte](guidelines/WORKSPACE-PREFERENCES.de.md) mit getrennten Einstellungen, Vorschau, Reset und Versionswechsel im Browser geprüft.
+- Freiwilligen [Schnellzugriff je Arbeitsbereich](guidelines/WORKSPACE-PREFERENCES.de.md) ergänzt und im Browser geprüft.
+- [Standardbefehl und Schnellzugriff per Tastatur](guidelines/WORKSPACE-PREFERENCES.de.md#tastaturvergleich-für-h-c09) verglichen und den Ablauf für einen späteren Pilotversuch dokumentiert.
+- Die beiden Schaltflächen für die Prüfaktion unterscheidbar beschriftet und Überschrift, Fokus und Statusbereiche in Chromium geprüft.
+- Das [technische Arbeitspaket RM-07](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) abgeschlossen, Überlauf bei 200 % Grundschriftgröße im schmalen Fenster behoben und erzwungene Systemfarben sowie teilweise Speicherfehler geprüft.
+
+## In Arbeit — RM-08
+
+- Die [Entwurfs- und Evidenzprüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) mit statischem Rückfall, manuellem Vorrang, drei Forschungszusammenfassungen, zehn Prüffällen auf Papier und einem abgegrenzten Vergleichsplan abgeschlossen.
+
+## In Arbeit — RM-09
+
+- [Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) und [Produkttransferprüfung](guidelines/PRODUCT-TRANSFER.de.md) ergänzt. Acht Browser-Prüfskripte erneut ausgeführt, den Desktop-Vorschlag für den Development Standard geprüft und seine ausstehende Einbindung festgehalten.
