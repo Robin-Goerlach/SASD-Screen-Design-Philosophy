@@ -1,5 +1,15 @@
 # Changelog
 
+## In progress — RM-11 candidate (2026-12-26)
+
+- [Practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) as proposed follow-on milestone; five documentary subpackages, three review depths, seven workflow paths and eight paper cases. No new binding requirement or empirical validation; RM-10 gates remain.
+
+## In progress — RM-10 follow-up (2026-12-26)
+
+- Integrated PR #11; eleven branch heads fully included in main, none deleted.
+- [Follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) with portable RM-02 regression, GitHub Actions runs (first 8/9, corrected 9/9), PIMS source review and pending practical/ethics/release criteria.
+- No product change, participant research or 1.0 release; all 74 tasks remain open.
+
 ## Unreleased — RM-10 maturity review (2026-12-26)
 
 - Added [RM-10.01 through RM-10.10 maturity review](decisions/RM-10-READINESS.md) with principle coverage, evidence and release assessment, prioritized follow-up, and proposed decision D-32.

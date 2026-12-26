@@ -22,7 +22,9 @@ A research-driven philosophy for designing powerful, usable and ergonomically so
 
 No blanket redesign obligation or binding new standard. Identified weaknesses can be improved directly; further changes fit suitable product cycles. Specific requirements belong to product projects. PIMS is an example, not a change order.
 
-**Current review candidate (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) covers main and open PRs #5–#10. Foundation 0.1, open research questions and informative status remain unchanged. No 1.0 release.
+**Current status (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) was integrated into main through PR #11. The [follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records 9/9 successful browser scripts after a test correction, bounded PIMS source review and remaining practical/release gates. Foundation 0.1 and the informative status remain unchanged. No 1.0 release.
+
+**Next milestone candidate:** [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md). Documented; owner review and native rehearsal pending.
 
 ## Documentation and research
 

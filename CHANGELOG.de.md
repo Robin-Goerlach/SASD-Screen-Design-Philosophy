@@ -1,5 +1,15 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-11-Kandidat (26.12.2026)
+
+- [Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als vorgeschlagener Folgemeilenstein; fünf dokumentarische Teilpakete, drei Prüftiefen, sieben Arbeitsablaufpfade und acht Papierfälle. Keine neue verbindliche Vorgabe oder empirische Validierung; RM-10-Gates bleiben bestehen.
+
+## In Arbeit — RM-10-Nachprüfung (26.12.2026)
+
+- PR #11 integriert; elf Branch-Heads vollständig in main enthalten, keine Löschung.
+- [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) mit portabler RM-02-Regression, GitHub-Actions-Läufen (erster 8/9, korrigierter 9/9), PIMS-Quellcodereview sowie offenen Praxis-/Ethik-/Freigabekriterien.
+- Keine Produktänderung, keine Personenforschung, kein Release 1.0; alle 74 Aufgaben weiter offen.
+
 ## In Arbeit — RM-10-Reifeprüfung (26.12.2026)
 
 - [Reifeprüfung RM-10.01 bis RM-10.10](decisions/RM-10-READINESS.de.md) mit Grundsatzabdeckung, Evidenz- und Freigabeprüfung, priorisierten Folgearbeiten und D-32 als Entscheidungsvorschlag ergänzt.

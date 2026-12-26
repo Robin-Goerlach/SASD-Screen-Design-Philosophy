@@ -238,7 +238,9 @@ A 1.0 candidate is ready for discussion when:
 
 Then explicitly choose whether SDP remains an informative philosophy, becomes a separate standard, or informs a profile of the Development Standard. Decide the scope, maturity criteria, exceptions, review and transition rules before making any binding requirement. Obtain the project owner's explicit approval; 1.0 does not itself mean certification, full ISO compliance, universal validity, completion of all 74 tasks or external ethics approval.
 
-**Review status 2026-12-26:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
+**Review status 2026-12-26 (before merge):** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
+
+**Follow-up 2026-12-26:** PR #11 merged; 9/9 browser scripts passed after test correction; PIMS source review completed. [Findings, limits and open gates](research/RM-10-FOLLOWUP-2026-12-26.md). Next practical task: Windows and actual assistive-technology rehearsal. No 1.0 approval.
 
 ## 5. Separate research paths and stage gates
 
@@ -423,4 +425,8 @@ The [Foundation](PHILOSOPHY.md) with SDP-P01–SDP-P13, the original decisions a
 
 ## 10. Updated handover after the RM-10 maturity review
 
-The RM-02 handover above is retained as historical planning and a concrete pending check. The [maturity review](decisions/RM-10-READINESS.md) contains the updated integrated status, release criteria and follow-up. Next individual task: review the combined candidate, then repeat browser regression and the manual RM-02 case. All original 74 tasks remain open; no new binding requirement. RM-11–RM-18 are a possible second phase after an appropriate decision, not approved milestones here.
+The RM-02 handover above is retained as historical planning and a concrete pending check. The [maturity review](decisions/RM-10-READINESS.md) and [follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) contain the integrated status, release criteria and follow-up. Next practical task: Windows and actual assistive-technology rehearsal. All original 74 tasks remain open; no new binding requirement.
+
+## 11. Second phase — proposed RM-11
+
+Under the instruction to continue development, [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) is added as a completed documentary candidate: RM-11.01 review depth, RM-11.02 evidence record, RM-11.03 interaction paths, RM-11.04 eight paper cases, RM-11.05 handover and maintenance. Owner review of the assignment and native rehearsal pending; no bypass of RM-10 gates. RM-12–RM-18 not yet defined.

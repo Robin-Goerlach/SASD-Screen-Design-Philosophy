@@ -22,7 +22,9 @@ Eine forschungsgeleitete Philosophie für leistungsfähige, benutzbare und ergon
 
 Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Schwächen können sofort gezielt verbessert werden; weitere Verbesserungen werden in passenden Produktzyklen umgesetzt. Konkrete Anforderungen gehören in die Produktprojekte. PIMS ist hier ein Beispiel, kein Änderungsauftrag.
 
-**Aktueller Prüfkandidat (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) erfasst main und die offenen PRs #5–#10. Foundation 0.1, offene Forschungsfragen und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
+**Aktueller Stand (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) wurde durch PR #11 in main integriert. Die [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert 9/9 erfolgreiche Browserskripte nach Testkorrektur, begrenzten PIMS-Quellcodereview und verbleibende Praxis-/Freigabekriterien. Foundation 0.1 und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
+
+**Nächster Meilensteinkandidat:** [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md). Dokumentarisch ausgearbeitet, Inhaberprüfung und native Erprobung offen.
 
 ## Dokumentation und Forschung
 

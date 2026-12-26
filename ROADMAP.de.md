@@ -238,7 +238,9 @@ Ein Kandidat für 1.0 ist diskussionsreif, wenn:
 
 Anschließend ausdrücklich entscheiden, ob SDP informative Philosophie bleibt, eigenständiger Standard wird oder ein Profil des Development Standard informiert. Geltungsbereich, Reifekriterien, Ausnahmen, Review- und Übergangsregeln vor jeder verbindlichen Anforderung festlegen. Ausdrückliche Freigabe des Projektinhabers einholen; 1.0 bedeutet an sich weder Zertifizierung, vollständige ISO-Konformität, universelle Gültigkeit, Abschluss aller 74 Aufgaben noch externe Ethikfreigabe.
 
-**Prüfstand 26.12.2026:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.de.md) sind dokumentarisch bearbeitet. Der integrierte Prüfkandidat bewahrt die offenen Vorgänger-PRs #5–#10; keine Annahme auf main oder Releasefreigabe wird dadurch behauptet. Geltungsbereich, Evidenz, Barrierefreiheit, Pflege und normative Abgrenzung sind bewertet. Der Inhaberentscheid und ausstehende Praxis-/Techniknachweise verhindern derzeit den vollständigen Abschluss von RM-10.
+**Prüfstand 26.12.2026 (vor Merge):** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.de.md) sind dokumentarisch bearbeitet. Der integrierte Prüfkandidat bewahrt die offenen Vorgänger-PRs #5–#10; keine Annahme auf main oder Releasefreigabe wird dadurch behauptet. Geltungsbereich, Evidenz, Barrierefreiheit, Pflege und normative Abgrenzung sind bewertet. Der Inhaberentscheid und ausstehende Praxis-/Techniknachweise verhindern derzeit den vollständigen Abschluss von RM-10.
+
+**Nachprüfung 26.12.2026:** PR #11 gemergt; 9/9 Browserprüfscripte nach Testkorrektur erfolgreich; PIMS-Quellcodereview durchgeführt. [Befunde, Grenzen und offene Gates](research/RM-10-FOLLOWUP-2026-12-26.de.md). Nächste Praxisaufgabe: Windows- und tatsächlicher Hilfsmittelprobelauf. Keine Freigabe 1.0.
 
 ## 5. Eigenständige Forschungsstränge und Entscheidungsetappen
 
@@ -423,4 +425,8 @@ Die [Foundation](PHILOSOPHY.de.md) mit SDP-P01–SDP-P13, die ursprünglichen En
 
 ## 10. Aktualisierte Übergabe nach der RM-10-Reifeprüfung
 
-Die obige Übergabe zu RM-02 bleibt als historische Planung und konkrete offene Prüfung erhalten. Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) enthält den aktualisierten integrierten Arbeitsstand, Freigabekriterien und Folgearbeiten. Nächste Einzelaufgabe: Gesamtkandidaten prüfen und dann den Browser-Regressionslauf sowie manuellen RM-02-Fall nachholen. Alle 74 Originalaufgaben bleiben offen; keine neue verbindliche Vorgabe. RM-11–RM-18 sind mögliche zweite Phase erst nach entsprechender Entscheidung; sie sind hier noch keine freigegebenen Meilensteine.
+Die obige Übergabe zu RM-02 bleibt als historische Planung und konkrete offene Prüfung erhalten. Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) und [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) enthalten den integrierten Stand, Freigabekriterien und Folgearbeiten. Nächste Praxisaufgabe: Windows- und tatsächlicher Hilfsmittelprobelauf. Alle 74 Originalaufgaben bleiben offen; keine neue verbindliche Vorgabe.
+
+## 11. Zweite Phase — Vorschlag RM-11
+
+Auf den Auftrag zur Weiterentwicklung hin ist [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als dokumentarisch bearbeiteter Kandidat ergänzt: RM-11.01 Prüftiefe, RM-11.02 Evidenzdatensatz, RM-11.03 Interaktionspfade, RM-11.04 acht Papierfälle, RM-11.05 Übergabe und Pflege. Inhaberprüfung der Zuordnung und native Erprobung offen; kein Umgehen der RM-10-Gates. RM-12–RM-18 noch nicht festgelegt.

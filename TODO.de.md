@@ -182,3 +182,8 @@ SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im 
 ## Stand RM-10 — 26.12.2026
 
 Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) dokumentiert zehn Teilpakete RM-10.01 bis RM-10.10. SDP-001 (gemeinsame Foundation-Prüfung), SDP-042 (Entscheidung über späteren Standard) und die übrigen Originalaufgaben bleiben offen. D-32 ist ein Entscheidungsvorschlag, keine Freigabe. Die priorisierten Folgearbeiten sind verknüpft; insbesondere neue Browserläufe, reale Hilfsmittel-/Produktprüfungen, gegebenenfalls freigegebene Teilnehmervergleiche und der ausdrückliche Inhaberentscheid. Keine Checkbox einer der 74 bestehenden Aufgaben wurde geändert.
+
+
+Nach Integration: [RM-10-Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis und offene Praxis-/Inhaberkriterien; alle 74 Checkboxen unverändert.
+
+[RM-11-Kandidat](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) ergänzt freiwillige Evidenzübergabe; keine neue Pflicht, keine Änderung der Originalaufgaben.

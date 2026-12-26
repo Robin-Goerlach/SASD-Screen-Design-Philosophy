@@ -85,3 +85,8 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 ## Proposed working decision D-32 — 2026-12-26
 
 [RM-10 maturity review](RM-10-READINESS.md): retain SDP as an independent informative philosophy for now. Documentary assessment RM-10.01–RM-10.10 is ready for review; 1.0 release criteria are proposed but not yet satisfied. Owner decision, practical and assistive checks, and a fresh browser run remain open. No normative change, product adoption, research with people or release authorized by this record. SDP-042 and SDP-001 remain open.
+
+
+**Addendum 2026-12-26 to D-32:** PR #11 integrated; [follow-up](../research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence (9/9), PIMS source review and remaining limitations. Proposal status unchanged.
+
+**RM-11 working proposal:** [Review and evidence practice](../guidelines/REVIEW-EVIDENCE-PRACTICE.md) developed from open RM-10 practical and maintenance questions as an optional candidate, not an accepted standard. Assignment, responsibility and actual use pending owner review.

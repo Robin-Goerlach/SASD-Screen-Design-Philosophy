@@ -181,3 +181,8 @@ SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked 
 ## RM-10 status — 2026-12-26
 
 The [maturity review](decisions/RM-10-READINESS.md) documents ten subpackages RM-10.01 through RM-10.10. SDP-001 (joint Foundation review), SDP-042 (later standard decision) and all other original tasks remain open. D-32 is a proposal, not approval. Prioritized follow-up is linked, particularly fresh browser runs, real assistive technology/product checks, any separately authorized participant comparisons and explicit owner decision. No checkbox for any of the 74 existing tasks changed.
+
+
+After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence and pending practical/owner criteria; all 74 checkboxes unchanged.
+
+[RM-11 candidate](guidelines/REVIEW-EVIDENCE-PRACTICE.md) supplements optional evidence handover; no new obligation and no change to original tasks.

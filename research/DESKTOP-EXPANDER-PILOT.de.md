@@ -43,3 +43,6 @@ Lokaler deutschsprachiger HTML-Mustereditor mit den synthetischen Fällen X und 
 - **Offen:** Die Ausführungsumgebung erlaubte keinen lokalen Aufruf im echten Browser. Ausstehend sind ein manueller Probedurchgang bei gleicher Fenstergröße, die Prüfung bei schmaler Darstellung, Tastaturnavigation und Ansagen mit einem echten Screenreader sowie ein Durchgang mit Stoppuhr. Es wurden keine menschlichen Zeiten, Belastungswerte oder Präferenzen erhoben. Die hier geprüften DOM-Ereignisse und simulierten Zeiten sagen nichts über Nutzbarkeit oder die Übertragbarkeit auf native Desktop-Toolkits aus.
 
 Referenz für den getesteten Stand: [SASD-RM-02-Mustereditor.html](../examples/rm-02/SASD-RM-02-Mustereditor.html), SHA-256 `97dafc02799ea37b5eaf8c9512fa0d4f017e17fcb55de27440c6835a31c40df7`.
+
+
+**Nachtrag 26.12.2026:** [RM-10-Nachprüfung](RM-10-FOLLOWUP-2026-12-26.de.md): portables Skript wiederhergestellt, korrigierter Chromium-Lauf X/A, X/B und Y/A, Y/B erfolgreich. Native AX- und Fokusprüfung ersetzt Rollenselektor; tatsächliche Hilfsmittel-/manuelle Prüfung und Teilnehmerstudie weiter offen.

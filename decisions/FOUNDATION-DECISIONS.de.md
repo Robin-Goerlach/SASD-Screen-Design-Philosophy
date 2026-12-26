@@ -85,3 +85,8 @@ Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../gu
 ## Vorgeschlagene Arbeitsentscheidung D-32 — 26.12.2026
 
 [RM-10-Reifeprüfung](RM-10-READINESS.de.md): SDP vorerst als eigenständige informative Philosophie erhalten. Die dokumentarische Bewertung RM-10.01–RM-10.10 liegt zur Prüfung vor; Freigabekriterien für 1.0 sind vorgeschlagen, aber noch nicht erfüllt. Inhaberentscheid, praktische und assistive Überprüfung und aktueller Browserlauf stehen aus. Keine normative Änderung, keine Produktübernahme, keine Forschung mit Menschen und kein Release durch diese Dokumentation freigegeben. SDP-042 und SDP-001 bleiben offen.
+
+
+**Nachtrag 26.12.2026 zu D-32:** PR #11 integriert; [Nachprüfung](../research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis (9/9), PIMS-Quellcodereview und verbleibende Grenzen. Keine Änderung des Vorschlagsstatus.
+
+**RM-11-Arbeitsvorschlag:** [Review- und Evidenzpraxis](../guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) aus offenen RM-10-Praxis- und Pflegefragen entwickelt, als freiwilliger Kandidat, nicht als angenommener Standard. Zuordnung, Verantwortlichkeit und tatsächliche Nutzung zur Prüfung durch Inhaber offen.
