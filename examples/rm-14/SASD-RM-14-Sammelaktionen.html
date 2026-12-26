@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RM-14 · Mehrfachauswahl und Sammelaktionen</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 1rem/1.5 system-ui,sans-serif; margin: 0; color: #172436; background: #eef2f6; }
+    main { max-width: 62rem; margin: auto; padding: 1rem; }
+    h1 { font-size: 1.65rem; } h2 { font-size: 1.2rem; margin-top: 0; }
+    section, aside { background: white; border: 1px solid #c1ccda; padding: 1rem; margin: .8rem 0; border-radius: .5rem; min-width: 0; overflow-wrap: anywhere; }
+    .layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
+    .layout section { margin: 0; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+    input[type=search] { font: inherit; padding: .5rem; min-width: 0; max-width: 100%; flex: 1 1 10rem; }
+    button { font: inherit; padding: .5rem; color: #172436; background: #f3f6fa; border: 1px solid #52677e; border-radius: .3rem; text-align: left; }
+    button:enabled { cursor: pointer; } button:disabled { opacity: .63; }
+    :focus-visible { outline: 3px solid #185ca8; outline-offset: 3px; }
+    ul { padding-left: 1.4rem; } li { margin: .5rem 0; }
+    label { cursor: pointer; } label input { margin-right: .4rem; }
+    #preview { border: 2px solid #855b16; padding: .7rem; }
+    #result-status { border-left: 4px solid #52677e; padding-left: .7rem; }
+    [hidden] { display: none !important; }
+    @media (max-width: 43rem) { .layout { grid-template-columns: 1fr; gap: .8rem; } }
+    @media (max-width: 22rem) { main { padding: .65rem; } section, aside { padding: .65rem; } }
+    @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Aktive Projekte – Sammelarchivierung</h1>
+  <p>Synthetisches RM-14-Muster, keine echten Daten oder Speicherung. Die Auswahl gilt für die aktive Suche; ein Filterwechsel leert sie.</p>
+  <section aria-labelledby="scope-heading">
+    <h2 id="scope-heading">Suche und Geltungsbereich</h2>
+    <form id="search-form">
+      <label for="query">Kennung oder Name</label>
+      <div class="controls"><input id="query" type="search" autocomplete="off"><button id="search" type="submit">Suchen</button><button type="button" id="refresh">Liste neu laden</button></div>
+    </form>
+    <p id="scope" role="status"></p>
+  </section>
+  <div class="layout">
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading" tabindex="-1">Suchergebnisse</h2>
+      <div class="controls">
+        <button id="select-page" type="button">Diese Seite auswählen</button>
+        <button id="clear" type="button">Gesamte Auswahl leeren</button>
+      </div>
+      <ul id="rows"></ul>
+      <div class="controls"><button id="previous" type="button">Vorherige Seite</button><span id="page"></span><button id="next" type="button">Nächste Seite</button></div>
+    </section>
+    <section aria-labelledby="selection-heading">
+      <h2 id="selection-heading" tabindex="-1">Auswahl und Aktion</h2>
+      <p id="selection-status" role="status"></p>
+      <ul id="selection"></ul>
+      <button id="prepare" type="button">Markierte archivieren</button>
+      <div id="preview" hidden>
+        <p id="preview-heading"></p>
+        <ul id="targets"></ul>
+        <div class="controls"><button id="cancel" type="button">Abbrechen</button><button id="confirm" type="button">Genau diese Ziele archivieren</button></div>
+      </div>
+      <p id="notice" role="status"></p>
+    </section>
+  </div>
+  <section aria-labelledby="result-heading">
+    <h2 id="result-heading" tabindex="-1">Ergebnis der Sammelaktion</h2>
+    <p id="result-status" role="status" tabindex="-1"></p>
+    <ul id="outcomes"></ul>
+  </section>
+  <aside aria-labelledby="test-heading">
+    <h2 id="test-heading" tabindex="-1">Prüfsteuerung – synthetischer Dienst</h2>
+    <p>Nur zum Testen: Gleichzeitige Änderung, ausdrückliche Ablehnung und verlorene Einzelbestätigung können simuliert werden. Ungeklärte Ziele bleiben in dieser Sitzung für weitere Auswahl gesperrt.</p>
+    <div class="controls">
+      <button id="revise" type="button">Revision P-102 von außen erhöhen</button>
+      <label><input id="reject" type="checkbox"> P-105 ausdrücklich ablehnen</label>
+      <label><input id="lose" type="checkbox"> Antwort für P-106 verlieren</label>
+      <button id="deliver" type="button">Sammelaktion ausführen und antworten</button>
+      <button id="wrong" type="button">Unpassende Antwort zustellen</button>
+      <button id="reset" type="button">Synthetischen Test zurücksetzen</button>
+    </div>
+    <p id="service-state"></p>
+  </aside>
+</main>
+<script src="batch-model.js"></script>
+<script>
+"use strict";
+const { BatchModel, MockService } = SdpBatchModel;
+let model, service;
+const $ = id => document.getElementById(id);
+const show = (id, value) => { if ($(id).textContent !== value) $(id).textContent = value; };
+const label = r => r.id + " · " + r.name;
+const statusText = { archived: "Archiviert bestätigt", conflict: "Revisionskonflikt", rejected: "Ausdrücklich abgelehnt", unknown: "Ausgang ungewiss – klären" };
+function list(id, rows, format) {
+  $(id).replaceChildren();
+  for (const r of rows) { const li = document.createElement("li"); li.textContent = format(r); $(id).append(li); }
+}
+function render() {
+  const active = document.activeElement;
+  const activeRow = active?.dataset?.record;
+  const pending = !!model.pending;
+  $("query").disabled = pending; $("search").disabled = pending; $("refresh").disabled = pending;
+  $("previous").disabled = pending || model.page <= 1;
+  $("next").disabled = pending || model.page >= model.pages;
+  $("select-page").disabled = pending || !model.visible.some(r => !model.selected.has(r.id) && !model.quarantined.has(r.id));
+  $("clear").disabled = pending || !model.selected.size;
+  $("prepare").disabled = !model.canPrepare || !!model.preview;
+  $("confirm").disabled = pending || !model.preview; $("cancel").disabled = pending || !model.preview;
+  $("deliver").disabled = !pending; $("wrong").disabled = !pending;
+  show("scope", "Aktiv: " + (model.query || "alle Suchbegriffe") + " · nur aktive Projekte · " + model.filtered.length + " Treffer");
+  show("page", "Seite " + model.page + " von " + model.pages);
+  $("rows").replaceChildren();
+  for (const r of model.visible) {
+    const li = document.createElement("li"), row = document.createElement("label"), box = document.createElement("input");
+    box.type = "checkbox"; box.dataset.record = r.id; box.checked = model.selected.has(r.id);
+    box.disabled = pending || model.quarantined.has(r.id);
+    box.addEventListener("change", () => { model.toggle(r.id, box.checked); render(); });
+    row.append(box, label(r) + (model.quarantined.has(r.id) ? " · ungeklärt, nicht auswählbar" : ""));
+    li.append(row); $("rows").append(li);
+  }
+  show("selection-status", model.selection.length + " ausgewählt, davon " + model.offPageCount + " auf anderen Seiten.");
+  list("selection", model.selection, label);
+  $("preview").hidden = !model.preview;
+  show("preview-heading", model.preview ? model.preview.targets.length + " konkrete Projekte archivieren? Prüfe alle Kennungen, auch auf anderen Seiten." : "");
+  list("targets", model.preview?.targets ?? [], r => label(r) + " (Revision " + r.revision + ")");
+  const notices = { "scope-cleared": "Filter geändert; frühere Auswahl und Vorschau verworfen.", "scope-changed": "Filter geändert.", "page-selected": "Nur auswählbare Projekte dieser Seite hinzugefügt.", "selection-cleared": "Auswahl geleert.", refreshed: "Aktualisiert; frühere Auswahl verworfen.", completed: "Liste aktualisiert; keine automatische Wiederholung." };
+  show("notice", notices[model.notice] ?? "");
+  if (pending) show("result-status", "Aktion " + model.pending.id + " läuft für " + model.pending.targets.length + " feste Ziele.");
+  else if (model.results) {
+    const counts = Object.fromEntries(Object.keys(statusText).map(s => [s, model.results.rows.filter(r => r.status === s).length]));
+    show("result-status", model.results.batchId + " · " + counts.archived + " bestätigt, " + counts.conflict + " Konflikt, " + counts.rejected + " abgelehnt, " + counts.unknown + " ungewiss. Ungewisse Ziele anhand Kennung klären.");
+  } else show("result-status", "Noch keine bestätigte Sammelaktion.");
+  list("outcomes", model.results?.rows ?? [], r => label(r) + " · " + statusText[r.status]);
+  show("service-state", "Test-Orakel: archiviert: " + service.snapshot().filter(r => r.archived).map(r => r.id).join(", "));
+  if (activeRow) {
+    const found = [...$("rows").querySelectorAll("input")].find(b => b.dataset.record === activeRow);
+    if (found && !found.disabled) found.focus(); else $("results-heading").focus();
+  } else if (active instanceof HTMLButtonElement && active.disabled) {
+    (pending ? $("test-heading") : $("selection-heading")).focus();
+  }
+}
+function reset() {
+  service = new MockService(); model = new BatchModel(service.snapshot());
+  $("query").value = ""; $("reject").checked = false; $("lose").checked = false;
+  render(); $("query").focus();
+}
+function settle(wrong) {
+  const command = model.pending;
+  if (!command) return;
+  const receipt = wrong ? { batchId: "B-FREMD", outcomes: [] } : service.archive(command, { reject: $("reject").checked ? ["P-105"] : [], lose: $("lose").checked ? ["P-106"] : [] });
+  model.receive(command, receipt, service.snapshot()); render(); $("result-status").focus();
+}
+$("search-form").addEventListener("submit", e => { e.preventDefault(); model.search($("query").value); render(); });
+$("refresh").addEventListener("click", () => { model.refresh(service.snapshot()); render(); });
+$("previous").addEventListener("click", () => { model.goPage(model.page - 1); render(); });
+$("next").addEventListener("click", () => { model.goPage(model.page + 1); render(); });
+$("select-page").addEventListener("click", () => { model.selectPage(); render(); });
+$("clear").addEventListener("click", () => { model.clearSelection(); render(); });
+$("prepare").addEventListener("click", () => { model.prepare(); render(); if (model.preview) $("cancel").focus(); });
+$("cancel").addEventListener("click", () => { model.cancel(); render(); $("prepare").focus(); });
+$("confirm").addEventListener("click", () => { model.confirm(); render(); $("test-heading").focus(); });
+$("revise").addEventListener("click", () => { service.revise("P-102"); render(); });
+$("deliver").addEventListener("click", () => settle(false));
+$("wrong").addEventListener("click", () => settle(true));
+$("reset").addEventListener("click", reset);
+reset();
+</script>
+</body>
+</html>
