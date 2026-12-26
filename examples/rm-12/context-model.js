@@ -30,6 +30,8 @@
       this.confirmation = null;
       this.operation = null;
       this.operationResult = null;
+      // Session-local quarantine: a fresh read is not an operation receipt.
+      this.unresolved = new Set();
     }
 
     /** Requests are immutable snapshots. A generation distinguishes even A→B→A. */
@@ -59,8 +61,8 @@
     receiveSearch(request, response) {
       if (request !== this.searchRequest) return { accepted: false };
       this.searchRequest = null;
-      const records = response.records;
-      if (!response.ok || !Array.isArray(records) || records.some(r => !r || typeof r.id !== "string") ||
+      const records = response?.records;
+      if (!response?.ok || !Array.isArray(records) || records.some(r => !r || typeof r.id !== "string") ||
           new Set(records.map(r => r.id)).size !== records.length) {
         this.listStatus = "error";
         return { accepted: true };
@@ -83,8 +85,8 @@
     receiveDetail(request, response) {
       if (request !== this.detailRequest) return false;
       this.detailRequest = null;
-      const r = response.record;
-      if (!response.ok || !r || r.id !== this.selectedId || r.id !== request.id ||
+      const r = response?.record;
+      if (!response?.ok || !r || r.id !== this.selectedId || r.id !== request.id ||
           !Number.isSafeInteger(r.revision) || r.revision < 1 || typeof r.archived !== "boolean") {
         this.detailStatus = "error";
         return true;
@@ -97,7 +99,7 @@
     /** Alignment is checked again when issuing an operation, not just at render time. */
     get canAct() {
       return this.listStatus === "ready" && this.detailStatus === "ready" && !!this.detail &&
-        this.detail.id === this.selectedId && this.list.some(r => r.id === this.selectedId) && !this.operation;
+        this.detail.id === this.selectedId && this.list.some(r => r.id === this.selectedId) && !this.operation && !this.unresolved.has(this.selectedId);
     }
 
     prepare() {
@@ -126,13 +128,15 @@
     receiveMutation(request, response) {
       if (request !== this.operation) return { accepted: false };
       this.operation = null;
-      const record = response.record;
-      const success = response.ok === true && record && record.id === request.id &&
+      const record = response?.record;
+      const success = response?.ok === true && record && record.id === request.id &&
         record.revision === request.revision + 1 && record.archived === request.archive;
       this.operationResult = Object.freeze({
         id: request.id, archive: request.archive,
-        status: success ? "success" : response.ok === false && response.error === "conflict" ? "conflict" : "uncertain",
+        status: success ? "success" : response?.ok === false && response.error === "conflict" ? "conflict" : "uncertain",
       });
+      if (this.operationResult.status === "uncertain") this.unresolved.add(request.id);
+      // No reconciliation contract in RM-12: do not unlock on a read or another action.
       // Invalidate all outstanding reads (including snapshots predating the write).
       return { accepted: true, next: this.search(this.query, this.includeArchived, this.selectedId) };
     }

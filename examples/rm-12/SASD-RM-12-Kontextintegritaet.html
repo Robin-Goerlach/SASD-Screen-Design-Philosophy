@@ -74,6 +74,7 @@
         </div>
       </div>
       <p id="operation-status" role="status"></p>
+      <p id="unresolved-status" role="status"></p>
     </section>
   </div>
   <aside aria-labelledby="test-heading">
@@ -128,7 +129,7 @@ function render() {
   }
   show("selection-status", model.detailStatus === "loading" ? "Lade " + model.selectedId + "; Aktion gesperrt." :
     model.detailStatus === "error" ? "Details zu " + model.selectedId + " nicht verfügbar; Aktion gesperrt." :
-    model.detailStatus === "ready" ? "Details zu " + model.selectedId : "Kein Datensatz ausgewählt.");
+    model.detailStatus === "ready" ? "Details zu " + model.selectedId + (model.unresolved.has(model.selectedId) ? "; Aktion gesperrt: Ergebnis ungewiss." : "") : "Kein Datensatz ausgewählt.");
   $("detail-content").hidden = !model.detail;
   for (const [field, value] of Object.entries({
     id: model.detail?.id, name: model.detail?.name, note: model.detail?.note,
@@ -143,6 +144,7 @@ function render() {
     op.status === "success" ? op.id + (op.archive ? " archiviert." : " reaktiviert.") :
     op.status === "conflict" ? op.id + ": Revisionskonflikt. Keine Änderung durch diese Aktion. Neu prüfen." :
     op.id + ": Ergebnis nicht bestätigt. Zustand neu prüfen; nicht automatisch wiederholen.");
+  show("unresolved-status", model.unresolved.size ? "Gesperrt wegen ungewissem Ergebnis: " + [...model.unresolved].join(", ") + ". Nur im Muster: keine Belegabfrage; Zurücksetzen verwirft die Testdaten." : "");
   $("queue").replaceChildren();
   for (const [token, { request: r }] of queue) {
     const li = document.createElement("li"), success = document.createElement("button"), fail = document.createElement("button");

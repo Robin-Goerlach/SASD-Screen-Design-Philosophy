@@ -9,6 +9,7 @@ on:
       - test/rm-15-action-reversal-2026-12-26
       - test/rm-16-job-control-2026-12-26
       - test/rm-17-notice-management-2026-12-26
+      - test/rm-18-consolidation-2026-12-26
     paths:
       - '.github/workflows/rm10-regression.yml'
       - 'examples/**/check-*.cjs'

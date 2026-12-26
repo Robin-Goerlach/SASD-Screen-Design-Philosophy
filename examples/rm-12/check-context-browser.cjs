@@ -151,6 +151,33 @@ async function failures(page) {
   assert.match(tree, /P-102/);
 }
 
+async function unknownOutcome(page) {
+  await choose(page, "P-101");
+  await deliver(page, 2);
+  await page.locator("#prepare").press("Enter");
+  await page.locator("#confirm").press("Enter");
+  await fail(page, 3); // mock injected lost-before-effect; state alone proves nothing
+  await deliver(page, 4);
+  await deliver(page, 5);
+  await assertSelected(page, "P-101");
+  assert(await page.locator("#prepare").isDisabled());
+  assert.match(await text(page, "unresolved-status"), /P-101/);
+  assert.match(await text(page, "selection-status"), /gesperrt/);
+  await choose(page, "P-102");
+  await deliver(page, 6);
+  assert(await page.locator("#prepare").isEnabled());
+  await page.locator("#prepare").press("Enter");
+  await page.locator("#confirm").press("Enter");
+  await deliver(page, 7); // other record succeeds
+  await deliver(page, 8);
+  assert.match(await text(page, "operation-status"), /P-102 archiviert/);
+  assert.match(await text(page, "unresolved-status"), /P-101/);
+  await choose(page, "P-101");
+  await deliver(page, 9);
+  assert(await page.locator("#prepare").isDisabled());
+  assert.match(await page.locator("main").ariaSnapshot(), /Gesperrt wegen ungewissem Ergebnis: P-101/);
+}
+
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.SDP_CHROMIUM_PATH });
   try {
@@ -158,6 +185,7 @@ async function failures(page) {
       await scenario(browser, width, "CI browser: reordered reads, explicit cancel and selection change", races);
       await scenario(browser, width, "CI browser: bound archive, navigation and reactivation", mutation);
       await scenario(browser, width, "CI browser: read errors, revision conflict and retry", failures);
+      await scenario(browser, width, "CI browser: unresolved target remains blocked", unknownOutcome);
     }
     console.log("Chromium " + browser.version() + ", Playwright " + require("playwright/package.json").version);
   } finally { await browser.close(); }
