@@ -4,9 +4,11 @@
 
 Use this alongside the existing [screen design review](SCREEN-DESIGN-REVIEW.md) and [RM-11 evidence practice](../guidelines/REVIEW-EVIDENCE-PRACTICE.md), not as a second mandatory quality gate. Choose a real task and the smallest proportionate review; preserve a good existing UI. These checks are proposed for an applicable product change; they do not amend any Approved standard.
 
+**SHIS transition:** SDP refers to the same project in this historically named review aid. The [SHIS framework](../STANDARD.md) keeps the template informative and splits compound evidence where applicable.
+
 ## Review record (copy into the product PR)
 
-- Product/revision, SDP revision, actual host/platform and task:
+- Product/revision, SHIS revision (formerly SDP), actual host/platform and task:
 - Context, actors/permissions, data sensitivity, baseline and alternatives (including no change):
 - Review depth A/B/C per RM-11, why; product owner, implementer, reviewer:
 - Scenario, observed vs expected, result and evidence reference for each applicable ID:
@@ -42,7 +44,7 @@ Use this alongside the existing [screen design review](SCREEN-DESIGN-REVIEW.md) 
 |---|---|---|
 | TR-13 | In actual supported host, manually rehearse keyboard-only and real assistive technology (e.g. Windows NVDA with actual desktop application); record versions, steps, speech/focus, expected vs actual. On web also test responsive reflow and semantic behavior; native separately test window/scale/dialog and shortcut conflicts if relevant. CLI only: text/status/exit codes/recovery and actual terminal/assistive behavior; do not impose GUI widgets. | RM-04/RM-05/RM-07; G10-04 |
 | TR-14 | Examine discovery, correction, return and resumption effort, along with acceptance, setup cost and unintended burden. A DOM snapshot or fewer clicks alone does not demonstrate benefit. Record N results and use a separately authorized method for any U claim. | H-C01–H-C09; RM-06/RM-08; G10-03/05 |
-| TR-15 | Record actual product evidence, gaps, exceptions and reviewer/owner decision. Fix wrong-target mutation, inaccessible required action or false success before recommending adoption in that scope; unresolved critical risk stops the candidate. Keep a reproducible regression and maintenance owner. Escalate proposed shared component only with >1 credible consumer. Apply the product's actual release gates; SDP 1.0 separately requires G10-01–07. | RM-09/RM-10/RM-11/RM-18; G10-06/07 |
+| TR-15 | Record actual product evidence, gaps, exceptions and reviewer/owner decision. Fix wrong-target mutation, inaccessible required action or false success before recommending adoption in that scope; unresolved critical risk stops the candidate. Keep a reproducible regression and maintenance owner. Escalate proposed shared component only with >1 credible consumer. Apply the product's actual release gates; SHIS 1.0 separately requires G10-01–07. | RM-09/RM-10/RM-11/RM-18; G10-06/07 |
 
 ## Minimal worked example (paper only)
 

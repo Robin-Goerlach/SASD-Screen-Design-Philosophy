@@ -66,8 +66,8 @@ Papierprobelaufergebnis: Alle acht Klassifikationen unterscheiden Methode, Ergeb
 
 ## RM-11.05 — Übergabe und Pflege
 
-- Produktprojekt verantwortet zutreffende Gestaltungsentscheidungen, Tests, Schutzmaßnahmen und Freigabe. SDP pflegt Evidenzkonvention, stabile IDs, Empfehlungen und Grenzen. UI Toolkit verantwortet gemeinsame Bedienelementimplementierung nur bei Freigabe; wiederverwendbares Muster erzwingt kein Redesign.
-- Nur ausgewählte Evidenzdatensätze im bestehenden Issue/PR/Review ergänzen. Exakte SDP- und Produktrevision verlinken. Ändert sich eine Aussage, beide Sprachen, einschlägiges Evidenzregister/Entscheidungsprotokoll und Changelogs fortschreiben; frühere Befunde mit Datum und Nachfolgeverweis erhalten.
+- Produktprojekt verantwortet zutreffende Gestaltungsentscheidungen, Tests, Schutzmaßnahmen und Freigabe. SHIS pflegt Evidenzkonvention, stabile IDs, Empfehlungen und Grenzen. UI Toolkit verantwortet gemeinsame Bedienelementimplementierung nur bei Freigabe; wiederverwendbares Muster erzwingt kein Redesign.
+- Nur ausgewählte Evidenzdatensätze im bestehenden Issue/PR/Review ergänzen. Exakte SHIS- und Produktrevision verlinken. Ändert sich eine Aussage, beide Sprachen, einschlägiges Evidenzregister/Entscheidungsprotokoll und Changelogs fortschreiben; frühere Befunde mit Datum und Nachfolgeverweis erhalten.
 - Verantwortlicher und Rhythmus bleiben Inhaberentscheidungen; vorgeschlagener Standardfall ist anlassbezogene Prüfung bei Änderung des Arbeitsablaufs, der Plattform, einschlägiger Evidenz oder behaupteten Geltungsbereichs. Keine geplanten Aufgaben oder verpflichtendes Gate.
 - Ungeklärtes Identitäts-, Datenverlust-, Zugriffs- oder Einwilligungsrisiko vor Nutzung betroffener Funktion an verantwortlichen Produktinhaber eskalieren. Quellcodeinspektion ersetzt keine nötigen Plattform-/Forschungsprüfungen.
 - Foundation 0.1 und ursprüngliche 74 Aufgaben unverändert erhalten. D-32 bleibt vorgeschlagen. Kein Release 1.0 oder Verpflichtung für Development Standard/RDS.

@@ -1,15 +1,17 @@
-# SASD Screen Design Philosophy
+# SASD Human Interface Standard (SHIS)
 
 [Deutsch](README.de.md)
 
 **Version 0.1 — Philosophical Foundation** · 2026-12-16 · Working draft  
 **Repository initialization and bilingual edition:** 2026-12-18
 
+**SHIS transition (2026-12-26):** formerly SASD Screen Design Philosophy (SDP). Foundation 0.1 remains the unchanged philosophical core. The [standard framework](STANDARD.md), [candidate requirements](standard/REQUIREMENTS.md) and [transition decision](decisions/SHIS-TRANSITION-2026-12-26.md) describe the new project identity and the path to verifiable normative requirements. No binding adoption or 1.0 release.
+
 > **We aim to make complexity manageable, not to reduce capability.**
 
-The visual human–computer interface is the focus of our research and design. We aim to make capable software quickly learnable, safely manageable and sustainably productive for different people and working conditions, without slowing experienced users down. Software ergonomics and usability are central, not corporate identity, visual trends or merely reducing clicks and mouse travel.
+Visual human–computer interfaces (desktop and web) are the established research and design focus. SHIS broadens the intended scope to human–computer interaction including CLI, TUI, touch, speech and AI interaction; nonvisual profiles are not yet developed or validated. We aim to make capable software quickly learnable, safely manageable and sustainably productive for different people and working conditions, without slowing experienced users down. Software ergonomics and usability are central, not corporate identity, visual trends or merely reducing clicks and mouse travel.
 
-This is an independent, evolving philosophy, not a binding standard. It encourages targeted improvements during product development and deliberately avoids mandatory redesigns or unnecessary research infrastructure. Scientific literature, established standards, practical observations and small reproducible experiments complement one another.
+SHIS is an independent, evolving standards project. Its philosophical foundation remains informative; the name creates no binding requirement. Only explicitly approved, versioned requirements with scope, evidence and transition rules become normative. It encourages targeted improvements during product development and deliberately avoids mandatory redesigns or unnecessary research infrastructure. Scientific literature, established standards, practical observations and small reproducible experiments complement one another.
 
 A research-driven philosophy for designing powerful, usable and ergonomically sound software interfaces, with an emphasis on human–computer interaction, accessibility, adaptive interfaces and continuous empirical evaluation.
 
@@ -40,12 +42,17 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Second-phase closeout candidate:** [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md) with [15-check template](templates/PRODUCT-TRANSFER-CHECKLIST.md) for implementation, merge and release. 23/23 scripts passed; RM-12 uncertainty gap corrected. Technically/documentarily reviewed and integrated into main through PR #19. [Merge and branch audit](decisions/RM-18-MERGE-REVIEW.md); actual product/assistive evidence, maintenance ownership and release pending.
 
+**Transfer currency note:** [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) contains a separate, still-open PIMS transfer proposal including a critical second review. The dated milestone statements above remain historical; the naming transition does not approve that PR.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
 
 | Subject | English | Deutsch |
 |---|---|---|
+| Standard framework | [Framework](STANDARD.md) | [Rahmen](STANDARD.de.md) |
+| Candidate requirements | [Requirements](standard/REQUIREMENTS.md) | [Anforderungen](standard/REQUIREMENTS.de.md) |
+| SHIS transition | [Decision](decisions/SHIS-TRANSITION-2026-12-26.md) | [Entscheidung](decisions/SHIS-TRANSITION-2026-12-26.de.md) |
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | RM-10 maturity review | [Readiness review](decisions/RM-10-READINESS.md) | [Reifeprüfung](decisions/RM-10-READINESS.de.md) |

@@ -4,9 +4,11 @@
 
 Zusammen mit dem vorhandenen [Screen Design Review](SCREEN-DESIGN-REVIEW.de.md) und der [RM-11-Nachweispraxis](../guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) verwenden, nicht als zweites verbindliches Quality Gate. Eine reale Aufgabe und die kleinste angemessene Prüfung wählen; eine gute vorhandene UI bewahren. Diese Prüfungen sind Vorschläge für einschlägige Produktänderungen; sie ändern keinen Approved-Standard.
 
+**SHIS-Übergang:** SDP bezeichnet in dieser historisch benannten Prüfhilfe dasselbe Projekt. Der [SHIS-Rahmen](../STANDARD.de.md) hält die Vorlage informativ und trennt bei Bedarf zusammengesetzte Evidenz.
+
 ## Prüfprotokoll (in den Produkt-PR übernehmen)
 
-- Produkt/Revision, SDP-Revision, tatsächlicher Host/Plattform und Aufgabe:
+- Produkt/Revision, SHIS-Revision (historisch SDP), tatsächlicher Host/Plattform und Aufgabe:
 - Kontext, Akteure/Berechtigungen, Datensensibilität, Ausgangslage und Alternativen (auch keine Änderung):
 - Prüftiefe A/B/C nach RM-11, Begründung; Produktverantwortlicher, Implementierer, Prüfer:
 - Szenario, beobachtet und erwartet, Ergebnis und Nachweisreferenz je einschlägiger ID:
@@ -42,7 +44,7 @@ Zusammen mit dem vorhandenen [Screen Design Review](SCREEN-DESIGN-REVIEW.de.md) 
 |---|---|---|
 | TR-13 | Im tatsächlich unterstützten Host Tastatur allein und reale Hilfsmittel manuell erproben (z. B. Windows NVDA mit tatsächlicher Desktopanwendung); Versionen, Schritte, Sprachausgabe/Fokus, Soll/Ist festhalten. Web zusätzlich responsive Umbrüche und Semantik prüfen; nativ separat Fenster/Skalierung/Dialoge und Kürzelkonflikte soweit relevant. Nur CLI: Text/Status/Exitcodes/Wiederherstellung sowie tatsächliches Terminal/Hilfsmittel; keine GUI-Widgets erzwingen. | RM-04/RM-05/RM-07; G10-04 |
 | TR-14 | Entdeckbarkeit, Korrektur, Rückkehr und Wiederaufnahmeaufwand ebenso wie Akzeptanz, Einrichtungskosten und unbeabsichtigte Belastung untersuchen. DOM-Momentaufnahme oder weniger Klicks allein belegen keinen Nutzen. N-Ergebnisse festhalten; für U-Aussagen separat freigegebene Methode. | H-C01–H-C09; RM-06/RM-08; G10-03/05 |
-| TR-15 | Tatsächliche Produktnachweise, Lücken, Ausnahmen und Prüfer-/Inhaberentscheidung dokumentieren. Änderung am falschen Ziel, unzugängliche notwendige Handlung oder falschen Erfolg vor Empfehlung im betreffenden Umfang beheben; ungeklärtes kritisches Risiko stoppt Kandidaten. Reproduzierbare Regression und Pflegeverantwortung sichern. Gemeinsame Komponente erst bei >1 glaubwürdigen Abnehmer vorschlagen. Tatsächliche Produkt-Release-Gates gelten; SDP 1.0 verlangt separat G10-01–07. | RM-09/RM-10/RM-11/RM-18; G10-06/07 |
+| TR-15 | Tatsächliche Produktnachweise, Lücken, Ausnahmen und Prüfer-/Inhaberentscheidung dokumentieren. Änderung am falschen Ziel, unzugängliche notwendige Handlung oder falschen Erfolg vor Empfehlung im betreffenden Umfang beheben; ungeklärtes kritisches Risiko stoppt Kandidaten. Reproduzierbare Regression und Pflegeverantwortung sichern. Gemeinsame Komponente erst bei >1 glaubwürdigen Abnehmer vorschlagen. Tatsächliche Produkt-Release-Gates gelten; SHIS 1.0 verlangt separat G10-01–07. | RM-09/RM-10/RM-11/RM-18; G10-06/07 |
 
 ## Kleines Beispiel (nur Papierprüfung)
 

@@ -26,8 +26,8 @@ For web adoption, verify browser focus, reflow, semantics and spoken announcemen
 
 | Area | Responsibility |
 | --- | --- |
-| SDP | Own stable pattern IDs, intent, evidence, limitations and changes. Review contradictions and close a claim only with evidence tied to a revision. |
-| Product project | Own the decision, domain rules, persistence, permission checks, user workflow and platform verification. Record the consulted SDP revision and the result in an existing review. |
+| SHIS | Own stable pattern IDs, intent, evidence, limitations and changes. Review contradictions and close a claim only with evidence tied to a revision. |
+| Product project | Own the decision, domain rules, persistence, permission checks, user workflow and platform verification. Record the consulted SHIS revision and the result in an existing review. |
 | SASD UI Toolkit | Own reusable component behavior and backend accessibility, where independently demonstrated reuse warrants implementation. Try existing controls first. Port a proven contract only after more than one credible consumer supports it. [UI Toolkit documentation](https://github.com/Robin-Goerlach/SASD-UI-Toolkit/blob/4ffc6b02fff11f15fe65b8646bef470471fba58e/README.md) |
 | Design system | If a shared design system is later adopted, own design tokens and visual or interaction specifications tied to evidence. Keep workflow and persistence choices in products. This review assigns a prospective role and makes no adoption decision. |
 | Development Standard and RDS | Development Standard may surface an informative desktop review prompt. RDS can use a short review for a suitable tool. Required profiles, qualification and release gates are determined by the respective standards. |
@@ -38,7 +38,7 @@ For web adoption, verify browser focus, reflow, semantics and spoken announcemen
 
 ## Evidence check and next review
 
-Eight existing Playwright scripts passed again at 320 and 1,100 CSS pixels (Chromium 158.0.8127.0, Playwright 1.62.1): RM-03 dashboard and task views, [RM-04 form](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/5), [RM-05 conflict, draft and window recovery](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/6), [RM-06 validation timing](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/7) and [RM-07 preferences](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/8). The test scripts and corresponding HTML matched their GitHub snapshots. RM-02 uses its existing technical record. RM-08 uses its documented paper cases. Native usability, participant feedback and independent review remain open.
+Eight existing Playwright scripts passed again at 320 and 1,100 CSS pixels (Chromium 158.0.8127.0, Playwright 1.62.1): RM-03 dashboard and task views, [RM-04 form](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/5), [RM-05 conflict, draft and window recovery](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/6), [RM-06 validation timing](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/7) and [RM-07 preferences](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/8). The test scripts and corresponding HTML matched their GitHub snapshots. RM-02 uses its existing technical record. RM-08 uses its documented paper cases. Native usability, participant feedback and independent review remain open.
 
 For a new observation, record the pattern ID, date, product revision, task, platform/input method, evidence type and limitations. Add the source to the pattern and note the disposition and revision in both languages. If evidence conflicts, retain both contexts and say what decision changed. For RM-10, review the candidate scope, remaining verification and governance with the owner before any change in status.
 

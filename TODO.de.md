@@ -1,8 +1,10 @@
-# SASD Screen Design Philosophy – TODO und Forschungsbacklog
+# SASD Human Interface Standard (SHIS) – TODO und Forschungsbacklog
 
 **Stand:** 2026-12-16 · **Status:** offen, iterativ zu bearbeiten
 
 Begleitdokument zur [Philosophical Foundation 0.1](PHILOSOPHY.de.md).
+
+**Übergangshinweis (26.12.2026):** Alle 74 Originalaufgaben, ihr Wortlaut, ihre Kennungen (einschließlich SDP-Präfix) und Offenstände bleiben erhalten. Die Standardarbeit wird separat im [Roadmap-Übergang](ROADMAP.de.md#shis-übergang--26122026) und [Rahmen](STANDARD.de.md) verfolgt; keine Originalaufgabe wird geschlossen oder neu zugeordnet.
 
 Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist keine verbindliche Roadmap und kein Auftrag, alle Funktionen zu implementieren. Prioritäten sind Vorschläge. Jeder Arbeitsstrang kann in einem eigenen Projektchat vertieft werden; noch nicht besprochene Entscheidungen bleiben offen. Aufgaben werden erst nach einem nachvollziehbaren Ergebnis als erledigt markiert.
 

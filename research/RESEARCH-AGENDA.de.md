@@ -1,5 +1,8 @@
 # Forschungsagenda und Wissensverwaltung
 
+
+**SHIS-Übergang 26.12.2026:** Die nachfolgenden Forschungsstränge bleiben vollständig bestehen. Die geplante Erweiterung auf andere Interaktionsformen wird im [Standardrahmen](../STANDARD.de.md) als Profil- und Evidenzaufgabe abgegrenzt; keine bestehende visuelle Evidenz gilt dadurch als Nachweis für CLI, TUI, Sprache, Touch oder KI-Interaktion.
+
 Stand 0.1 · Begleitforschung, nicht Voraussetzung für den produktiven Einsatz der Foundation.
 
 ## Wissenschaftliche Arbeitsweise

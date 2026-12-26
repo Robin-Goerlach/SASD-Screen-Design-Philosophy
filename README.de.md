@@ -1,15 +1,17 @@
-# SASD Screen Design Philosophy
+# SASD Human Interface Standard (SHIS)
 
 [English](README.md)
 
 **Version 0.1 – Philosophical Foundation** · 16. Dezember 2026 · Arbeitsfassung  
 **Repository-Initialisierung und zweisprachige Fassung:** 18. Dezember 2026
 
+**SHIS-Übergang (26.12.2026):** bisher SASD Screen Design Philosophy (SDP). Die Foundation 0.1 bleibt unverändert als philosophischer Kern erhalten. Der [Standardrahmen](STANDARD.de.md), die [Anforderungskandidaten](standard/REQUIREMENTS.de.md) und die [Übergangsentscheidung](decisions/SHIS-TRANSITION-2026-12-26.de.md) beschreiben die neue Projektidentität und den Weg zur prüfbaren Normativität. Keine verbindliche Übernahme, kein Release 1.0.
+
 > **Wir wollen die Komplexität beherrschbar machen, nicht die Leistungsfähigkeit reduzieren.**
 
-Die visuelle Mensch-Maschine-Schnittstelle ist unser Forschungs- und Gestaltungsgegenstand. Wir wollen leistungsfähige Software für Menschen schnell erlernbar, sicher beherrschbar und langfristig effizient nutzbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
+Visuelle Mensch-Maschine-Schnittstellen (Desktop und Web) bilden den bisherigen Forschungs- und Gestaltungsschwerpunkt. SHIS erweitert die Zielrichtung auf Mensch-Computer-Interaktion einschließlich CLI, TUI, Touch, Sprache und KI-Interaktionen; nichtvisuelle Profile sind noch nicht ausgearbeitet oder validiert. Wir wollen leistungsfähige Software für Menschen schnell erlernbar, sicher beherrschbar und langfristig effizient nutzbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
 
-Die Philosophie ist eigenständig und entwickelt sich iterativ weiter; sie ist kein verbindlicher Standard. Gezielte Verbesserungen in Entwicklungszyklen sind erwünscht. Generelle Umbaupflichten und unnötige Forschungsinfrastruktur werden vermieden. Wissenschaftliche Literatur, etablierte Normen, praktische Beobachtungen und kleine reproduzierbare Experimente ergänzen einander.
+SHIS ist ein eigenständiges, iterativ entwickeltes Standardprojekt. Die philosophische Grundlage bleibt informativ; der Name begründet keine verbindliche Anforderung. Erst ausdrücklich freigegebene, versionierte Anforderungen mit Geltungsbereich, Nachweisen und Übergangsregeln werden normativ. Gezielte Verbesserungen in Entwicklungszyklen sind erwünscht. Generelle Umbaupflichten und unnötige Forschungsinfrastruktur werden vermieden. Wissenschaftliche Literatur, etablierte Normen, praktische Beobachtungen und kleine reproduzierbare Experimente ergänzen einander.
 
 Eine forschungsgeleitete Philosophie für leistungsfähige, benutzbare und ergonomisch gestaltete Softwareoberflächen mit besonderem Blick auf Mensch-Computer-Interaktion, Barrierefreiheit, adaptive Oberflächen und kontinuierliche empirische Überprüfung.
 
@@ -40,12 +42,17 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Abschlusskandidat zweite Phase:** [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md) mit [15-Punkte-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) für Entwicklung, Merge und Release. 23/23 Prüfscripte bestanden; RM-12-Lücke bei ungewissem Ausgang korrigiert. Technisch/dokumentarisch geprüft und durch PR #19 in main integriert. [Merge- und Branchprüfung](decisions/RM-18-MERGE-REVIEW.de.md); reale Produkt-/Hilfsmittelnachweise, Pflegeverantwortung und Freigabe offen.
 
+**Aktualitätshinweis zum Transfer:** [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) enthält einen separaten, noch offenen PIMS-Transferentwurf einschließlich kritischer Zweitprüfung. Die vorstehenden datierten Meilensteinstände bleiben historische Angaben; dieser PR ist nicht durch die Namensumstellung freigegeben.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
 
 | Thema | English | Deutsch |
 |---|---|---|
+| Standardrahmen | [Framework](STANDARD.md) | [Rahmen](STANDARD.de.md) |
+| Anforderungskandidaten | [Requirements](standard/REQUIREMENTS.md) | [Anforderungen](standard/REQUIREMENTS.de.md) |
+| SHIS-Übergang | [Decision](decisions/SHIS-TRANSITION-2026-12-26.md) | [Entscheidung](decisions/SHIS-TRANSITION-2026-12-26.de.md) |
 | Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Entwicklungsplanung | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
 | Reifeprüfung RM-10 | [Readiness review](decisions/RM-10-READINESS.md) | [Reifeprüfung](decisions/RM-10-READINESS.de.md) |

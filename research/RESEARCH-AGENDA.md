@@ -1,5 +1,8 @@
 # Research agenda and knowledge management
 
+
+**SHIS transition 2026-12-26:** All research workstreams below remain intact. Intended expansion to other interaction modalities is bounded in the [standard framework](../STANDARD.md) as a profile and evidence task; existing visual evidence does not thereby establish CLI, TUI, speech, touch or AI interaction outcomes.
+
 Version 0.1 · accompanying research, not a prerequisite for productive use of the Foundation.
 
 ## Scientific working method

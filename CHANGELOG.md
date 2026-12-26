@@ -131,3 +131,9 @@
 ## Unreleased — RM-09
 
 - Added the [candidate pattern catalog](guidelines/DESIGN-PATTERNS.md) and [product transfer review](guidelines/PRODUCT-TRANSFER.md). Reran eight browser scripts, verified the Development Standard desktop proposal and recorded its outstanding integration.
+
+
+## Candidate — SHIS transition (2026-12-26)
+
+- [D-33 / transition](decisions/SHIS-TRANSITION-2026-12-26.md): same repository identity, historical SDP name and Foundation 0.1 preserved; added SHIS project identity, [framework](STANDARD.md), [candidate requirements](standard/REQUIREMENTS.md) and bounded transition planning.
+- Retained all 74 original tasks and RM assignments; no new mandatory gate, product change or release. Historical links, findings and checks remain traceable; PR #20 stays separate.

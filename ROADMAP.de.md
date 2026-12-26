@@ -1,17 +1,17 @@
-# SASD Screen Design Philosophy — Roadmap
+# SASD Human Interface Standard (SHIS) — Roadmap
 
 [English](ROADMAP.md)
 
 **Planungsfassung:** 0.1 · 2026-12-18  
 **Foundation:** 0.1 — Philosophical Foundation (Arbeitsfassung)  
 **Status:** Vorschlag zur Prüfung; keine Releasefreigabe, Implementierungspflicht, feste Frist oder normative Produktanforderung  
-**Ausgangsstand:** [main, 3ce8db7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/3ce8db7ee9e3708a004e35afddead0fe7522c958)
+**Ausgangsstand:** [main, 3ce8db7](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/3ce8db7ee9e3708a004e35afddead0fe7522c958)
 
 > **Wir wollen die Komplexität beherrschbar machen, nicht die Leistungsfähigkeit reduzieren.**
 
 ## 1. Zweck und langfristiges Ziel
 
-Die SASD Screen Design Philosophy (SDP) ist ein eigenständiger, sich weiterentwickelnder Ansatz zur Gestaltung der visuellen Mensch-Maschine-Schnittstelle. Ihr Ziel ist, leistungsfähige Software für Menschen mit unterschiedlichen Fähigkeiten, Erfahrungen, Aufgaben, Arbeitsbedingungen und situativen Bedürfnissen schnell erlernbar, sicher beherrschbar und langfristig gut nutzbar zu machen. Die Software soll dem Denken und der Arbeitsweise des Benutzers folgen, statt ihm die Architektur der Anwendung als Arbeitsweise aufzuzwingen.
+SHIS entwickelt den eigenständigen Ansatz der SASD Screen Design Philosophy (SDP) zur visuellen Mensch-Maschine-Schnittstelle zu einem Standardprojekt für Mensch-Computer-Interaktion weiter. Die dokumentierte bisherige Abgrenzung bleibt erhalten; zusätzliche Profile sind Vorschläge. Ihr Ziel ist, leistungsfähige Software für Menschen mit unterschiedlichen Fähigkeiten, Erfahrungen, Aufgaben, Arbeitsbedingungen und situativen Bedürfnissen schnell erlernbar, sicher beherrschbar und langfristig gut nutzbar zu machen. Die Software soll dem Denken und der Arbeitsweise des Benutzers folgen, statt ihm die Architektur der Anwendung als Arbeitsweise aufzuzwingen.
 
 Die Roadmap überführt die vorhandene [Foundation](PHILOSOPHY.de.md), die [Entscheidungen](decisions/FOUNDATION-DECISIONS.de.md), [Guidelines](guidelines/SCREEN-DESIGN.de.md), die [Forschungsagenda](research/RESEARCH-AGENDA.de.md) und die [TODO-Liste](TODO.de.md) in eine praktikable Entwicklungsrichtung. Sie ersetzt diese Dokumente nicht. Sie macht Abhängigkeiten, konkrete Ergebnisse, Kriterien für deren Bewertung und Gründe für die Zurückstellung von Themen sichtbar. Sie ist bewusst weder ein Katalog obligatorischer Bedienelemente noch ein Plan zur Umsetzung jeder Idee.
 
@@ -25,7 +25,7 @@ Die übergeordneten Fragen bleiben:
 - Wird die Änderung angenommen, ist sie zugänglich, vorhersehbar und gegebenenfalls reversibel?
 - Welche Evidenz stützt eine Änderung, und welche Evidenz würde uns veranlassen, sie zurückzunehmen?
 
-Corporate Identity, Corporate Design und visuelle Modetrends sind nicht der Kern der SDP. Klickzahlen und Mauswege sind nützliche ergänzende Beobachtungen, keine isolierten Optimierungsziele. Dashboards sind erwünscht, wenn sie einen hilfreichen Einstieg und Überblick bieten. PIMS und andere SASD-Anwendungen bleiben hier Beispiele, keine Implementierungsaufträge.
+Corporate Identity, Corporate Design und visuelle Modetrends sind nicht der Kern von SHIS. Klickzahlen und Mauswege sind nützliche ergänzende Beobachtungen, keine isolierten Optimierungsziele. Dashboards sind erwünscht, wenn sie einen hilfreichen Einstieg und Überblick bieten. PIMS und andere SASD-Anwendungen bleiben hier Beispiele, keine Implementierungsaufträge.
 
 ## 2. Aktueller Ausgangsstand und laufende getrennte Arbeiten
 
@@ -35,7 +35,7 @@ Corporate Identity, Corporate Design und visuelle Modetrends sind nicht der Kern
 | Repository | Eigenständiges öffentliches Repository mit zweisprachiger Dokumentation, verifizierter Übernahme und bestehender MIT-Lizenz | Englische .md- und vollständige deutsche .de.md-Dateien gemeinsam pflegen |
 | Backlog | 74 ursprüngliche offene Aufgaben: SDP 29, URT 16, VIS 9, AUI 10, RES 10 | IDs und genaue Aufgabenbeschreibung bleiben in TODO maßgeblich; keine Aufgabe durch Planung abschließen |
 | Forschung | 22 ursprüngliche Quellen-IDs, neun Querschnittshypothesen, Forschungsbriefe und Vorlagen | Erste Rechercheansätze, keine systematische Literaturauswertung oder empirische Validierung |
-| Arbeiten an 0.2 | [Navigation und Expander-Protokoll](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/1) in [0a666a7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d) gemergt. Die [Roadmap](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/2) ging unmittelbar voraus | Lokaler Mustereditor und [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) liegen vor. Manueller Browserdurchgang und Ergebnisse mit Teilnehmenden stehen aus |
+| Arbeiten an 0.2 | [Navigation und Expander-Protokoll](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/1) in [0a666a7](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d) gemergt. Die [Roadmap](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/2) ging unmittelbar voraus | Lokaler Mustereditor und [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) liegen vor. Manueller Browserdurchgang und Ergebnisse mit Teilnehmenden stehen aus |
 | Development Standard | [PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) offen und ungemergt, kanonische zweisprachige Foundation auf dessen Feature-Branch verlinkt | Nur informativer Hinweis. [Quality Gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) fehlgeschlagen; [TaskHost-Referenzbaseline](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) bestanden im geprüften Stand. In diesem Projekt beheben und verifizieren; Generator-Integration nicht nachgewiesen |
 | Forschungsethik | Vorläufige Selbstverpflichtung; keine unabhängige externe Kontrolle | Jeden Versuch vor Beginn prüfen; keine externe Freigabe oder rechtliche Konformität behaupten |
 
@@ -78,7 +78,7 @@ Die folgenden Bezeichnungen sind ein Vorschlag zur Konkretisierung der früheren
 | RM-09 | 0.9 — Konsolidierung und Produkttransfer | Wiederverwendbare Patterns, projektübergreifende Evidenz und Integrationsvorschläge | Nach ausreichenden ausgewählten Ergebnissen |
 | RM-10 | 1.0 — Entscheidung über reife Philosophie | Geprüfte, kohärente Grundlage mit bekannten Grenzen und Pflegeprozess | Reifeentscheidung, keine Frist oder Zertifizierung |
 
-Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine synchronisierten Software-Releases. Eine nutzbare SDP 1.0 darf nicht von kamerabasierter Messung oder erfolgreichem selbstlernendem Verhalten abhängen. Der vorgeschlagene Meilenstein 0.8 kann sich auf dokumentierte Forschungsergebnisse oder bewusst zurückgestellte Funktionen beschränken.
+Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine synchronisierten Software-Releases. Eine nutzbare SHIS 1.0 darf nicht von kamerabasierter Messung oder erfolgreichem selbstlernendem Verhalten abhängen. Der vorgeschlagene Meilenstein 0.8 kann sich auf dokumentierte Forschungsergebnisse oder bewusst zurückgestellte Funktionen beschränken.
 
 ## 4. Hauptmeilensteine im Detail
 
@@ -204,7 +204,7 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Ergebnisse:** bedingte Anpassungsmuster und Evidenz, statische Fallback-Spezifikation und Zusammenfassungen unabhängiger Forschungsstränge; Prototyp nur nach ausdrücklicher Freigabe und erforderlichen Prüfungen.
 
-**Prüfkriterium:** messbarer Nutzen über Neuigkeitsreiz hinaus, keine unvertretbare Störung oder Datenschutzgefahr, stabile Bedienelemente und Nutzerkontrolle erhalten. Wenn Nutzen oder Machbarkeit unzureichend, Negativergebnis dokumentieren oder Umsetzung zurückstellen; übrige SDP bleibt nutzbar.
+**Prüfkriterium:** messbarer Nutzen über Neuigkeitsreiz hinaus, keine unvertretbare Störung oder Datenschutzgefahr, stabile Bedienelemente und Nutzerkontrolle erhalten. Wenn Nutzen oder Machbarkeit unzureichend, Negativergebnis dokumentieren oder Umsetzung zurückstellen; übrige SHIS bleibt nutzbar.
 
 **Entwurfs- und Evidenzprüfung abgeschlossen.** Die [RM-08-Prüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) beschreibt den statischen Rückfall und den manuellen Vorrang, trennt Signalarten und Forschung und spielt zehn fiktive Fälle durch. Die feste Ansicht bleibt der Ausgangspunkt. Ein erklärbarer, widerrufbarer Vorschlag an fester Stelle bleibt Vergleichskandidat. Umsetzung und Tests mit Teilnehmenden sind zurückgestellt. H-C07 bleibt offen.
 
@@ -236,7 +236,7 @@ Ein Kandidat für 1.0 ist diskussionsreif, wenn:
 - Produkttransfer- und Pflegeverantwortlichkeiten geklärt sind; die Dokumentation sich weiterentwickeln kann, ohne stabile IDs zu brechen oder stillschweigend Verpflichtungen einzuführen.
 - Der verfügbare Grad an Prüfung und Kontrolle transparent ist und Risiken nicht als gelöst kaschiert werden.
 
-Anschließend ausdrücklich entscheiden, ob SDP informative Philosophie bleibt, eigenständiger Standard wird oder ein Profil des Development Standard informiert. Geltungsbereich, Reifekriterien, Ausnahmen, Review- und Übergangsregeln vor jeder verbindlichen Anforderung festlegen. Ausdrückliche Freigabe des Projektinhabers einholen; 1.0 bedeutet an sich weder Zertifizierung, vollständige ISO-Konformität, universelle Gültigkeit, Abschluss aller 74 Aufgaben noch externe Ethikfreigabe.
+Die Namens- und Richtungsentscheidung D-33 legt SHIS als eigenständiges Standardprojekt mit informativer Foundation fest. Weiterhin ausdrücklich entscheiden, ob und welche Anforderungskandidaten verbindlich werden oder ein Development-Standard-Profil informieren. Geltungsbereich, Reifekriterien, Ausnahmen, Review- und Übergangsregeln vor jeder verbindlichen Anforderung festlegen. Ausdrückliche Freigabe des Projektinhabers einholen; 1.0 bedeutet an sich weder Zertifizierung, vollständige ISO-Konformität, universelle Gültigkeit, Abschluss aller 74 Aufgaben noch externe Ethikfreigabe.
 
 **Prüfstand 26.12.2026 (vor Merge):** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.de.md) sind dokumentarisch bearbeitet. Der integrierte Prüfkandidat bewahrt die offenen Vorgänger-PRs #5–#10; keine Annahme auf main oder Releasefreigabe wird dadurch behauptet. Geltungsbereich, Evidenz, Barrierefreiheit, Pflege und normative Abgrenzung sind bewertet. Der Inhaberentscheid und ausstehende Praxis-/Techniknachweise verhindern derzeit den vollständigen Abschluss von RM-10.
 
@@ -460,3 +460,19 @@ Auf den Auftrag zur Weiterentwicklung hin ist [RM-11 — Praxisnaher Design-Revi
 [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md): RM-18.01 Abstammung/Umfang und Originalaufgaben, RM-18.02 Vertragsvergleich und Korrektur, RM-18.03 [praktische Transferprüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md), RM-18.04 Regression und Audit, RM-18.05 Reife/nächster Schritt. Technisch/dokumentarisch bearbeitet: 23/23 Prüfscripte, darunter zehn neue Vertrags- und sechs Strukturprüfungen; RM-12-Sicherung ungeklärter Ziele korrigiert und zwei zusätzliche Browserdurchgänge bestanden. Prüfbarer kumulativer Kandidat, kein abgenommenes Release. Foundation 0.1, alle ursprünglichen 74 offenen Aufgaben und RM-10-Gates unverändert. Inhaberprüfung/Integration und tatsächlicher PIMS-/nativer Hilfsmitteldurchgang folgen; kein RM-19 definiert.
 
 **Integrationsnachtrag 26.12.2026:** PR #19 mit vollständiger Abstammung gemergt. [Merge-Prüfung](decisions/RM-18-MERGE-REVIEW.de.md) dokumentiert Nachweise und löschbare Branches. Nächste einzelne Aufgabe: begrenzter tatsächlicher PIMS-Desktop-/Tastatur-/Hilfsmitteldurchgang. Produkt-/Release-Gates offen.
+
+
+## SHIS-Übergang — 26.12.2026
+
+Der Projektinhaber hat den Namen SASD Human Interface Standard gewählt und dasselbe Repository umbenannt. [D-33](decisions/SHIS-TRANSITION-2026-12-26.de.md) ergänzt D-32 nur hinsichtlich Name und Entwicklungsrichtung; keine Abnahme von 1.0, kein normativer Statuswechsel. Alle älteren RM- und Backlog-Zuordnungen bleiben erhalten. Die früheren datierten Aussagen sind Momentaufnahmen.
+
+Separater Arbeitsstrang, kein RM-19 und keine neue Zuordnung der 74 Originalaufgaben:
+
+| Schritt | Ergebnis / Abnahmekriterium | Status |
+|---|---|---|
+| SHIS-T01 | Identität, [Standardrahmen](STANDARD.de.md), Verweisinventar und Historie zweisprachig erhalten; Revisions- und Diff-Prüfung | Dokumentationskandidat |
+| SHIS-T02 | [Anforderungskandidaten](standard/REQUIREMENTS.de.md) auf Anwendbarkeit, Prüfbarkeit, Widersprüche, Aufwand und Evidenz prüfen; keine verbindlichen Regeln vor Inhaberentscheidung | Entwurf |
+| SHIS-T03 | Ergebnisse der noch offenen [PIMS-Transferprüfung #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) sichten; minimalen realen Produkt-/Tastatur-/Hilfsmittelnachweis und Rückfallprüfung getrennt planen; G10-04 offen | Offen |
+| SHIS-T04 | Profile nach Bedarf (Desktop/Web zuerst, CLI/TUI als nächste Transferkandidaten; Touch, Sprache, KI separat), Zuständigkeiten, Ausnahme- und Übergangsregeln; ausdrückliche Freigabe und erst dann Integration in Development Standard/Quality Gates | Offen |
+
+T03 benötigt keine Produktänderung allein durch diese Umstellung. T04 setzt kein positives Ergebnis jeder Forschung voraus; die Freigabegrenzen und negativen Befunde bleiben sichtbar. Kein automatischer Zeitplan.
