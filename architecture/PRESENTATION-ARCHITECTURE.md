@@ -43,6 +43,8 @@ Further checks: release resources and event subscriptions on close, apply keyboa
 
 P1 simple tool; P2 main window with views and dialogs; P3 multiple workspaces/tabs; P4 multi-window and workspace management; P5 configurable extensible work environment. This model aids discussion, not maturity or quality ranking. A calculator does not need a generic workspace platform. Complex research or engineering tools may benefit from independent contexts.
 
+[Draft continuity across views](WORK-CONTINUITY.md) specifies ownership of return context, drafts and revision conflicts.
+
 ## 5. Open research questions
 
 How late can the host decision (embedded view, tab, window) be made? What interaction costs arise in multi-window use? What technical effort is justified? What information must remain stable in each window? Which patterns transfer across platforms, which do not? How do presentation modes, configuration and adaptability affect testability? How can architectural changes align with existing product cycles?

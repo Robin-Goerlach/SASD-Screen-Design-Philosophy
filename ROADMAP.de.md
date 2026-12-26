@@ -139,6 +139,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Tastaturkürzel, Fokusreihenfolge, alternative Bedienwege und auffindbare Befehle sinnvoll unterstützen. Keine automatische Umbelegung etablierter Kürzel.
 - Barrierefreiheit und individuelle Bedürfnisse als Querschnitt: visuelle, motorische und kognitive Anforderungen, Kontrast, lesbare Schrift, Zielgrößen, OS-Einstellungen und assistive Technik, Tastatur sowie nichtfarbliche Signale. Keine Diagnose voraussetzen und Rot-Grün-Schwäche nicht als einzigen Fall betrachten.
 
+**Arbeitsstand:** [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung ausgearbeitet. Zugängliche Hilfe und die ausdrückliche Übernahme eines Vorschlagswerts sind im selben Formular geprüft. Schaltfläche und Kürzel zum Speichern verwenden denselben geprüften Ablauf. Vergleichsbefunde und Prüfungen mit assistiver Technik stehen aus.
+
 **Ergebnisse:** Guideline für unterstützende Eingaben, Beispiele für Rückmeldungs-/Validierungszustände, Review alternativer Bedienwege, Beispielaufgaben und begrenzter Vergleich eines Interaktionsdetails.
 
 **Prüfkriterium:** keine vermeidbaren kritischen Fehler oder Zugangsbarrieren im untersuchten Kontext; Abschluss und Fehlerbehebung geprüft; Belastung, Vertrauen und Präferenz nicht aus Geschwindigkeit abgeleitet. H-C06-Ergebnisse und verbleibende Barrierefreiheitsgrenzen festhalten. Barrierefreiheit ist ab 0.2 Arbeitsbedingung, kein bis zu diesem Meilenstein aufgeschobenes Feature.
@@ -152,6 +154,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Explizite Kontexte, Konfliktbehandlung versionierter Daten, Entwurfs- und Dirty-State-Verwaltung, Schutz ungespeicherter Änderungen, Aktualisierungsregeln, Sitzungswiederherstellung und Recovery planen. Entwürfe nicht unbemerkt überschreiben oder veraltete Arbeit blind wiederherstellen.
 - Nutzen des vorhandenen Proportionalitätsmodells P1–P5 prüfen: einfaches Werkzeug bis konfigurierbarer Workspace, keine Qualitätsrangfolge oder Pflicht zum Bau eines universellen Fenstermanagers.
 - Fehlerpfade und Regressionen untersuchen: falscher aktiver Kontext, gleichzeitige Bearbeitung, geschlossene oder ungültige Fensterpositionen, verschiedene Monitore, veraltete Präferenzen, Neustart, Layout-/Versionswechsel und Fallback.
+
+**Arbeitsstand:** [Entwurfserhalt beim Ansichtswechsel](architecture/WORK-CONTINUITY.de.md) mit Zustandsgrenzen und vier Prüffällen ausgearbeitet. Revisionskonflikte wurden im Browserprototyp geprüft. Entwurfswiederherstellung nach Browserneustart wurde ebenfalls geprüft. Fensterwiederherstellung nach Monitor- oder Layoutwechsel ist simuliert und browsergetestet. Nativer Fensterlebenszyklus und Produkttransfer sind offen.
 
 **Ergebnisse:** Architekturentscheidungshilfe, bei Nutzen UML-/Modulverantwortungsskizzen, Risiko- und Testmatrix, Beispiel-Use-Cases ohne werkzeugspezifische Vorgaben. Endgültige Architekturentscheidungen bei separater Freigabe im betreffenden Produkt treffen.
 
@@ -168,6 +172,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Prüfen, ob Forschungsmethoden selbst Belastung erzeugen oder Verhalten beeinflussen. Unnötige Stressversuche vermeiden; wo möglich kontrollierte synthetische Aufgaben verwenden. Unabhängige Rückmeldung insbesondere bei erhöhten Risiken erwägen.
 - Kleinen wiederholbaren Review und Evidenzmatrix pro ausgewählter Guideline entwickeln. Empfehlung kann vorläufig bleiben, auf Kontext beschränkt, überarbeitet oder verworfen werden. Keine universelle Wirksamkeit aus individuellem Selbsttest oder kleiner explorativer Stichprobe ableiten.
 
+**Arbeitsstand:** [Evidenzregister und VAL-01](research/VALIDATION-EVIDENCE.de.md) verbinden vorhandene Prüfungen mit offenen Hypothesen. Zwei Quellen zur Formularvalidierung mit jeweiligem Zugriffsstand ergänzt. Beide Varianten wurden im Browser durchgespielt. Befunde mit Teilnehmenden stehen aus.
+
 **Ergebnisse:** strukturierte Quellen- und Erkenntniseinträge, Protokolle und anonymisierte/nicht personenbezogene Ergebnisse, Hypothesenstatusübersicht, dokumentierte Grenzen und aktualisierte Empfehlungen. Zunächst kein eigenes Softwaresystem erforderlich.
 
 **Prüfkriterium:** Prüfer können Aussagen auf Quellen oder Experimente zurückführen, Grenzen und Begründung nachvollziehen und widersprechende Befunde erkennen. Ethik und Barrierefreiheit sind integriert; Forschungsleitplanken nicht bis 0.6 aufschieben.
@@ -180,6 +186,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 - Konfigurierbare Präferenzen von kontextabhängigen Regeln und gelernten Vorschlägen unterscheiden. **Stable Core – Adaptive Workspace** als Hypothese verwenden: stabile Navigation, Orientierungspunkte, grundlegende Position/Bedeutung von Befehlen und sicherheitskritische Funktionen; ausgewählte Detailbereiche oder Ansichten können variieren.
 - Konfigurationskosten, Auffindbarkeit, Erklärbarkeit, Vorschau/Reset, manuelle Übersteuerung und sicheren Fallback betrachten. Versionsmigration und Wiederherstellung vertrauter Anordnung/zugänglicher Standardansicht berücksichtigen.
 - Konventionelles festes Layout, nutzergesteuerten Schnellzugriff und individuell konfigurierte Ansichten vor automatischen Positionsänderungen vergleichen. Mit H-C09 Nutzen gegen Einrichtungsaufwand prüfen.
+
+**Technisches Arbeitspaket abgeschlossen.** Das [RM-07-Ergebnis](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) dokumentiert das Konfigurationsmodell und vergleicht festen Standard, kompakte Ansicht und angehefteten Befehl. Die Chromium-Prüfungen decken Wiederherstellung, Migration, Speicherfehler, schmale Fenster mit vergrößerter Schrift und erzwungenen Systemfarben sowie die Semantik im Barrierefreiheitsbaum ab. Der angeheftete Befehl erfordert von der Notiz aus zwei zusätzliche Tab-Schritte. Der Standardbefehl bleibt der Ausgangspunkt, das Anheften eine Vergleichsvariante. Manueller Pilotversuch, Screenreader-Nutzung, individuelle Zugänglichkeit und Akzeptanz gemäß H-C09 bleiben offen.
 
 **Ergebnisse:** Konfigurationsmodell und Interaktionsempfehlungen, Testfälle zu Wiederherstellung/Kompatibilität, ein begrenzter Vergleich oder Entscheidung gegen unnötige Konfiguration. Keine Pflicht-Workspace-Plattform.
 
@@ -198,6 +206,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Prüfkriterium:** messbarer Nutzen über Neuigkeitsreiz hinaus, keine unvertretbare Störung oder Datenschutzgefahr, stabile Bedienelemente und Nutzerkontrolle erhalten. Wenn Nutzen oder Machbarkeit unzureichend, Negativergebnis dokumentieren oder Umsetzung zurückstellen; übrige SDP bleibt nutzbar.
 
+**Entwurfs- und Evidenzprüfung abgeschlossen.** Die [RM-08-Prüfung](guidelines/ADAPTIVE-WORKSPACES.de.md) beschreibt den statischen Rückfall und den manuellen Vorrang, trennt Signalarten und Forschung und spielt zehn fiktive Fälle durch. Die feste Ansicht bleibt der Ausgangspunkt. Ein erklärbarer, widerrufbarer Vorschlag an fester Stelle bleibt Vergleichskandidat. Umsetzung und Tests mit Teilnehmenden sind zurückgestellt. H-C07 bleibt offen.
+
 ### RM-09 — Konsolidierung, Design Patterns und Produkttransfer (0.9)
 
 **Zweck:** reife Teile vorangegangener Arbeit konsolidieren, ohne die Philosophie zu einem übergroßen Toolkit zu machen oder alle bestehenden Produkte zu belasten.
@@ -212,6 +222,8 @@ Die Forschungsstränge URT, VIS und AUI haben eigene Entscheidungsetappen, keine
 
 **Prüfkriterium:** praktische Rückmeldungen und Grenzen fließen in Patterns ein; widersprechende Evidenz und Änderungen bleiben nachvollziehbar; Architektur- und Forschungsvorschläge bleiben angemessen.
 
+**Konsolidierung zur Prüfung abgeschlossen.** Der [RM-09-Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) enthält fünf Kandidaten mit Evidenz und Grenzen. Die [Transferprüfung](guidelines/PRODUCT-TRANSFER.de.md) berücksichtigt kleine Werkzeuge und komplexe Arbeitsbereiche, priorisiert Produktprüfungen, verifiziert den informativen Desktop-Vorschlag und hält Zuständigkeiten sowie künftige Routing-Prüfungen fest. Acht Browser-Prüfskripte wurden erneut ausgeführt. Produktänderungen, Evidenz mit Teilnehmenden und die automatische Prompt-Auswahl bleiben offen.
+
 ### RM-10 — Entscheidung über reife Philosophie (1.0)
 
 **Zweck:** entscheiden, ob eine stabile 1.0-Fassung gerechtfertigt ist und wie sie sich zu anderen SASD-Standards verhält.
@@ -225,6 +237,8 @@ Ein Kandidat für 1.0 ist diskussionsreif, wenn:
 - Der verfügbare Grad an Prüfung und Kontrolle transparent ist und Risiken nicht als gelöst kaschiert werden.
 
 Anschließend ausdrücklich entscheiden, ob SDP informative Philosophie bleibt, eigenständiger Standard wird oder ein Profil des Development Standard informiert. Geltungsbereich, Reifekriterien, Ausnahmen, Review- und Übergangsregeln vor jeder verbindlichen Anforderung festlegen. Ausdrückliche Freigabe des Projektinhabers einholen; 1.0 bedeutet an sich weder Zertifizierung, vollständige ISO-Konformität, universelle Gültigkeit, Abschluss aller 74 Aufgaben noch externe Ethikfreigabe.
+
+**Prüfstand 26.12.2026:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.de.md) sind dokumentarisch bearbeitet. Der integrierte Prüfkandidat bewahrt die offenen Vorgänger-PRs #5–#10; keine Annahme auf main oder Releasefreigabe wird dadurch behauptet. Geltungsbereich, Evidenz, Barrierefreiheit, Pflege und normative Abgrenzung sind bewertet. Der Inhaberentscheid und ausstehende Praxis-/Techniknachweise verhindern derzeit den vollständigen Abschluss von RM-10.
 
 ## 5. Eigenständige Forschungsstränge und Entscheidungsetappen
 
@@ -406,3 +420,7 @@ Die [Foundation](PHILOSOPHY.de.md) mit SDP-P01–SDP-P13, die ursprünglichen En
 5. Ergebnisse in Guidelines, Review, Backlog und Entscheidungsübersicht zurückführen. Entscheiden, ob eine nützliche 0.2-Arbeitsfassung mit sichtbar ausstehender Evidenz bereitsteht, sonst eine weitere kleine Schleife durchführen.
 
 **Planungsbegründung:** Philosophie früh nutzbar machen, dabei alle zukünftigen Fragen bewahren und Forschungsambition von Implementierungsfreigabe trennen. Der 0.2-Vergleich bleibt als erste begrenzte Aktivität vorgeschlagen, weil er die zentrale Frage der Komplexitätsverlagerung unmittelbar und ohne Abhängigkeit von spezieller Hardware untersucht. Meilensteine, Reihenfolge und Bewertungsansatz sind Vorschläge, keine validierten oder verbindlichen Entscheidungen. An beobachtete Ergebnisse anpassen, statt die Arbeit zur Erfüllung dieses Dokuments zu zwingen.
+
+## 10. Aktualisierte Übergabe nach der RM-10-Reifeprüfung
+
+Die obige Übergabe zu RM-02 bleibt als historische Planung und konkrete offene Prüfung erhalten. Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) enthält den aktualisierten integrierten Arbeitsstand, Freigabekriterien und Folgearbeiten. Nächste Einzelaufgabe: Gesamtkandidaten prüfen und dann den Browser-Regressionslauf sowie manuellen RM-02-Fall nachholen. Alle 74 Originalaufgaben bleiben offen; keine neue verbindliche Vorgabe. RM-11–RM-18 sind mögliche zweite Phase erst nach entsprechender Entscheidung; sie sind hier noch keine freigegebenen Meilensteine.

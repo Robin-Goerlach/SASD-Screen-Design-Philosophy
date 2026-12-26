@@ -117,6 +117,8 @@ The [task-specific view design aid](TASK-VIEWS.md) illustrates switching between
 
 A red border can help but also cause strain. A green border can reassure, but many green borders create new visual noise. Do not rely on color alone; include text, icons and accessible state descriptions. Avoid a wall of error messages on initial opening. Format validity does not imply domain correctness. Prefill (date, project, recently used value, templates), autocomplete and suggestions can save work; provenance and commitment must be clear, and consequential decisions must not be silently adopted.
 
+The [input validation aid](INPUT-VALIDATION.md) shows the workflow from neutral required-field labeling to a successful save.
+
 ## 8. Tooltips, keyboard and alternative paths
 
 Concise tooltips explain purpose, effects, prerequisites or consequences; they do not merely repeat labels. Example: “Archive project – removes it from the active overview; it remains recoverable.” A keyboard shortcut may also be shown. Important information remains accessible without a mouse/tooltip. Use consistent shortcuts, focus handling, menus, context menus, quick access and command search where beneficial. No surprising automatic reassignment. Not every command needs every path.
@@ -124,6 +126,8 @@ Concise tooltips explain purpose, effects, prerequisites or consequences; they d
 ## 9. Visual calm, accessibility and adaptation
 
 No corporate-design mandate. Legibility, contrast, hierarchy, sizes, appropriate density, focus indicators and alternative interaction paths support tasks. Consider small laptops, large monitors, touch, desktop and web separately. Motor, cognitive and visual needs may vary; do not limit consideration to red–green color vision deficiencies. Respect operating-system preferences and individual settings. Automatic color schemes and adaptive highlighting are optional, separate research topics; no unexpectedly moving buttons. See [Adaptive Interfaces](../subprojects/ADAPTIVE-INTERFACES.md).
+
+The [RM-07 density example](WORKSPACE-PREFERENCES.md) shows a reversible layout preference that preserves work context.
 
 ## 10. Product development and review
 

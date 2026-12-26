@@ -42,4 +42,4 @@ A local German-language HTML mock editor implements synthetic cases X and Y. Bot
 - **Revised:** Resuming from the pause returns focus to the last focused editor element. A separate fresh case checks error recovery with collapsed details. In the main sequence, reading the reference has already opened the section.
 - **Pending:** The execution environment did not permit opening the local file in a real browser. A manual walkthrough at matching window sizes, narrow layout, keyboard navigation and announcements with a real screen reader, and a stopwatch rehearsal remain open. No human timings, workload ratings or preferences were collected. DOM events and simulated times do not establish usability or transfer to native desktop toolkits.
 
-Tested file reference: `SASD-RM-02-Mustereditor.html`, SHA-256 `97dafc02799ea37b5eaf8c9512fa0d4f017e17fcb55de27440c6835a31c40df7`.
+Tested file reference: [SASD-RM-02-Mustereditor.html](../examples/rm-02/SASD-RM-02-Mustereditor.html), SHA-256 `97dafc02799ea37b5eaf8c9512fa0d4f017e17fcb55de27440c6835a31c40df7`.

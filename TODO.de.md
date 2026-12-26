@@ -71,6 +71,12 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 - [ ] **AUI-007** Benutzergesteuerte Anpassung, kontextabhängige Regeln, lernende Vorschläge und automatische Änderungen unterscheiden. Selbstlernende Verfahren als eigenständige Forschung behandeln.
 - [ ] **AUI-008** Vorschläge erklärbar, ablehnbar, widerrufbar und abschaltbar gestalten; seltene wichtige Funktionen niemals aufgrund ihrer Nutzungshäufigkeit automatisch entfernen. Datenschutz für lokale Nutzungsmodelle untersuchen.
 
+Technisches Arbeitspaket RM-07 abgeschlossen (AUI-001, AUI-004, AUI-010). Das [RM-07-Ergebnis](guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) dokumentiert Konfigurationen, Vergleich und Wiederherstellungsnachweise. Die Aufgaben bleiben für individuelle Zugänglichkeit, Produkttransfer und Akzeptanz offen.
+
+Entwurfs- und Evidenzprüfung zu RM-08 abgeschlossen. Siehe [statischen Rückfall, Evidenz und Vergleichsplan](guidelines/ADAPTIVE-WORKSPACES.de.md). Umsetzung, Prüfung mit Nutzenden sowie AUI-002, AUI-003, AUI-005, AUI-006, AUI-007, AUI-008 und AUI-009 bleiben offen.
+
+Konsolidierung zu RM-09 zur Prüfung abgeschlossen (SDP-041, SDP-043). Siehe [fünf Musterkandidaten](guidelines/DESIGN-PATTERNS.de.md) und [priorisierte Transferprüfung](guidelines/PRODUCT-TRANSFER.de.md). Produktprüfung und künftige Überarbeitung der Muster bleiben offen.
+
 ## 6. Weitere eigenständige Vertiefungen
 
 - [ ] **SDP-020** Unterstützende Eingabevalidierung: Zeitpunkt der Fehleranzeige, neutrale Pflichtfelder, positive Bestätigung, verständliche Korrekturhinweise; Farbe nicht als einziges Signal.
@@ -92,6 +98,8 @@ Dieses Dokument sichert die offenen Ideen aus der bisherigen Diskussion. Es ist 
 - [ ] **RES-005** Vorläufige Datenschutz- und Ethik-Checkliste für Experimente erstellen: Zweck, Einwilligung, Datenfluss, Speicherfristen, Löschung, Risiken, Abbruch, Dritte im Kamerabild, keine Mitarbeiterüberwachung. Vor einem Versuch mit Personen anwenden.
 - [ ] **RES-006** SASD Ethics Standard später einbinden. Bis dahin Selbstprüfung und Entscheidungsprotokoll; für risikoreiche Forschung nach Möglichkeit unabhängige Rückmeldung. Keine Behauptung unabhängiger Kontrolle oder rechtlicher Konformität.
 - [ ] **RES-007** Einheitliches Format für kleine A/B-Experimente, Aufgabenstellung, Erfolgskriterien, Messgrenzen, Akzeptanz und dokumentierte Negativergebnisse entwickeln. Einzeltests als explorativ kennzeichnen.
+
+Stand zu RM-06 (RES-001, RES-002, RES-007): [Evidenzregister und Versuchsentwurf VAL-01](research/VALIDATION-EVIDENCE.de.md) liegen vor. Die Varianten A und B sind technisch geprüft. Ergebnisse mit Teilnehmenden stehen aus.
 
 ## 8. Spätere organisatorische Entscheidungen
 
@@ -156,9 +164,21 @@ SDP-040: Repository und vollständige englische/deutsche Dokumentation etabliert
 
 Stand zu RM-03 (SDP-007, SDP-008, SDP-027): Die [Gestaltungshilfe](guidelines/DASHBOARD-SCOPE.de.md) und die Soll-Ergebnisse für den synthetischen Prüffall liegen vor. Für SDP-014 und SDP-031 beschreibt die [Gestaltungshilfe zu Aufgabenansichten](guidelines/TASK-VIEWS.de.md) Zustands-, Zugriffs- und Fokusprüfungen. Die fünf Fälle zu Aufgabenansichten bestanden im Browserprototyp. Die [sechs Schritte zu Dashboard und Filtern](guidelines/DASHBOARD-SCOPE.de.md#technischer-probelauf--2026-12-18) bestanden ebenfalls im Browserprototyp. Prüfungen der Gebrauchstauglichkeit und des Produkttransfers bleiben offen.
 
+## Stand zu RM-05
+
+SDP-026: [Entwurf und Rückkehrkontext](architecture/WORK-CONTINUITY.de.md) sind konkretisiert. Wiederholte Revisionskonflikte und der getrennte Abgleich wurden im Browserprototyp geprüft. Die Wiederaufnahme nach Browserneustart wurde ebenfalls geprüft. Sieben Fälle zur Fensterwiederherstellung sind in der Simulation geprüft. Berechtigungen und nativer Fensterlebenszyklus bleiben offen.
+
 ## 14. Arbeitsstand zur vorgeschlagenen Iteration 0.2 — 2026-12-18
 
 - SDP-003, SDP-024, SDP-026 und SDP-027: [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) um Auswahlkriterien für Orientierung, Navigation, Wiederaufnahme und Komponentensichtbarkeit ergänzt. Konkrete Produktentscheidungen und Nachweise bleiben offen.
 - SDP-002: [Review](templates/SCREEN-DESIGN-REVIEW.de.md) um einen kurzen Durchgang ab Direkteinstieg und nach Unterbrechung ergänzt. Die Anwendung in einem Produktzyklus steht aus.
 - SDP-004, SDP-005 und SDP-010–012: [Versuchsplan](research/DESKTOP-EXPANDER-PILOT.de.md) für einen einzelnen Desktop-Expander liegt zur Prüfung vor. Der [technischer Probelauf](research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) mit synthetischen Daten ist dokumentiert. Die manuelle Prüfung mit Browser, Tastatur und Screenreader steht aus. Akzeptanz nach Gewöhnung (SDP-013) und Expertenansichten (SDP-014) bleiben eigenständige Fragen.
 - SDP-001 bleibt zur gemeinsamen Prüfung offen. Der Stand aller ursprünglichen 74 Aufgaben wird durch diesen Entwurf nicht auf erledigt gesetzt.
+
+## Stand zu RM-04 — 2026-12-19
+
+SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im Browserprototyp geprüft. Gesprochene Screenreader-Rückmeldung und Belastungsvergleich stehen aus. Für SDP-021 und SDP-022 ist eine tastaturzugängliche Hilfe mit sichtbarer Vorlagenherkunft und ausdrücklicher Übernahme im Musterformular geprüft. Für SDP-023 ist Speichern über Schaltfläche und formularbezogenes Kürzel geprüft. Weitere Befehlswege, Lernbarkeit und reale Kürzelkonflikte stehen aus.
+
+## Stand RM-10 — 26.12.2026
+
+Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) dokumentiert zehn Teilpakete RM-10.01 bis RM-10.10. SDP-001 (gemeinsame Foundation-Prüfung), SDP-042 (Entscheidung über späteren Standard) und die übrigen Originalaufgaben bleiben offen. D-32 ist ein Entscheidungsvorschlag, keine Freigabe. Die priorisierten Folgearbeiten sind verknüpft; insbesondere neue Browserläufe, reale Hilfsmittel-/Produktprüfungen, gegebenenfalls freigegebene Teilnehmervergleiche und der ausdrückliche Inhaberentscheid. Keine Checkbox einer der 74 bestehenden Aufgaben wurde geändert.

@@ -29,6 +29,8 @@ Adaptive and self-learning interfaces are interesting for the Science in SASD an
 
 Now: Foundation, immediately usable review, initial guidelines. Next manageable investigation: orientation, navigation and component reduction; select a suitable product cycle for practical observations. Then additional guidelines and simple comparisons; feed back architecture and research results in parallel. Earlier proposals for 0.2 (guidelines), 0.3 (review), 0.4 (comparative studies) and later investigations are not fixed version boundaries. The previously discussed sequence through 1.0 (architecture, research foundation, validation, configurable workspaces, adaptive UI, consolidation) remains a topic sequence, not a binding plan. Repeated iteration and correction expressly allowed. No mandatory scope or artificial deadlines.
 
+The [RM-06 evidence register](VALIDATION-EVIDENCE.md) separates technical checks from usability questions. VAL-01 plans a comparison of the first validation trigger in the RM-04 form.
+
 ## Knowledge management
 
 Initially Markdown with stable IDs, Git history, source register, hypotheses, experiment protocols, results and decisions. Later, as needed, evaluate SASD Workbench/Research Notebook or other knowledge management systems. Do not develop a large system in advance. Conduct discussions in separate project conversations; bring substantive results and open items back with IDs. Do not put private chat archives or personal research data in public repositories.

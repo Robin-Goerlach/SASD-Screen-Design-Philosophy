@@ -40,9 +40,17 @@ Vorgeschlagene Arbeitsentscheidung D-21 (RM-03). [Aufgabenbezogene Ansichten](..
 
 D-21, Arbeitsstand. Die fünf Fälle wurden in einem lokalen Browserprototyp technisch bestätigt. Die [Ergebnisse](../guidelines/TASK-VIEWS.de.md#technischer-probelauf--2026-12-18) stützen die Nachvollziehbarkeit der Zustandswechsel in diesem Modell. Der praktische Nutzen der benannten Ansicht und die Prüfung gesprochener Screenreader-Ansagen bleiben offen.
 
+Vorgeschlagene Arbeitsentscheidung D-22 (RM-04). [Im Musterformular](../guidelines/INPUT-VALIDATION.de.md) beginnt die Fehlerprüfung beim Speicherversuch und aktualisiert danach bereits beanstandete Felder. Ein Vergleich mit früherer Rückmeldung ist offen.
+
+Vorgeschlagene Arbeitsentscheidung D-23 (RM-04). [Die Eingabehilfe](../guidelines/INPUT-VALIDATION.de.md) hält Pflichtangaben beim Feld sichtbar und benennt die Herkunft eines optionalen Vorschlags. Übernehmen oder Ersetzen setzt einen ausdrücklichen Befehl voraus. Der Browserdurchlauf bestätigt den Ablauf im Musterformular. Der Nutzen in echten Arbeitsvorgängen bleibt offen.
+
+Vorgeschlagene Arbeitsentscheidung D-24 (RM-04). [Der alternative Speichern-Befehl](../guidelines/INPUT-VALIDATION.de.md) bleibt auf das Formular beschränkt und nutzt denselben Submit-Vorgang wie die sichtbare Schaltfläche. Die Wahl der Tastenkombination ist im Prototyp geprüft. Konflikte auf Zielplattformen bleiben zu prüfen.
+
 ## Offene organisatorische Entscheidungen
 
 Eigenständiger späterer Standard oder UI-/Interaction-Design-Profil? Welche Guidelines werden verbindlich, falls überhaupt? Wie greifen Development Standard, RDS, UI Toolkit und ein mögliches UI Design System ineinander? Welche Produkte und Testpersonen eignen sich für erste Versuche? Welche Betriebssysteme, Geräte und Messverfahren sind sinnvoll? Welche Form von externer Rückmeldung ist künftig realisierbar? Wie werden Quellen und Chats dauerhaft verwaltet? Welche Forschungswerkzeuge bzw. Repositories benötigen wir wirklich?
+
+Vorgeschlagene Arbeitsentscheidung D-27 (RM-07). [Darstellungsdichte](../guidelines/WORKSPACE-PREFERENCES.de.md) ist eine ausdrückliche Präferenz je Arbeitsbereich mit nutzbarem Standard, Vorschau und Reset. Die technische Prüfung belegt den Ablauf. Ob die Einstellung ihren Aufwand rechtfertigt, bleibt offen.
 
 ## Abgrenzung der Dokumentation
 
@@ -61,3 +69,19 @@ Geprüfter Ausgangspunkt ist [main bei `3ce8db7`](https://github.com/Robin-Goerl
 - [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) ist offen. Der Desktop-Hinweis verweist auf die zweisprachige Foundation 0.1. Die [Quality Gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) scheiterten an Leerzeichen am Zeilenende in `docs/20-profiles/desktop/README.md:30`. Die [TaskHost-Referenzprüfung](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) war erfolgreich. Generator- und Prompt-Paket-Integration bleiben ein eigenes Arbeitspaket.
 
 D-19, Arbeitsstand nach Integration: Beide Dokumentations-PRs liegen gemeinsam auf main bei [0a666a7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d). Der [technische Probelauf](../research/DESKTOP-EXPANDER-PILOT.de.md#technischer-probelauf--2026-12-18) verwendet bewusst eine lokale HTML-Datei für einen Desktopbrowser und synthetische Fälle. Das erlaubt denselben Ablauf in A und B ohne produktspezifische Architektur. Vor einer Empfehlung aus dem Vergleich folgt ein manueller Probedurchgang mit Tastatur, schmaler Ansicht und Screenreader. Aufwandsschwellen und eine Untersuchung mit Freiwilligen bleiben zur Prüfung offen.
+
+Vorgeschlagene Arbeitsentscheidung D-25 (RM-05). [Entwürfe](../architecture/WORK-CONTINUITY.de.md) gehören zur Bearbeitungssitzung und ihrer Ausgangsrevision. Die Darstellungsform bestimmt weder ihre Identität noch die Speicherregeln. Der Browserprototyp prüft den getrennten Abgleich und eine erneute Änderung vor dem Speichern. Die Wiederaufnahme eines gesicherten Entwurfs wurde nach Browserneustart geprüft. Zugriffskontrolle und Mehrbenutzerspeicherung bleiben Produktaufgaben.
+
+Vorgeschlagene Arbeitsentscheidung D-26 (RM-05). [Fensterwiederherstellung](../architecture/WORK-CONTINUITY.de.md) korrigiert die Geometrie getrennt vom Arbeitszustand. Die Simulation behält gespeicherte Positionen bei und berechnet bei fehlender oder veränderter Arbeitsfläche einen sichtbaren Ersatz. Das tatsächliche Platzierungsverhalten des nativen Fensterhosts bleibt offen.
+
+Vorgeschlagene Arbeitsentscheidung D-28 (RM-07). Der [freiwillige Schnellzugriff](../guidelines/WORKSPACE-PREFERENCES.de.md) ergänzt den Standardbefehl um einen zweiten Zugang mit derselben Wirkung. Die Auswahl gilt je Arbeitsbereich. Ob der zweite Zugang den zusätzlichen Einrichtungsaufwand rechtfertigt, bleibt unter H-C09 offen. Der Tastaturvergleich ab der Entwurfsnotiz ergab an der aktuellen Position keinen kürzeren Tab-Weg durch Anheften. Das freiwillige Muster bleibt für den Vergleich verfügbar. H-C09 bleibt für andere Ausgangspunkte und Eingabemethoden offen. Die angeheftete Schaltfläche erhält einen eigenen Namen, damit sie auch in einer Schaltflächenliste ohne Umgebungskontext erkennbar ist.
+
+Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../guidelines/WORKSPACE-PREFERENCES.de.md#ergebnis-des-arbeitspakets-rm-07) behält Standarddichte und Standardbefehl als Ausgangspunkt bei. Kompakte Dichte bleibt eine Option, Anheften eine Vergleichsvariante. Stabilen Standard und manuelles Zurücksetzen für die Entwurfsprüfung in RM-08 übernehmen. H-C09 und Produktübernahme bleiben offen.
+
+**Vorgeschlagene Arbeitsentscheidung D-30 (RM-08).** Den statischen Ausgangspunkt mit stabilen Befehlspositionen und manueller Kontrolle erhalten. Die [RM-08-Prüfung](../guidelines/ADAPTIVE-WORKSPACES.de.md) als Kandidat für Gestaltungsempfehlungen in RM-09 übernehmen. Einen erklärbaren und widerrufbaren Vorschlag für den kontrollierten Vergleich vorsehen. Automatische Umordnung, automatische Darstellungsänderungen und verhaltensbasiertes Lernen bleiben zurückgestellt. H-C07 und Produktübernahme bleiben offen.
+
+**Vorgeschlagene Arbeitsentscheidung D-31 (RM-09).** Fünf [Gestaltungsmuster](../guidelines/DESIGN-PATTERNS.de.md) mit eingegrenzter Evidenz und zweisprachiger Revisionshistorie pflegen. Die [Transferprüfung](../guidelines/PRODUCT-TRANSFER.de.md) priorisiert aufgabenbezogene Produktprüfungen, grenzt Toolkit und Designsystem ab und bestätigt den offenen informativen Desktop-Vorschlag. Produktübernahme, normativer Status und Generatoreinbindung brauchen eigene Entscheidungen.
+
+## Vorgeschlagene Arbeitsentscheidung D-32 — 26.12.2026
+
+[RM-10-Reifeprüfung](RM-10-READINESS.de.md): SDP vorerst als eigenständige informative Philosophie erhalten. Die dokumentarische Bewertung RM-10.01–RM-10.10 liegt zur Prüfung vor; Freigabekriterien für 1.0 sind vorgeschlagen, aber noch nicht erfüllt. Inhaberentscheid, praktische und assistive Überprüfung und aktueller Browserlauf stehen aus. Keine normative Änderung, keine Produktübernahme, keine Forschung mit Menschen und kein Release durch diese Dokumentation freigegeben. SDP-042 und SDP-001 bleiben offen.

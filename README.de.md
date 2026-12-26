@@ -22,6 +22,8 @@ Eine forschungsgeleitete Philosophie für leistungsfähige, benutzbare und ergon
 
 Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Schwächen können sofort gezielt verbessert werden; weitere Verbesserungen werden in passenden Produktzyklen umgesetzt. Konkrete Anforderungen gehören in die Produktprojekte. PIMS ist hier ein Beispiel, kein Änderungsauftrag.
 
+**Aktueller Prüfkandidat (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) erfasst main und die offenen PRs #5–#10. Foundation 0.1, offene Forschungsfragen und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
@@ -30,7 +32,9 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 |---|---|---|
 | Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Entwicklungsplanung | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
+| Reifeprüfung RM-10 | [Readiness review](decisions/RM-10-READINESS.md) | [Reifeprüfung](decisions/RM-10-READINESS.de.md) |
 | Praktische Gestaltung | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Musterkandidaten und Transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Aufgaben und offene Fragen | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Entscheidungen | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
 | Präsentationsarchitektur | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
@@ -49,6 +53,22 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 | Repository-Einrichtung und Herkunft | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
 | Historischer Fortsetzungsprompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
 | Frühere Entwürfe (nur historisch) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
+
+## HTML-Musteroberflächen
+
+Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser öffnen.
+
+- [Mustereditor für Navigation und Expander](examples/rm-02/SASD-RM-02-Mustereditor.html)
+- [Dashboard, Filter und Archiv](examples/rm-03/SASD-RM-03-Dashboard.html)
+- [Aufgabenbezogene Ansichten](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
+
+- [Revisionskonflikt und Entwurfserhalt](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
+- [Fenster nach Monitorwechsel wiederherstellen](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
+
+- [Eingabevalidierung, Hilfe und Speicherweg](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
+- [VAL-01-Validierungsvergleich](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
+- [Arbeitsbereichsdichte und Schnellzugriff](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
 
 ## Arbeitsmodell
 

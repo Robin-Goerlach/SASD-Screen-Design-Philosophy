@@ -40,9 +40,17 @@ Proposed working decision D-21 (RM-03). Evaluate [task-specific views](../guidel
 
 D-21, progress. The five cases passed in a local browser prototype. The [observations](../guidelines/TASK-VIEWS.md#technical-walkthrough--2026-12-18) show the expected state transitions in that model. The practical benefit of the named view and spoken screen-reader checks remain open.
 
+Proposed working decision D-22 (RM-04). [The mock form](../guidelines/INPUT-VALIDATION.md) first validates on save and then updates errors on fields already flagged. Comparison with earlier feedback remains open.
+
+Proposed working decision D-23 (RM-04). [Input help](../guidelines/INPUT-VALIDATION.md) keeps required information alongside the field and names the source of an optional suggestion. Adoption or replacement requires an explicit action. The browser check confirms this behavior in the mock form. Its value in real workflows remains open.
+
+Proposed working decision D-24 (RM-04). [The alternative save command](../guidelines/INPUT-VALIDATION.md) is scoped to the form and shares the visible button’s submit path. The shortcut is checked in the prototype. Conflicts on target platforms remain to be checked.
+
 ## Open organizational decisions
 
 Independent future standard or UI/interaction design profile? Which guidelines become binding, if any? How do Development Standard, RDS, UI Toolkit and a possible UI Design System relate? Which products and participants are suitable for initial studies? Which operating systems, devices and measurement methods make sense? What form of external feedback is feasible in future? How should sources and conversations be maintained long term? Which research tools or repositories are really necessary?
+
+Proposed working decision D-27 (RM-07). [Workspace density](../guidelines/WORKSPACE-PREFERENCES.md) is a deliberate per-workspace preference with a usable default, preview and reset. The technical check verifies behavior. Whether the setting justifies its setup cost remains open.
 
 ## Documentation boundaries
 
@@ -61,3 +69,19 @@ The verified baseline is [main at `3ce8db7`](https://github.com/Robin-Goerlach/S
 - [Development Standard PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) is open. The desktop guidance points to the bilingual Foundation 0.1. The [quality gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) failed on trailing whitespace at `docs/20-profiles/desktop/README.md:30`. The [TaskHost reference check](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) passed. Generator and prompt-package integration remain a separate task.
 
 D-19, progress after integration: both documentation PRs are on main at [0a666a7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d). The [technical dry run](../research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) uses a local HTML file for a desktop browser and synthetic cases. This supports the same workflow in A and B without a product-specific architecture. A manual rehearsal with keyboard, narrow layout and a screen reader precedes any recommendation based on the comparison. The effort thresholds and a study with volunteers remain open for review.
+
+Proposed working decision D-25 (RM-05). [Drafts](../architecture/WORK-CONTINUITY.md) belong to an edit session and its base revision. The presentation host leaves identity and save rules intact. The browser prototype exercises explicit reconciliation and an additional change before save. Resumption from a checkpoint was checked after restarting the browser. Access control and multi-user persistence remain product work.
+
+Proposed working decision D-26 (RM-05). [Window recovery](../architecture/WORK-CONTINUITY.md) applies geometry independently of work state. The simulation retains saved coordinates and calculates a visible fallback for an absent or changed work area. Actual placement behavior of a native window host remains open.
+
+Proposed working decision D-28 (RM-07). [Optional quick access](../guidelines/WORKSPACE-PREFERENCES.md) adds a second path to the standard command with the same effect. The choice is scoped to the workspace. H-C09 still needs to establish whether the second path justifies the setup effort. The keyboard comparison from the draft note found no shorter Tab path with the pin in its current position. Keep the optional prototype for comparison. H-C09 remains open for other starting points and input methods. The pinned button carries a distinct name so it can also be identified in a flat list of controls.
+
+Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WORKSPACE-PREFERENCES.md#rm-07-work-package-outcome) retains standard density and the standard command as the baseline. Compact density remains an option and the pin a comparison variant. Reuse the stable default and manual reset in RM-08 design review. H-C09 and product adoption remain open.
+
+**Proposed working decision D-30 (RM-08).** Keep the static baseline with stable command positions and manual control. Carry the [RM-08 review](../guidelines/ADAPTIVE-WORKSPACES.md) into RM-09 as candidate guidance. Retain one explainable and reversible suggestion for controlled comparison. Automatic rearrangement, automatic appearance changes and behavior-based learning remain deferred. H-C07 and product adoption remain open.
+
+**Proposed working decision D-31 (RM-09).** Maintain five [candidate patterns](../guidelines/DESIGN-PATTERNS.md) with scoped evidence and bilingual revision notes. The [transfer review](../guidelines/PRODUCT-TRANSFER.md) prioritizes task-based product checks, separates toolkit and design-system roles, and verifies that the informative desktop proposal is still open. Product adoption, normative status and generator integration require separate decisions.
+
+## Proposed working decision D-32 — 2026-12-26
+
+[RM-10 maturity review](RM-10-READINESS.md): retain SDP as an independent informative philosophy for now. Documentary assessment RM-10.01–RM-10.10 is ready for review; 1.0 release criteria are proposed but not yet satisfied. Owner decision, practical and assistive checks, and a fresh browser run remain open. No normative change, product adoption, research with people or release authorized by this record. SDP-042 and SDP-001 remain open.

@@ -22,6 +22,8 @@ A research-driven philosophy for designing powerful, usable and ergonomically so
 
 No blanket redesign obligation or binding new standard. Identified weaknesses can be improved directly; further changes fit suitable product cycles. Specific requirements belong to product projects. PIMS is an example, not a change order.
 
+**Current review candidate (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) covers main and open PRs #5–#10. Foundation 0.1, open research questions and informative status remain unchanged. No 1.0 release.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
@@ -30,7 +32,9 @@ Every active document has a complete English and German version. Both are mainta
 |---|---|---|
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
+| RM-10 maturity review | [Readiness review](decisions/RM-10-READINESS.md) | [Reifeprüfung](decisions/RM-10-READINESS.de.md) |
 | Practical design | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
+| Candidate patterns and transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Tasks and open questions | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
 | Decisions | [Decision register](decisions/FOUNDATION-DECISIONS.md) | [Entscheidungsübersicht](decisions/FOUNDATION-DECISIONS.de.md) |
 | Presentation architecture | [Architecture](architecture/PRESENTATION-ARCHITECTURE.md) | [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md) |
@@ -49,6 +53,22 @@ Every active document has a complete English and German version. Both are mainta
 | Repository adoption and provenance | [Import record](decisions/REPOSITORY-INITIALIZATION.md) | [Übernahmeprotokoll](decisions/REPOSITORY-INITIALIZATION.de.md) |
 | Historical continuation prompt | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.md) | [2026-12-16](handover/CONTINUATION-PROMPT-2026-12-16.de.md) |
 | Earlier drafts (historical only) | [Archive](archive/2026-12-16/README.md) | [Archiv](archive/2026-12-16/README.de.md) |
+
+## HTML mock interfaces
+
+Download the examples as HTML files and open them locally in a browser.
+
+- [Navigation and expander mock editor](examples/rm-02/SASD-RM-02-Mustereditor.html)
+- [Dashboard, filters and archive](examples/rm-03/SASD-RM-03-Dashboard.html)
+- [Task-specific views](examples/rm-03/SASD-RM-03-Aufgabenansichten.html)
+
+- [Revision conflict and draft continuity](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
+
+- [Window recovery after a monitor change](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
+
+- [Input validation, help and save path](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
+- [VAL-01 validation comparison](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
+- [Workspace density and quick access](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
 
 ## Working model
 
