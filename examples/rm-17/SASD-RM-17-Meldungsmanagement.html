@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RM-17 – Meldungsmanagement</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#152735;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:clamp(12px,3vw,32px);overflow-wrap:anywhere}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}
+h2{font-size:1.15rem;margin:0 0 .6rem}h3{font-size:1rem;margin:0}p{margin:.45rem 0}section{background:white;border:1px solid #c5ced5;border-radius:8px;padding:1rem;margin:1rem 0}
+button,select,input,textarea{font:inherit;max-width:100%;padding:.45rem .7rem;border:1px solid #6c8494;border-radius:5px;background:white;color:#152735}
+button{cursor:pointer;white-space:normal;overflow-wrap:anywhere}button:disabled{opacity:.6;cursor:default}
+.primary{background:#154f6c;color:white}:focus-visible{outline:3px solid #146f96;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}.controls>div{min-width:0;max-width:100%}.controls select,.controls input{display:block;width:100%;min-width:0}
+label{display:block}textarea{width:100%;min-height:4rem;resize:vertical}ul{padding:0;list-style:none}li{padding:.75rem;border-top:1px solid #d6dee4;margin:.4rem 0}
+li[data-level=blocker]{border-left:4px solid #a1322c}li[data-level=warning]{border-left:4px solid #996000}
+.meta{font-size:.92rem;color:#395366}#routine,#urgent{min-height:1.5em}#urgent:not(:empty){font-weight:600}
+</style></head>
+<body><main>
+<h1>Projektarbeitsplatz</h1>
+<section aria-labelledby="context-heading"><h2 id="context-heading" tabindex="-1">Aktueller Arbeitskontext: P-101</h2>
+<label for="target">Projekt</label><select id="target"><option>P-101</option><option>P-102</option></select>
+<label for="draft">Lokaler Notizentwurf (nur Muster)</label><textarea id="draft"></textarea>
+<p id="gate"></p><button id="proceed" class="primary">Bearbeitungsschritt prüfen</button>
+<p id="action-result"></p>
+</section>
+<section aria-labelledby="notice-heading"><h2 id="notice-heading" tabindex="-1">Meldungen aller Projekte</h2>
+<p id="counts"></p><div id="routine" role="status" aria-atomic="true"></div><div id="urgent" role="alert" aria-atomic="true"></div>
+<div class="controls"><button id="attention" aria-pressed="true">Aufmerksamkeit</button><button id="all" aria-pressed="false">Alle erfassten Zustände</button></div>
+<p id="scope"></p><ul id="rows"></ul>
+</section>
+<section aria-labelledby="test-heading"><h2 id="test-heading">Teststeuerung (nur Muster)</h2>
+<p>Eine synthetische Quelle meldet einen neuen oder wiederholten Zustand. Keine echten Produktaktionen.</p>
+<div class="controls"><div><label for="key">Bedingung / Ziel</label><select id="key"><option value="export:101">Export / P-101</option><option value="sync:101">Synchronisation / P-101</option><option value="sync:102">Synchronisation / P-102</option><option value="save:101">Speicherkonflikt / P-101</option></select></div>
+<div><label for="level">Bedeutung</label><select id="level"><option value="info">Information</option><option value="warning">Warnung</option><option value="blocker">Sperre</option></select></div>
+<div><label for="state">Quellenzustand</label><select id="state"><option value="active">Aktiv</option><option value="cleared">Geklärt</option></select></div>
+<div><label for="revision">Revision</label><input id="revision" type="number" min="1" step="1" value="1"></div>
+<button id="deliver">Meldung zustellen</button></div><p id="delivery-result"></p>
+</section>
+</main><script src="notice-model.js"></script><script>
+'use strict';
+const m=NoticeModel.create(),$=id=>document.getElementById(id);
+const labels={info:'Information',warning:'Warnung',blocker:'Sperre'};
+const names={'export:101':'Exportbestätigung','sync:101':'Synchronisationszustand','sync:102':'Synchronisationszustand','save:101':'Speicherkonflikt'};
+const drafts=new Map([['P-101',''],['P-102','']]);
+let target='P-101',showAll=false;
+function description(r){
+ if(r.state==='cleared')return 'Quelle meldet geklärten Zustand. Kein Nachweis einer erfolgreich ausgeführten Fachaktion.';
+ if(r.level==='info')return 'Quelle bestätigt einen Export. Keine weitere Entscheidung erforderlich.';
+ if(r.level==='warning')return 'Datenstand prüfen; dieser Hinweis sperrt die Musterbearbeitung nicht.';
+ return r.source==='save'?'Speicherkonflikt ungeklärt. Gespeicherten Stand vergleichen; nicht blind erneut speichern.':'Aktueller Datenstand nicht bestätigt. Betroffenen Bearbeitungsschritt bis zur Klärung nicht ausführen.';
+}
+const suffix=key=>key.replace(':','-');
+function updateContext(){
+ $('context-heading').textContent='Aktueller Arbeitskontext: '+target;
+ const allowed=m.canProceed(target);$('proceed').disabled=!allowed;
+ $('gate').textContent=allowed?'Musterprüfung nicht durch eine erfasste Sperre blockiert.':'Bearbeitungsschritt für '+target+' gesperrt. Offene Bedingung im Meldungsbereich klären.';
+}
+function switchTarget(next,focus){
+ target=next;$('target').value=next;$('draft').value=drafts.get(next);$('action-result').textContent='';updateContext();if(focus)$('context-heading').focus();
+}
+function render(){
+ const oldFocus=document.activeElement,oldId=oldFocus?.id,wasRow=$('rows').contains(oldFocus);
+ const v=m.view();$('counts').textContent=v.blockers+' offene Sperren · '+v.warnings+' offene Warnungen (davon '+v.deferred+' zurückgestellt) · '+v.unseen+' nicht zur Kenntnis genommen';
+ $('attention').setAttribute('aria-pressed',String(!showAll));$('all').setAttribute('aria-pressed',String(showAll));
+ $('scope').textContent=showAll?'Letzter erfasster Zustand je Bedingung einschließlich geklärter und zurückgestellter Meldungen.':'Offene Sperren, nicht zurückgestellte Warnungen und neue Informationen. Vollständige Übersicht über „Alle erfassten Zustände“.';
+ $('rows').replaceChildren();
+ for(const r of showAll?v.all:v.attention){
+  const li=document.createElement('li'),h=document.createElement('h3'),meta=document.createElement('p'),p=document.createElement('p'),controls=document.createElement('div');
+  li.dataset.key=r.key;li.dataset.level=r.level;h.textContent=labels[r.level]+' · '+names[r.key]+' · '+r.target;
+  meta.className='meta';meta.textContent=(r.state==='cleared'?'Geklärt':'Aktiv')+' · '+(r.seen?'Zur Kenntnis genommen':'Neu')+(r.deferred?' · Zurückgestellt':'')+' · Quelle '+r.source+' · Revision '+r.revision;
+  p.textContent=description(r);controls.className='controls';
+  function button(id,label,fn,disabled=false){const b=document.createElement('button');b.id=id+'-'+suffix(r.key);b.textContent=label;b.disabled=disabled;b.addEventListener('click',fn);controls.append(b);}
+  button('ack','Zur Kenntnis nehmen',()=>{m.acknowledge(r.key,r.revision);render();},r.seen);
+  if(r.state==='active'&&r.level==='warning')button(r.deferred?'restore':'defer',r.deferred?'Wieder anzeigen':'Hinweis zurückstellen',()=>{if(r.deferred)m.restore(r.key,r.revision);else m.defer(r.key,r.revision);render();});
+  button('context','Projekt '+r.target+' öffnen',()=>switchTarget(r.target,true));li.append(h,meta,p,controls);$('rows').append(li);
+ }
+ updateContext();
+ // Dynamic rows must not steal focus from an unrelated task; a removed/disabled focused row receives a predictable recovery target.
+ if(wasRow){const replacement=$(oldId);if(replacement&&!replacement.disabled)replacement.focus();else $('notice-heading').focus();}
+ else if(oldId==='proceed'&&$('proceed').disabled)$('context-heading').focus();
+}
+$('target').onchange=()=>switchTarget($('target').value,false);
+$('draft').oninput=()=>drafts.set(target,$('draft').value);
+$('proceed').onclick=()=>{$('action-result').textContent=m.canProceed(target)?'Musterprüfung erlaubt für '+target+'; keine Fachaktion durchgeführt.':'Musterprüfung gesperrt.';};
+$('attention').onclick=()=>{showAll=false;render();};$('all').onclick=()=>{showAll=true;render();};
+$('deliver').onclick=()=>{
+ const def=NoticeModel.catalog.find(c=>c.key===$('key').value);
+ const e={key:def.key,source:def.source,target:def.target,revision:$('revision').valueAsNumber,level:$('level').value,state:$('state').value};
+ const result=m.receive(e);$('delivery-result').textContent=result.accepted?'Quellenzustand erfasst.':'Nicht übernommen: ungültig, wiederholt oder veraltet.';
+ if(result.attention!=='none'){
+  const channel=NoticeModel.channel(result.attention,e.target,target);
+  const msg=(channel==='assertive'?'Letzte dringende Meldung: ':'Letzte Meldung: ')+labels[e.level]+' · '+names[e.key]+' · '+e.target+' · '+(e.state==='cleared'?'geklärt':'aktualisiert')+' · Revision '+e.revision;
+  if(channel==='assertive')$('urgent').textContent=msg;else $('routine').textContent=msg;
+ }
+ render();
+};
+render();
+</script></body></html>

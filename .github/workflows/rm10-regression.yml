@@ -8,6 +8,7 @@ on:
       - test/rm-14-batch-scope-2026-12-26
       - test/rm-15-action-reversal-2026-12-26
       - test/rm-16-job-control-2026-12-26
+      - test/rm-17-notice-management-2026-12-26
     paths:
       - '.github/workflows/rm10-regression.yml'
       - 'examples/**/check-*.cjs'
@@ -17,6 +18,7 @@ on:
       - 'examples/rm-14/*.js'
       - 'examples/rm-15/*.js'
       - 'examples/rm-16/*.js'
+      - 'examples/rm-17/*.js'
   workflow_dispatch:
 permissions:
   contents: read
