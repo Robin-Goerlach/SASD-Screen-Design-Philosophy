@@ -131,3 +131,9 @@
 ## In Arbeit — RM-09
 
 - [Musterkatalog](guidelines/DESIGN-PATTERNS.de.md) und [Produkttransferprüfung](guidelines/PRODUCT-TRANSFER.de.md) ergänzt. Acht Browser-Prüfskripte erneut ausgeführt, den Desktop-Vorschlag für den Development Standard geprüft und seine ausstehende Einbindung festgehalten.
+
+
+## Kandidat — SHIS-Übergang (26.12.2026)
+
+- [D-33 / Übergang](decisions/SHIS-TRANSITION-2026-12-26.de.md): dieselbe Repository-ID, historischer SDP-Name und Foundation 0.1 bewahrt; SHIS-Projektidentität, [Rahmen](STANDARD.de.md), [Anforderungskandidaten](standard/REQUIREMENTS.de.md) und abgegrenzte Übergangsplanung ergänzt.
+- Alle 74 Originalaufgaben und RM-Zuordnungen behalten; kein neues Pflichtgate, keine Produktänderung, kein Release. Historische Links, Befunde und Prüfungen bleiben nachvollziehbar; PR #20 bleibt separat.

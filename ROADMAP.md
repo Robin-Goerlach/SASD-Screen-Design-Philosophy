@@ -1,17 +1,17 @@
-# SASD Screen Design Philosophy — Roadmap
+# SASD Human Interface Standard (SHIS) — Roadmap
 
 [Deutsch](ROADMAP.de.md)
 
 **Planning edition:** 0.1 · 2026-12-18  
 **Foundation:** 0.1 — Philosophical Foundation (working draft)  
 **Status:** proposal for review; no release authorization, implementation mandate, fixed deadline or normative product requirement  
-**Baseline:** [main, 3ce8db7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/3ce8db7ee9e3708a004e35afddead0fe7522c958)
+**Baseline:** [main, 3ce8db7](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/3ce8db7ee9e3708a004e35afddead0fe7522c958)
 
 > **We aim to make complexity manageable, not to reduce capability.**
 
 ## 1. Purpose and long-term objective
 
-SASD Screen Design Philosophy (SDP) is an independent, evolving approach to the visual human–computer interface. Its objective is to make capable software quickly learnable, safely manageable and sustainably usable by people with different abilities, experience, tasks, working conditions and situational needs. The software should follow the user's thinking and working practices, not force the user to adopt the application's architectural structure.
+SHIS evolves the independent SASD Screen Design Philosophy (SDP) approach to the visual human–computer interface into a human-interface standards project. The documented established scope remains intact; additional profiles are proposals. Its objective is to make capable software quickly learnable, safely manageable and sustainably usable by people with different abilities, experience, tasks, working conditions and situational needs. The software should follow the user's thinking and working practices, not force the user to adopt the application's architectural structure.
 
 The roadmap translates the existing [Foundation](PHILOSOPHY.md), [decisions](decisions/FOUNDATION-DECISIONS.md), [guidelines](guidelines/SCREEN-DESIGN.md), [research agenda](research/RESEARCH-AGENDA.md) and [TODO](TODO.md) into a practicable direction. It does not replace those documents. It makes dependencies, concrete outputs, criteria for reviewing outcomes and reasons for deferring topics visible. It is intentionally not an inventory of mandatory controls or a plan to implement every idea.
 
@@ -25,7 +25,7 @@ The overarching questions remain:
 - Is the change accepted, accessible, predictable and reversible where appropriate?
 - What evidence supports a change, and what evidence would cause us to withdraw it?
 
-Corporate identity, corporate design and visual fashion are not the core of SDP. Click counts and mouse travel are useful secondary observations, not optimization targets in isolation. Dashboards are welcome when they provide a useful entry point and overview. PIMS and other SASD applications remain examples here, not implementation assignments.
+Corporate identity, corporate design and visual fashion are not the core of SHIS. Click counts and mouse travel are useful secondary observations, not optimization targets in isolation. Dashboards are welcome when they provide a useful entry point and overview. PIMS and other SASD applications remain examples here, not implementation assignments.
 
 ## 2. Current baseline and separate work already in progress
 
@@ -35,7 +35,7 @@ Corporate identity, corporate design and visual fashion are not the core of SDP.
 | Repository | Independent public repository with bilingual documentation, verified import and existing MIT license | English .md and complete German .de.md maintained together |
 | Backlog | 74 original open tasks: SDP 29, URT 16, VIS 9, AUI 10, RES 10 | IDs and exact task wording remain authoritative in TODO; no task closed by planning |
 | Research | 22 initial source IDs, nine cross-cutting hypotheses, research briefs and templates | Initial leads, not a systematic literature review or empirical validation |
-| 0.2 work | [Navigation and expander protocol](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/1) merged at [0a666a7](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d), immediately following the [roadmap](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/pull/2) | Local mock editor and [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) available. Manual browser walkthrough and participant results are pending |
+| 0.2 work | [Navigation and expander protocol](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/1) merged at [0a666a7](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/0a666a73af3dd11d23fe71a95f2c7531482c1e3d), immediately following the [roadmap](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/2) | Local mock editor and [technical dry run](research/DESKTOP-EXPANDER-PILOT.md#technical-dry-run--2026-12-18) available. Manual browser walkthrough and participant results are pending |
 | Development Standard | [PR #8](https://github.com/Robin-Goerlach/SASD-Development-Standard/pull/8) open and unmerged, canonical bilingual Foundation linked on its feature branch | Informative guidance only. [Quality Gates](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410248) failed; [TaskHost reference baseline](https://github.com/Robin-Goerlach/SASD-Development-Standard/actions/runs/50287410258) passed at the checked revision. Resolve and verify in that project; generator integration not demonstrated |
 | Research ethics | Provisional self-commitment; no independent external oversight | Review each study before it starts; no claim of external approval or legal compliance |
 
@@ -78,7 +78,7 @@ The labels below are a proposal to make the earlier topic sequence concrete. The
 | RM-09 | 0.9 — Consolidation and product transfer | Reusable patterns, cross-project evidence and integration proposals | After sufficient selected results |
 | RM-10 | 1.0 — Mature philosophy decision | Reviewed, coherent foundation with known limitations and maintenance process | Readiness decision, not a deadline or certification |
 
-Research paths URT, VIS and AUI have their own stage gates, not synchronized software releases. A usable SDP 1.0 must not depend on camera-based measurement or successful self-learning. The proposed 0.8 milestone can be limited to documented research conclusions or intentionally deferred features.
+Research paths URT, VIS and AUI have their own stage gates, not synchronized software releases. A usable SHIS 1.0 must not depend on camera-based measurement or successful self-learning. The proposed 0.8 milestone can be limited to documented research conclusions or intentionally deferred features.
 
 ## 4. Main milestones in detail
 
@@ -204,7 +204,7 @@ Research paths URT, VIS and AUI have their own stage gates, not synchronized sof
 
 **Outputs:** conditional adaptation patterns and evidence, static fallback specification and independent research summaries; prototype only after explicit authorization and required checks.
 
-**Review criterion:** measured benefit beyond novelty, no unacceptable disruption or privacy risk, stable controls and user control maintained. If benefit or feasibility is insufficient, document the negative result or defer implementation; the rest of SDP remains usable.
+**Review criterion:** measured benefit beyond novelty, no unacceptable disruption or privacy risk, stable controls and user control maintained. If benefit or feasibility is insufficient, document the negative result or defer implementation; the rest of SHIS remains usable.
 
 **Design and evidence review complete.** The [RM-08 review](guidelines/ADAPTIVE-WORKSPACES.md) specifies a static fallback and manual override, separates signal types and research, and walks through ten synthetic cases. The fixed view remains the baseline. An explainable, reversible suggestion in a fixed region is a comparison candidate. Implementation and participant testing are deferred. H-C07 remains open.
 
@@ -236,7 +236,7 @@ A 1.0 candidate is ready for discussion when:
 - Product transfer and maintenance responsibilities are understood; the documentation can evolve without breaking stable IDs or silently imposing obligations.
 - The available degree of review and oversight is transparent, and risks are not disguised as resolved.
 
-Then explicitly choose whether SDP remains an informative philosophy, becomes a separate standard, or informs a profile of the Development Standard. Decide the scope, maturity criteria, exceptions, review and transition rules before making any binding requirement. Obtain the project owner's explicit approval; 1.0 does not itself mean certification, full ISO compliance, universal validity, completion of all 74 tasks or external ethics approval.
+Naming and direction decision D-33 establishes SHIS as an independent standards project with an informative Foundation. Still explicitly decide whether and which candidate requirements become binding or inform a Development Standard profile. Decide the scope, maturity criteria, exceptions, review and transition rules before making any binding requirement. Obtain the project owner's explicit approval; 1.0 does not itself mean certification, full ISO compliance, universal validity, completion of all 74 tasks or external ethics approval.
 
 **Review status 2026-12-26 (before merge):** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
 
@@ -460,3 +460,19 @@ Under the instruction to continue development, [RM-11 — practical design revie
 [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md): RM-18.01 lineage/scope and original tasks, RM-18.02 contract comparison and correction, RM-18.03 [practical transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md), RM-18.04 regression and audit, RM-18.05 maturity/next step. Technical/documentary work completed: 23/23 check scripts, including ten new contract and six structure tests; RM-12 unresolved-target safeguard corrected and two additional browser walkthroughs passed. This is a reviewable cumulative candidate, not an accepted release. Foundation 0.1, all original 74 open tasks and RM-10 gates unchanged. Owner review/integration and actual PIMS/native assistive walkthrough remain next; no RM-19 defined.
 
 **Integration update 2026-12-26:** PR #19 merged with full ancestry. [Merge review](decisions/RM-18-MERGE-REVIEW.md) records verification and eligible branch cleanup. Next individual task: bounded actual PIMS desktop/keyboard/assistive walkthrough. Product/release gates remain open.
+
+
+## SHIS transition — 2026-12-26
+
+The project owner selected SASD Human Interface Standard and renamed the same repository. [D-33](decisions/SHIS-TRANSITION-2026-12-26.md) supplements D-32 only for name and development direction; no 1.0 acceptance or normative status change. All prior RM and backlog assignments remain intact. Earlier dated statements are snapshots.
+
+Separate workstream, not RM-19 and not a reassignment of the 74 original tasks:
+
+| Step | Deliverable / acceptance criterion | Status |
+|---|---|---|
+| SHIS-T01 | Preserve identity, [standard framework](STANDARD.md), reference inventory and history bilingually; revision and diff verification | Documentation candidate |
+| SHIS-T02 | Review [candidate requirements](standard/REQUIREMENTS.md) for applicability, testability, contradictions, effort and evidence; no binding rules before owner decision | Draft |
+| SHIS-T03 | Review the still-open [PIMS transfer PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20); separately plan minimal actual product/keyboard/assistive evidence and recovery check; G10-04 remains open | Open |
+| SHIS-T04 | Profiles as needed (desktop/web first, CLI/TUI next transfer candidates; touch, speech and AI separately), ownership, exception and transition rules; explicit approval and only then Development Standard/Quality Gates integration | Open |
+
+T03 requires no product change by virtue of this transition. T04 does not presuppose positive results for every research question; approval limits and negative findings remain visible. No automated schedule.

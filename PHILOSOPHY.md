@@ -1,5 +1,7 @@
 # SASD Screen Design Philosophy
 
+> **Context since 2026-12-26:** This Foundation 0.1 is the philosophical core of the [SASD Human Interface Standard (SHIS)](STANDARD.md). The historic name, visual scope and all thirteen principles are retained; the new project identity or intended wider scope changes no statement in this edition and activates no obligation. See the [transition decision](decisions/SHIS-TRANSITION-2026-12-26.md).
+
 ## Version 0.1 – Philosophical Foundation
 
 | Attribute | Status |

@@ -4,6 +4,8 @@ As of 2026-12-16. This register consolidates the discussion of 14–16 December 
 
 ## Agreed direction
 
+**Current name and direction addendum D-33 (2026-12-26):** The owner selected SHIS and renamed the repository. The [transition decision](SHIS-TRANSITION-2026-12-26.md) and [standard framework](../STANDARD.md) document the path to an independent standards project. D-01–D-32 retain their original wording; earlier naming options are historical, informative/normative boundaries, approvals and open research remain. No product change or 1.0.
+
 | ID | Decision | Implication |
 |---|---|---|
 | D-01 | Develop the Screen Design Philosophy independently | Later standardization/linkage to the Development Standard remains open. |

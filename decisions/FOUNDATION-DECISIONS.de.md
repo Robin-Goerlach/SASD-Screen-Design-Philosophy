@@ -4,6 +4,8 @@ Stand: 2026-12-16. Diese Übersicht verdichtet die Diskussion vom 14.–16. Deze
 
 ## Gemeinsame Ausrichtung
 
+**Aktueller Namens- und Richtungsnachtrag D-33 (26.12.2026):** Der Projektinhaber hat SHIS gewählt und das Repository umbenannt. [Übergangsentscheidung](SHIS-TRANSITION-2026-12-26.de.md) und [Standardrahmen](../STANDARD.de.md) dokumentieren den Weg zum eigenständigen Standardprojekt. D-01–D-32 bleiben im ursprünglichen Wortlaut; frühere Namensoptionen sind historisch, informative/normative Grenzen, Freigaben und offene Forschung bleiben bestehen. Keine Produktänderung oder 1.0.
+
 | ID | Entscheidung | Konsequenz |
 |---|---|---|
 | D-01 | Screen Design Philosophy eigenständig entwickeln | Spätere Standardisierung/Anbindung an Development Standard bleibt offen. |

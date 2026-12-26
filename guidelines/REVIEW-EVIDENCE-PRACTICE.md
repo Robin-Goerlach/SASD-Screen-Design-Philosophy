@@ -66,8 +66,8 @@ Paper dry-run result: all eight classifications distinguish method, outcome and 
 
 ## RM-11.05 — Handover and maintenance
 
-- Product project owns applicable design decisions, tests, safeguards and release. SDP maintains the evidence convention, stable IDs, guidance and limitations. UI Toolkit owns shared control implementation only when authorized; a reusable pattern does not force a redesign.
-- In the existing issue/PR/review include only the selected evidence records. Link exact SDP and product revisions. When a claim changes, update both language versions, relevant evidence register/decision log and changelogs; retain old findings with dates and successor links.
+- Product project owns applicable design decisions, tests, safeguards and release. SHIS maintains the evidence convention, stable IDs, guidance and limitations. UI Toolkit owns shared control implementation only when authorized; a reusable pattern does not force a redesign.
+- In the existing issue/PR/review include only the selected evidence records. Link exact SHIS and product revisions. When a claim changes, update both language versions, relevant evidence register/decision log and changelogs; retain old findings with dates and successor links.
 - A maintainer designation and cadence remain owner decisions; proposed default is event-driven review when the workflow, platform, relevant evidence or claimed scope changes. No scheduled tasks or mandatory gate.
 - Escalate unresolved identity, data-loss, access or consent risk to the responsible product owner before using affected functionality. Do not substitute source inspection for needed platform/research verification.
 - Keep the Foundation 0.1 and original 74 tasks unchanged. D-32 remains proposed. No release 1.0 or obligation on Development Standard/RDS.
