@@ -106,3 +106,6 @@ Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../gu
 **RM-18-Arbeitsvorschlag (Ergänzung D-32):** [Konsolidierung und Reifeprüfung](RM-18-READINESS.de.md) mit geprüfter kumulativer Historie, Vertragsvergleich, gezielter RM-12-Korrektur und [Transferprüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md). 23/23 Prüfscripte bestanden, aber kein tatsächlicher P-/U-Nachweis, keine Verbindlichkeitsänderung oder 1.0. Foundation 0.1 bewahren; Inhaber entscheidet Merge, Status, Namen und etwaiges Release.
 
 **RM-18-Integrationsnachtrag (26.12.2026, D-32):** [PR #19 Merge- und Bereinigungsprüfung](RM-18-MERGE-REVIEW.de.md) dokumentiert beauftragten Repository-Merge, keine verbindliche Übernahme. Version, Name, offene Produkt- und Release-Gates unverändert.
+
+
+**Kritische Transferfolgeprüfung (26.12.2026, vorgeschlagen):** [Zweitprüfung vor der PIMS-Überarbeitung](PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md) dokumentiert konzeptionelle Spannungen, Evidenzkorrekturen und Verhältnismäßigkeitsalternativen. Keine Änderung D-01–D-32, Foundation 0.1, ursprünglicher Aufgaben, Produktrelease oder Freigabestatus. Eigentümerentscheidung offen.

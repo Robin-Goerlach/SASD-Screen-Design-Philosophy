@@ -49,3 +49,6 @@ Use this alongside the existing [screen design review](SCREEN-DESIGN-REVIEW.md) 
 A single-record local editor: A/B/C depth chosen according to actual write risk (at least consider B for persistence). TR-01–04, TR-06–08, TR-12–15 applicable; TR-05 applies at least to accessible defaults; TR-09 and job-specific part of TR-11 N/A only if no batch/jobs; notice portion and reversal TR-10 reviewed if applicable. Two fictional records, stale revision, lost receipt, keyboard path. Record expected safe behavior but leave actual status OPEN until tested. No product, adoption or participant result claimed. For a CLI-only tool consider the same state and outcome rules without screen widgets.
 
 Next: [product transfer priorities](../guidelines/PRODUCT-TRANSFER.md); return the completed record to the product PR and cite its revision in SDP only if approved.
+
+
+**Review-note (2026-12-26, proposal):** [critical second review](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) identifies compound-row and proportionality ambiguities. Keep this checklist candidate and original evidence; consider the proposed split of evidence outcomes and risk-based application before product remediation. No new mandatory gate.

@@ -106,3 +106,6 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 **RM-18 working proposal (D-32 addendum):** [consolidation and readiness](RM-18-READINESS.md) with verified cumulative history, contract comparison, targeted RM-12 correction and [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md). 23/23 scripts passed, but no actual P/U evidence, binding change or 1.0. Keep Foundation 0.1; owner decides merge, status, naming and any release.
 
 **RM-18 integration addendum (2026-12-26, D-32):** [PR #19 merge and cleanup review](RM-18-MERGE-REVIEW.md) documents the authorized repository merge, not a binding adoption. Version, name, open product and release gates unchanged.
+
+
+**Critical transfer follow-up (2026-12-26, proposed):** [second review before PIMS remediation](PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) records conceptual tensions, evidence corrections and proportionality alternatives. No change to D-01–D-32, Foundation 0.1, original tasks, product release or approval status. Owner decision pending.

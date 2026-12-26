@@ -49,3 +49,6 @@ Zusammen mit dem vorhandenen [Screen Design Review](SCREEN-DESIGN-REVIEW.de.md) 
 Ein lokaler Einzeldatensatz-Editor: Tiefe A/B/C nach tatsächlichem Schreibrisiko wählen (bei Persistenz mindestens B erwägen). TR-01–04, TR-06–08, TR-12–15 einschlägig; TR-05 zumindest für barrierefreie Vorgabe; TR-09 und Auftragsanteil von TR-11 nur bei fehlender Sammel-/Auftragsfunktion N/A; Meldungsanteil und Rücknahme TR-10 je nach Relevanz prüfen. Zwei fiktive Datensätze, veraltete Revision, verlorener Beleg, Tastaturweg. Erwartetes sicheres Verhalten festhalten, Ist-Status OPEN lassen bis geprüft. Kein Produkt-, Übernahme- oder Teilnehmerergebnis behauptet. Bei reiner CLI dieselben Zustands-/Ergebnisregeln ohne Screen-Widgets erwägen.
 
 Weiter: [Produkttransfer-Prioritäten](../guidelines/PRODUCT-TRANSFER.de.md); ausgefüllten Nachweis in Produkt-PR zurückführen und dessen Revision in SDP erst bei Freigabe referenzieren.
+
+
+**Prüfhinweis (26.12.2026, Vorschlag):** [kritische Zweitprüfung](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md) identifiziert Mehrdeutigkeiten in Sammelzeilen und Verhältnismäßigkeit. Prüflistenkandidat und ursprüngliche Evidenz erhalten; vorgeschlagene Trennung der Evidenzergebnisse sowie risikoabhängige Anwendung vor Produktkorrekturen berücksichtigen. Kein neues Pflichtgate.

@@ -6,7 +6,7 @@
 
 ## Review and exact evidence
 
-- SDP [2852f1b](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/tree/2852f1b720b31a29c7690a3f5cb6e00cc0a386a7), Foundation 0.1; unchanged PIMS 0.4.0 [9c01dcb](https://github.com/Robin-Goerlach/SASD-PIMS/tree/9c01dcbf26f3f0b62a6dc3f64c67cb25dcf83ad). Depth C: search/filter, select exact project, edit, archive, return, reactivate; persistent data integrity. Retain the native master/detail and modal editor unless a concrete change is justified.
+- SDP [2852f1b](https://github.com/Robin-Goerlach/SASD-Screen-Design-Philosophy/tree/2852f1b720b31a29c7690a3f5cb6e00cc0a386a7), Foundation 0.1; unchanged PIMS 0.4.0 [9c01dcb](https://github.com/Robin-Goerlach/SASD-PIMS/tree/9c01dcbf26f3f0b62a6dc3f564c67cb25dcf83ad). Depth C: search/filter, select exact project, edit, archive, return, reactivate; persistent data integrity. Retain the native master/detail and modal editor unless a concrete change is justified.
 - Completed product record: [English](https://github.com/Robin-Goerlach/SASD-PIMS/blob/3408e735aeeaab5f3cf9cdb852bac5b3915f50b1/docs/testing/SDP-PRODUCT-TRANSFER-2026-12-26.md) / [German](https://github.com/Robin-Goerlach/SASD-PIMS/blob/3408e735aeeaab5f3cf9cdb852bac5b3915f50b1/docs/testing/SDP-PRODUCT-TRANSFER-2026-12-26.de.md), documentation-only [PIMS PR #9](https://github.com/Robin-Goerlach/SASD-PIMS/pull/9), not merged. Exact diagnostic [commit 10e2cda](https://github.com/Robin-Goerlach/SASD-PIMS/commit/10e2cda172fa5632dd597747014289da21b0c8fc), [draft PR #8](https://github.com/Robin-Goerlach/SASD-PIMS/pull/8), only test files, **do not merge unchanged**.
 - [Windows Quality run 51993874192](https://github.com/Robin-Goerlach/SASD-PIMS/actions/runs/51993874192), job 160758124619: Windows Server 2025 x64, SDK 10.0.300, Release build success, 0 warnings/errors; 129/131 passed, two failed assertions, no skips. [Historical main run 49239569855](https://github.com/Robin-Goerlach/SASD-PIMS/actions/runs/49239569855): 126/126. Actual product use cases, SQLite and WinForms STA controls, with synthetic fixtures and no user data. D/P/T/N evidence as distinguished in product report; no U or independent reviewer. No simulated browser result counted as native evidence.
 
@@ -29,3 +29,6 @@ Next individual step: owner authorizes targeted PIMS corrections and regression 
 
 
 **SDP documentation verification:** 6/6 repository structural checks and 113/113 non-browser model checks passed locally (119 total); no browser suite rerun for this documentary-only follow-up. Both language editions added; original tasks, principles, decisions and gate identifiers preserved.
+
+
+**Critical second review:** [review and proposed dispositions](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) qualifies the initial conclusions, corrects the actual PIMS revision reference, and links the corrected product report. Historic evidence and original counts retained; no new product test or remediation.
