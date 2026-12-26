@@ -63,3 +63,7 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 ## Ergänzender technischer Nachweis zu SDP-PAT-03 und SDP-PAT-04
 
 [RM-16-Auftragssteuerung](JOB-CONTROL.de.md) unterscheidet Fortschritt und Erfolg, ausstehende/erfüllte Stoppabsicht und bewahrt Auftrag/Ergebnisse bei Pause und Fortsetzung. 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-02 und SDP-PAT-03
+
+[RM-17-Meldungsmanagement](NOTICE-MANAGEMENT.de.md) unterscheidet Informationen, Warnungen und Sperren, erhält notwendige Zustände und stellt Aufmerksamkeit nach Eskalation wieder her. 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.

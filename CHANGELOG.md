@@ -1,5 +1,11 @@
 # Changelog
 
+## In progress — RM-17 candidate (2026-12-26)
+
+- [Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md) as proposed follow-on milestone: information/warning/blocker state, distinct acknowledgement and resolution, scoped attention, revisions, explicit return and draft retention; 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-17 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
 ## In progress — RM-16 candidate (2026-12-26)
 
 - [Controlled interruption and resumption of long-running jobs](guidelines/JOB-CONTROL.md) as proposed follow-on milestone: fixed job scope, confirmed progress, cooperative pause/cancel, retained partial effects, read-only reconciliation without automatic resumption; 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. Initial narrow-layout failure and correction documented.

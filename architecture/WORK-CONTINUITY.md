@@ -82,3 +82,7 @@ The simulation calculates placement. Native monitor events, scaling and multi-wi
 ## Complementary job and progress contract (RM-16)
 
 [Controlled interruption and resumption of long-running jobs](../guidelines/JOB-CONTROL.md) extends continuity to longer jobs with stable identity and safe step boundaries. Pause/cancel requested is distinct from confirmed, result and progress stay attached to job. No promise of rollback or automatic resumption. Actual workers, durable checkpoints, authorization and lifecycle remain product service responsibilities.
+
+## Complementary notice and context contract (RM-17)
+
+[Context-sensitive notification, warning and error management](../guidelines/NOTICE-MANAGEMENT.md) extends continuity with stable condition identity, revision matching, target-scoped gate and explicit context navigation. Acknowledgement and deferral are not domain resolution; escalation restores attention. Route to affected project retains local drafts. Actual delivery, origin, authorization and durable reconciliation remain product service responsibilities.

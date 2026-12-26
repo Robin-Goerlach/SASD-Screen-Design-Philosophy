@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-17-Kandidat (26.12.2026)
+
+- [Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md) als vorgeschlagener Folgemeilenstein: Informations-/Warnungs-/Sperrstatus, getrennte Kenntnisnahme und Klärung, kontextbezogene Aufmerksamkeit, Revisionen, explizite Rückkehr und Erhalt von Entwürfen; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-17-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
 ## In Arbeit — RM-16-Kandidat (26.12.2026)
 
 - [Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md) als vorgeschlagener Folgemeilenstein: fester Auftragsumfang, bestätigter Fortschritt, kooperative Pause/Abbruch, Erhalt von Teilwirkungen, lesende Klärung ohne automatische Fortsetzung; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Ersten schmalen Layoutfehler und Korrektur dokumentiert.

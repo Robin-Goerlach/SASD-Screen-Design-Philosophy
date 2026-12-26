@@ -34,7 +34,9 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Meilensteinkandidat:** [RM-15 — Sichere Rücknahme bestätigter Aktionen](guidelines/ACTION-REVERSAL.de.md). Technisch und dokumentarisch bearbeitet; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
 
-**Neuer Meilensteinkandidat:** [RM-16 — Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md). Technisch und dokumentarisch bearbeitet; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+**Meilensteinkandidat:** [RM-16 — Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md). Technisch und dokumentarisch bearbeitet; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+
+**Neuer Meilensteinkandidat:** [RM-17 — Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md). Technisch und dokumentarisch bearbeitet; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
 
 ## Dokumentation und Forschung
 
@@ -91,6 +93,8 @@ Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser ö
 - [Sichere Rücknahme bestätigter Aktionen](examples/rm-15/SASD-RM-15-Aktionsruecknahme.html) — zusätzlich [Modellskript](examples/rm-15/reversal-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 - [Kontrollierte Auftragssteuerung](examples/rm-16/SASD-RM-16-Auftragssteuerung.html) — zusätzlich [Modellskript](examples/rm-16/job-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Situationsgerechtes Meldungsmanagement](examples/rm-17/SASD-RM-17-Meldungsmanagement.html) — zusätzlich [Modellskript](examples/rm-17/notice-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 ## Arbeitsmodell
 

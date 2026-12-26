@@ -82,3 +82,7 @@ Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung
 ## Ergänzender Auftrags- und Fortschrittsvertrag (RM-16)
 
 [Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](../guidelines/JOB-CONTROL.de.md) überträgt Kontinuität auf länger laufende Aufträge mit stabiler Identität und sicheren Schrittgrenzen. Pause/Abbruch angefordert ist von bestätigt getrennt, Ergebnis und Fortschritt bleiben am Auftrag. Keine Zusicherung von Rollback oder automatischer Fortsetzung. Echter Worker, dauerhafte Checkpoints, Berechtigungen und Lebenszyklus bleiben Produktdienstverantwortung.
+
+## Ergänzender Meldungs- und Kontextvertrag (RM-17)
+
+[Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](../guidelines/NOTICE-MANAGEMENT.de.md) ergänzt Kontinuität um stabile Bedingungsidentität, Revisionsabgleich, zielbezogene Sperre und explizite Kontextnavigation. Kenntnisnahme und Zurückstellen sind keine fachliche Klärung; neue Eskalation stellt Aufmerksamkeit her. Weg zu betroffenem Projekt erhält lokale Entwürfe. Tatsächliche Zustellung, Herkunft, Berechtigung und dauerhafte Klärung bleiben Produktdienstverantwortung.
