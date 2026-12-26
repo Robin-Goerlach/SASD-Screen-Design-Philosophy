@@ -73,6 +73,24 @@ async function recover(page, data, { collapsed } = {}) {
   assert.equal(await page.getByRole("alert").innerText(), "");
 }
 
+// Chromium's accessibility tree is distinct from Playwright's role selector:
+// an inert subtree may still match the latter. Verify the exact DOM node
+// through the browser's accessibility protocol, including the positive baseline.
+async function assertReferenceInAccessibilityTree(page, expected) {
+  const session = await page.context().newCDPSession(page);
+  try {
+    const { root } = await session.send("DOM.getDocument");
+    const { nodeId } = await session.send("DOM.querySelector", { nodeId: root.nodeId, selector: "#reference" });
+    assert.ok(nodeId, "reference DOM node must exist");
+    const { node } = await session.send("DOM.describeNode", { nodeId });
+    const { nodes } = await session.send("Accessibility.getFullAXTree");
+    const exposed = nodes.some(item => item.backendDOMNodeId === node.backendNodeId && !item.ignored);
+    assert.equal(exposed, expected, "reference field exposure in Chromium AX tree");
+  } finally {
+    await session.detach();
+  }
+}
+
 async function run(browser, variant) {
   const page = await browser.newPage({ viewport: { width: 1100, height: 760 } });
   const errors = [];
@@ -89,16 +107,20 @@ async function run(browser, variant) {
   }
   await page.locator("#reference").focus();
   assert.equal(await page.locator("#reference").inputValue(), data.reference);
+  await assertReferenceInAccessibilityTree(page, true);
   const scroll = await page.evaluate(() => window.scrollY);
   await page.keyboard.press("Alt+Shift+KeyP");
   assert.equal(await page.locator("#workspace").getAttribute("inert"), "");
   await focused(page, "pause-heading");
-  assert.equal(await page.getByRole("textbox", { name: "Lieferreferenz" }).count(), 0);
+  await assertReferenceInAccessibilityTree(page, false);
+  await page.evaluate(() => document.getElementById("reference").focus());
+  await focused(page, "pause-heading");
   await page.clock.fastForward(29_000);
   assert.equal(await page.locator("#resume").isDisabled(), true);
   await page.clock.fastForward(1_100);
   await page.locator("#resume").press("Enter");
   await focused(page, "reference");
+  await assertReferenceInAccessibilityTree(page, true);
   assert.equal(await page.evaluate(() => window.scrollY), scroll);
   assert.equal(await page.locator("#quantity").inputValue(), data.quantity);
   assert.equal(await page.locator("#delivery").isVisible(), true);
