@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RM-15 – Sichere Aktionsrücknahme</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#172938;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:clamp(12px,3vw,32px)}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}h2{font-size:1.15rem;margin:0 0 .6rem}p{margin:.5rem 0}section{background:white;border:1px solid #c5ced5;border-radius:8px;padding:1rem;margin:1rem 0}button,input,select{font:inherit;max-width:100%;padding:.45rem .7rem;border:1px solid #6c8494;border-radius:5px;background:white;color:#172938}button{cursor:pointer}button:disabled{opacity:.6;cursor:default}button.primary{background:#154f6c;color:white}:focus-visible{outline:3px solid #146f96;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}label{display:block}input{width:100%;min-width:0}.query{flex:1;min-width:0}ul{padding:0;list-style:none}li{padding:.75rem 0;border-top:1px solid #d6dee4;overflow-wrap:anywhere;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem}li div{flex:1;min-width:0}.meta{font-size:.92rem;color:#395366}#preview{border:2px solid #154f6c}#last{border-left:4px solid #154f6c;padding-left:.6rem}details{margin-top:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}#notice{min-height:1.5em}
+</style></head>
+<body><main>
+<h1>Sichere Aktionsrücknahme</h1>
+<p>Eine bestätigte Archivierung gezielt reaktivieren. Andere Änderungen bleiben erhalten.</p>
+<section aria-labelledby="history-heading"><h2 id="history-heading">Archivierungsbelege</h2>
+<form id="search" class="controls"><div class="query"><label for="query">Belege nach Projekt suchen</label><input id="query" type="search"></div><button id="submit" type="submit">Suchen</button><button type="button" id="refresh">Stand aktualisieren</button></form>
+<p id="scope"></p><ul id="rows"></ul>
+</section>
+<section id="preview" aria-labelledby="preview-heading" hidden><h2 id="preview-heading">Reaktivierung bestätigen</h2><p id="target"></p><p>Die aktuelle Revision muss unverändert sein. Reaktivierung erzeugt eine neue Revision; sie ist keine Rücksetzung des Datenbestands.</p><div class="controls"><button id="cancel">Abbrechen</button><button id="confirm" class="primary">Reaktivierung beauftragen</button></div></section>
+<section aria-labelledby="result-heading"><h2 id="result-heading" tabindex="-1">Letzter Rücknahmeauftrag</h2><p id="pending" hidden></p><p id="last">Noch kein Auftrag.</p><p id="notice" role="status" aria-atomic="true"></p></section>
+<section aria-labelledby="test-heading"><h2 id="test-heading">Teststeuerung (nur Muster)</h2><p>Simulierte Dienstantwort getrennt vom tatsächlichen Modellzustand. Keine echte Datenbank.</p>
+<label for="mode">Nächster Auftrag</label><select id="mode"><option value="normal">Normal</option><option value="conflict">Zwischenzeitliche Änderung</option><option value="deny">Berechtigung entzogen</option><option value="lost">Antwort verloren</option><option value="wrong">Falsches Ziel im Beleg</option></select>
+<button id="deliver" disabled>Dienst ausführen / Antwort zustellen</button>
+<details><summary>Testorakel: gespeicherter Modellzustand</summary><pre id="oracle"></pre></details>
+</section>
+</main><script src="reversal-model.js"></script><script>
+'use strict';
+const m=Reversal.create(), $=id=>document.getElementById(id);
+const labels={eligible:'Rücknahme möglich',confirmed:'Bestätigt',rejected:'Abgelehnt',unknown:'Ungeklärt – keine erneute Rücknahme',conflict:'Revisionskonflikt – neu prüfen',restored:'Reaktivierung bestätigt',missing:'Nicht vorhanden'};
+let notice='';
+function render(focusId){
+  const v=m.view();$('scope').textContent=v.rows.length+' Belege · '+(v.filter?'Suche: '+v.filter:'Alle Belege');
+  $('rows').replaceChildren();
+  for(const r of v.rows){
+    const li=document.createElement('li'), info=document.createElement('div'), title=document.createElement('strong'), meta=document.createElement('p'), state=document.createElement('p'), bt=document.createElement('button');
+    li.dataset.receipt=r.id;title.textContent=r.record.name+' ('+r.target+')'; meta.className='meta';
+    meta.textContent='Beleg '+r.id+' · Archivierung: '+labels[r.outcome]+' · Stand: Revision '+r.record.revision+', '+(r.record.archived?'archiviert':'aktiv');
+    state.textContent=labels[r.eligibility];state.className='state';info.append(title,meta,state);bt.id='prepare-'+r.id;bt.textContent='Rücknahme prüfen';bt.setAttribute('aria-label','Rücknahme prüfen: '+r.target+' ('+r.id+')');bt.disabled=!!v.pending||r.eligibility!=='eligible';
+    bt.addEventListener('click',()=>{if(m.prepare(r.id)){notice='Ziel zur Prüfung ausgewählt.';render('cancel');}});li.append(info,bt);$('rows').append(li);
+  }
+  $('preview').hidden=!v.preview;
+  $('target').textContent=v.preview?v.preview.name+' ('+v.preview.target+'), Archivierungsbeleg '+v.preview.originalId+', erwartete Revision '+v.preview.expected:'';
+  $('pending').hidden=!v.pending;$('pending').textContent=v.pending?'Ausstehend: '+v.pending.commandId+' / '+v.pending.target:'';
+  $('last').textContent=v.last?v.last.commandId+' · '+v.last.target+' · '+labels[v.last.status]:'Noch kein Auftrag.';
+  $('notice').textContent=notice;
+  for(const id of ['query','submit','refresh','mode'])$(id).disabled=!!v.pending;
+  $('deliver').disabled=!v.pending;
+  $('oracle').textContent=v.oracle.map(r=>r.id+' · Revision '+r.revision+' · '+(r.archived?'archiviert':'aktiv')).join('\n');
+  if(focusId)$(focusId)?.focus();
+}
+$('search').addEventListener('submit',e=>{e.preventDefault();if(m.setFilter($('query').value)){notice='Suchumfang angewendet.';render('query');}});
+$('refresh').onclick=()=>{if(m.refresh()){notice='Stand aktualisiert; Vorschau verworfen.';render('refresh');}};
+$('cancel').onclick=()=>{const id=m.view().preview?.originalId;if(m.cancel()){notice='Abgebrochen; keine Änderung.';render('prepare-'+id);}};
+$('confirm').onclick=()=>{if(m.confirm()){notice='Auftrag ausstehend; keine Erfolgsbestätigung.';render('result-heading');}};
+let mode='normal';$('mode').onchange=()=>{mode=$('mode').value;};
+$('deliver').onclick=()=>{const c=m.view().pending;if(!c)return;
+ if(mode==='conflict')m.concurrentEdit(c.target);if(mode==='deny')m.deny(c.target);
+ m.settle(c,m.execute(c,mode));notice='Antwort verarbeitet. '+labels[m.view().last.status]+'.';render('result-heading');};
+render();
+</script></body></html>

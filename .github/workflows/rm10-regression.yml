@@ -6,6 +6,7 @@ on:
       - test/rm-12-context-integrity-2026-12-26
       - test/rm-13-uncertain-operation-2026-12-26
       - test/rm-14-batch-scope-2026-12-26
+      - test/rm-15-action-reversal-2026-12-26
     paths:
       - '.github/workflows/rm10-regression.yml'
       - 'examples/**/check-*.cjs'
@@ -13,6 +14,7 @@ on:
       - 'examples/rm-12/*.js'
       - 'examples/rm-13/*.js'
       - 'examples/rm-14/*.js'
+      - 'examples/rm-15/*.js'
   workflow_dispatch:
 permissions:
   contents: read
