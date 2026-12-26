@@ -32,3 +32,8 @@ Die W3C-Hinweise in SRC-004 dienen als Grundlage für Beschriftung, Fehlermeldun
 Die [HTML-Testfassung](../examples/rm-06/SASD-RM-06-Validierungsvergleich.html) verwendet denselben Formularkern für beide Varianten. Die [Playwright-Prüfung](../examples/rm-06/check-validation-timing.cjs) bestand in Chromium 158.0.8127.0 bei 1.100 und 320 CSS-Pixeln mit X und Y. Während der Eingabe blieb das Feld in beiden neutral. Beim Verlassen erschien der erste Feldfehler nur in B. Beide Varianten zeigten beim Speicherversuch dieselbe Fehlerzusammenfassung und behielten die Notiz bis nach der Korrektur. Der Durchlauf nutzte sowohl einen Zeiger als auch Tastaturbedienung.
 
 Mit installiertem Playwright und Chromium lässt sich der Ablauf über `node examples/rm-06/check-validation-timing.cjs` wiederholen. Optional zeigt `SDP_CHROMIUM_PATH` auf dessen ausführbare Datei. Der Probelauf hat keine Präferenz, Unsicherheit oder empfundene Unterbrechung gemessen. Die freiwillige Untersuchung und gesprochene Assistenzmeldungen sind offen.
+
+
+## Tatsächliche Produktfolgeprüfung — 26.12.2026 (Kandidat)
+
+[Erste PIMS-Transferprüfung](PIMS-PRODUCT-TRANSFER-2026-12-26.de.md): SDP-PAT-01/04 und RM-12/13 besitzen nun begrenzte tatsächliche technische Produktevidenz, einschließlich zweier reproduzierbarer negativer nativer Steuerelementbefunde und Charakterisierung eines mehrdeutigen Schreibausgangs. H-C03/05/06/08 bleiben Hypothesen; kein U, keine manuelle native/Assistenzprüfung oder Nachweis geringeren Aufwands. Positive Domänensicherungen und negative Befunde erhalten; keine Eigentümerfreigabe oder Gate-Schließung.

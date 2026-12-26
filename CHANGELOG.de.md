@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## Kandidat — kritische Transferprüfung vor PIMS-Überarbeitung (26.12.2026)
+
+- [Kritische Zweitprüfung](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md): 14 Prüfbefunde und minimale Alternativen, ursprüngliche PIMS-Evidenz präzisiert, fehlerhafte PIMS-Baseline-Links korrigiert und Engineering-Invarianten von ergonomischem Nutzen getrennt. Kein neuer PIMS-Test, Produktcodeänderung, RM, Gate-Abschluss oder normative Entscheidung.
+
+## Kandidat — erste tatsächliche PIMS-Produkttransferprüfung (26.12.2026)
+
+- [PIMS-Transferevidenz](research/PIMS-PRODUCT-TRANSFER-2026-12-26.de.md): alle 15 Kriterien; Windows 129/131, zwei reproduzierte fehlgeschlagene Kontextintegritätsassertionen, Mehrdeutigkeit nach simuliertem Commit-Fehler. Positive SQLite-/Revisionsevidenz erhalten. PIMS-Dokumentations-PR und separater roter Diagnoseentwurf; keine Produktkorrekturen. G10-04 und übrige ungelöste Gates offen, alle 74 Aufgaben unverändert; kein Release oder normative Übernahme.
+
 ## Integriert — RM-18 (26.12.2026)
 
 - PR #19 mit erhaltener Abstammung gemergt. [Merge- und Branchprüfung](decisions/RM-18-MERGE-REVIEW.de.md): 135/135 Dateien überprüft, 119/119 Nicht-Browsertests erneut bestanden, gehostete 23/23 Prüfscripte am unveränderten technischen Stand bestätigt; 19 Branches ohne exklusive Commits. Keine Löschung ausgeführt. Kein Release oder normative Übernahme.
