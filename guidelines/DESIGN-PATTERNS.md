@@ -67,3 +67,7 @@ Use these candidates in a design review when there is a concrete task or frictio
 ## Complementary technical evidence for SDP-PAT-02 and SDP-PAT-03
 
 [RM-17 notice management](NOTICE-MANAGEMENT.md) distinguishes information, warnings and blockers, preserves essential states and restores attention on escalation. 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## RM-18 cross-pattern consolidation
+
+The [contract review](../decisions/RM-18-READINESS.md) clarifies boundaries: SDP-PAT-01/04 preserve context without changing confirmed identity, SDP-PAT-03 separates state from receipt and cancellation from compensation, SDP-PAT-02/05 retain important status and stable accessible defaults. Use the [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md); no sixth pattern or evidence of product benefit added.

@@ -1,5 +1,13 @@
 # Changelog
 
+## In progress — RM-18 closeout candidate (2026-12-26)
+
+- [Readiness review](decisions/RM-18-READINESS.md) across both phases; cumulative ancestry #12–#18, reconciled contract boundaries, D-32 and open RM-10 gates preserved.
+- [Product transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md) with 15 IDs, checks before implementation, merge and release, evidence status and platform boundaries.
+- Reproduced RM-12 gap: new action possible after uncertain outcome. Add session-local target block and visible status, handle absent reply safely; no durable reconciliation invented. Ten cross-contract model and six structural tests; 23/23 scripts passed in hosted run, RM-12 now 8/8 browser walkthroughs. Workflow extended only by exact branch.
+- All 74 original tasks open; no product change, participant research, normative approval, rename or 1.0.
+
+
 ## In progress — RM-17 candidate (2026-12-26)
 
 - [Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md) as proposed follow-on milestone: information/warning/blocker state, distinct acknowledgement and resolution, scoped attention, revisions, explicit return and draft retention; 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed.

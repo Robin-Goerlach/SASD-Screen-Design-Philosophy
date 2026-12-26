@@ -198,3 +198,5 @@ After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) reco
 [RM-16 candidate](guidelines/JOB-CONTROL.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
 
 [RM-17 candidate](guidelines/NOTICE-MANAGEMENT.md) adds technical evidence relevant to SDP-020, SDP-021, SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-18 closeout candidate](decisions/RM-18-READINESS.md) consolidates the earlier evidence against unchanged IDs and adds [product transfer checks](templates/PRODUCT-TRANSFER-CHECKLIST.md). 23/23 scripts passed, including RM-12 uncertainty safeguard. No original task closes; actual product/assistive evidence, owner and research decisions remain.

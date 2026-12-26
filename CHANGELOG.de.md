@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-18-Abschlusskandidat (26.12.2026)
+
+- [Reifeprüfung](decisions/RM-18-READINESS.de.md) für beide Phasen; kumulative Abstammung #12–#18, erhobene Vertragsgrenzen, D-32 und offene RM-10-Gates bewahrt.
+- [Produkttransfer-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) mit 15 IDs, Prüfschritten vor Implementierung, Merge und Release, Nachweisstatus und Plattformgrenzen.
+- RM-12-Mangel reproduziert: erneute Aktion bei ungewissem Ausgang möglich. Sitzungslokale Zielsperre und sichtbaren Status ergänzen, fehlende Antwort sicher behandeln; keine dauerhafte Klärung erfunden. Zehn übergreifende Modell- und sechs Strukturtests; 23/23 Prüfscripte im gehosteten Lauf erfolgreich, RM-12 nun 8/8 Browserdurchgänge. Workflow nur um exakten Branch ergänzt.
+- Alle 74 Originalaufgaben offen; keine Produktänderung, Personenforschung, normative Freigabe, Namensänderung oder 1.0.
+
+
 ## In Arbeit — RM-17-Kandidat (26.12.2026)
 
 - [Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md) als vorgeschlagener Folgemeilenstein: Informations-/Warnungs-/Sperrstatus, getrennte Kenntnisnahme und Klärung, kontextbezogene Aufmerksamkeit, Revisionen, explizite Rückkehr und Erhalt von Entwürfen; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich.

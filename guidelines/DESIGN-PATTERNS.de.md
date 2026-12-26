@@ -67,3 +67,7 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 ## Ergänzender technischer Nachweis zu SDP-PAT-02 und SDP-PAT-03
 
 [RM-17-Meldungsmanagement](NOTICE-MANAGEMENT.de.md) unterscheidet Informationen, Warnungen und Sperren, erhält notwendige Zustände und stellt Aufmerksamkeit nach Eskalation wieder her. 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## RM-18 patternübergreifende Konsolidierung
+
+Die [Vertragsprüfung](../decisions/RM-18-READINESS.de.md) klärt Grenzen: SDP-PAT-01/04 bewahren Kontext ohne bestätigte Identität zu ändern, SDP-PAT-03 trennt Zustand vom Beleg und Abbruch von Kompensation, SDP-PAT-02/05 erhalten wichtige Status und stabile barrierefreie Vorgaben. [Transferprüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md) nutzen; kein sechstes Pattern oder Produktnutzen-Nachweis ergänzt.

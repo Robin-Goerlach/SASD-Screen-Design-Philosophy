@@ -85,3 +85,5 @@ Paper dry-run result: all eight classifications distinguish method, outcome and 
 All five documentary acceptance criteria addressed. Owner review of this proposed milestone and actual use in a native product review are still required before claiming that it works in practice. No original task closes automatically. The next individual practical step remains the RM-10 Windows/assistive-technology rehearsal; use this evidence convention for the handover. Define any subsequent RM only with an identified need and owner decision, not to bypass RM-10 gates.
 
 **RM-12 addendum:** [Context integrity](CONTEXT-INTEGRITY.md) addresses RC-05 in a synthetic check (12/12 model tests, 6/6 browser walkthroughs). PIMS risk still not reproduced natively; no product-wide success or defect claimed.
+
+**RM-18 addendum:** [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md) operationalizes this review across implementation, merge and release. Use the same evidence record, A/B/C depth and N findings. The [phase review](../decisions/RM-18-READINESS.md) contains synthetic technical evidence, not a completed product review; failed or missing evidence must remain visible.
