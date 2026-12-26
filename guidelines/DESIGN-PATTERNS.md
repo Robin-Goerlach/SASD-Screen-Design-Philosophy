@@ -47,3 +47,7 @@ Use these candidates in a design review when there is a concrete task or frictio
 ## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-04
 
 [RM-12 context integrity](CONTEXT-INTEGRITY.md) checks delayed replies, stable action identity, revision conflicts and restoration of the current scope in a synthetic catalog. 12/12 model tests and 6/6 new browser walkthroughs passed. Complementary candidate, not an accepted sixth pattern or evidence of native ergonomics or real service security.
+
+## Complementary technical evidence for SDP-PAT-03 and SDP-PAT-04
+
+[RM-13 operation outcome](UNCERTAIN-OPERATION.md) distinguishes lost reply, confirmed success, definitive rejection and unresolved outcome; checks receipt lookup and explicit identical replay under the mock contract (15/15 model tests, 6/6 browser walkthroughs). No additional accepted pattern, production transaction guarantee or demonstrated trust/effort improvement.

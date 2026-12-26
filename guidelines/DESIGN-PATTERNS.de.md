@@ -47,3 +47,7 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 ## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-04
 
 [RM-12-Kontextintegrität](CONTEXT-INTEGRITY.de.md) prüft in einem synthetischen Katalog verspätete Antworten, stabile Aktionsidentität, Revisionskonflikte und aktuelle Geltungsbereichswiederherstellung. 12/12 Modelltests und 6/6 neue Browserdurchgänge bestanden. Ergänzender Kandidat, kein sechstes angenommenes Muster und kein Nachweis nativer Ergonomie oder realer Dienstsicherheit.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-03 und SDP-PAT-04
+
+[RM-13-Aktionsausgang](UNCERTAIN-OPERATION.de.md) trennt verlorene Antwort, bestätigten Erfolg, endgültige Ablehnung und ungeklärten Zustand; prüft Belegabfrage und ausdrücklich identische Wiederzustellung unter Mustervertrag (15/15 Modelltests, 6/6 Browserdurchgänge). Kein weiteres angenommenes Muster, keine produktive Transaktionsgarantie oder nachgewiesene Vertrauens-/Aufwandsverbesserung.

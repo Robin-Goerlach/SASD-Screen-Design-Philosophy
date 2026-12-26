@@ -66,3 +66,7 @@ The simulation calculates placement. Native monitor events, scaling and multi-wi
 ## Complementary asynchronous context contract (RM-12)
 
 [Context integrity](../guidelines/CONTEXT-INTEGRITY.md) extends draft/revision continuity with request generations, stable action target binding and reload of current scope after a confirmed action. This is a technically checked synthetic candidate; atomic persistence, permissions and conflict handling remain product-service responsibilities.
+
+## Complementary unconfirmed operation outcome contract (RM-13)
+
+[Unconfirmed operation outcome](../guidelines/UNCERTAIN-OPERATION.md) extends draft and context continuity with immutable action ID, separate receipt lookup and explicitly permitted identical replay only. Synthetic candidate; atomic/durable effect and receipt, authorization and restart recovery remain product-service responsibilities.

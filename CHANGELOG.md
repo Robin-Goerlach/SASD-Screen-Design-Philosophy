@@ -1,5 +1,11 @@
 # Changelog
 
+## In progress — RM-13 candidate (2026-12-26)
+
+- [Unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md) as proposed follow-on milestone: receipt/replay contract, local note mock, shared model; 15/15 new model tests, 6/6 new browser walkthroughs and 11/11 prior scripts successful.
+- Extended existing targeted GitHub Actions workflow for exact RM-13 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
 ## In progress — RM-12 candidate (2026-12-26)
 
 - [Context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md) as proposed follow-on milestone: state contract, local catalog, shared model, 12/12 model tests, 6/6 new browser walkthroughs and 9/9 older scripts successful.

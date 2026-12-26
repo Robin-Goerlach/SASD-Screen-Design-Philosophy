@@ -188,3 +188,5 @@ After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) reco
 [RM-11 candidate](guidelines/REVIEW-EVIDENCE-PRACTICE.md) supplements optional evidence handover; no new obligation and no change to original tasks.
 
 [RM-12 candidate](guidelines/CONTEXT-INTEGRITY.md) adds technical evidence relevant to SDP-024, SDP-026 and SDP-027 (12/12 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Native product/assistive evidence pending.
+
+[RM-13 candidate](guidelines/UNCERTAIN-OPERATION.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026 and SDP-028 (15/15 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Durable service and actual ergonomic/assistive evidence pending.

@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-13-Kandidat (26.12.2026)
+
+- [Unbestätigter Aktionsausgang](guidelines/UNCERTAIN-OPERATION.de.md) als vorgeschlagener Folgemeilenstein: Beleg-/Wiederzustellungsvertrag, lokales Prüfvermerkmuster, gemeinsames Modell; 15/15 neue Modelltests, 6/6 neue Browserdurchgänge und 11/11 bisherige Skripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-13-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
 ## In Arbeit — RM-12-Kandidat (26.12.2026)
 
 - [Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md) als vorgeschlagener Folgemeilenstein: Zustandsvertrag, lokaler Katalog, gemeinsames Modell, 12/12 Modelltests, 6/6 neue Browserdurchgänge und 9/9 ältere Skripte erfolgreich.

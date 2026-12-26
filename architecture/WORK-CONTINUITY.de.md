@@ -66,3 +66,7 @@ Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung
 ## Ergänzender asynchroner Kontextvertrag (RM-12)
 
 [Kontextintegrität](../guidelines/CONTEXT-INTEGRITY.de.md) ergänzt die Entwurfs-/Revisionskontinuität um Anfragegenerationen, stabile Aktionszielbindung und Neuladen des aktuellen Umfangs nach einer bestätigten Aktion. Dies ist ein technisch geprüfter synthetischer Kandidat; atomare Persistenz, Rechte und Konfliktbehandlung bleiben Verantwortung des Produktdienstes.
+
+## Ergänzender Vertrag bei unbestätigtem Aktionsausgang (RM-13)
+
+[Unbestätigter Aktionsausgang](../guidelines/UNCERTAIN-OPERATION.de.md) ergänzt Entwurfs- und Kontextkontinuität um unveränderliche Aktions-ID, getrennte Belegabfrage und nur ausdrücklich erlaubte identische Wiederzustellung. Synthetischer Kandidat; atomare/dauerhafte Wirkung und Beleg, Berechtigung und Neustartwiederaufnahme bleiben Produktdienstverantwortung.
