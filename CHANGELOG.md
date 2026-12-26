@@ -1,5 +1,9 @@
 # Changelog
 
+## Candidate — first actual PIMS product-transfer review (2026-12-26)
+
+- [PIMS transfer evidence](research/PIMS-PRODUCT-TRANSFER-2026-12-26.md): all 15 criteria; Windows 129/131, two reproduced failed context-integrity assertions, ambiguity after simulated commit failure. Positive SQLite/revision evidence retained. PIMS documentation PR and separate red diagnostic draft; no product corrections. G10-04 and other unresolved gates remain open, all 74 tasks unchanged; no release or normative adoption.
+
 ## Integrated — RM-18 (2026-12-26)
 
 - PR #19 merged with ancestry preserved. [Merge and branch audit](decisions/RM-18-MERGE-REVIEW.md): 135/135 files verified, 119/119 non-browser tests rerun successfully, hosted 23/23 scripts confirmed at unchanged technical revision; 19 branches without unique commits. No deletion performed. No release or normative adoption.

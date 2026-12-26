@@ -32,3 +32,8 @@ The W3C guidance in SRC-004 informs labels, errors and status messages. The Barg
 The [HTML comparison](../examples/rm-06/SASD-RM-06-Validierungsvergleich.html) uses the same form logic for both variants. The [Playwright check](../examples/rm-06/check-validation-timing.cjs) passed in Chromium 158.0.8127.0 at 1,100 and 320 CSS pixels for X and Y. Both kept the field neutral during typing. Only B first showed the inline error on leaving the field. Both showed the same summary on save and preserved the note through correction. The check used pointer and keyboard input.
 
 With Playwright and Chromium installed, run `node examples/rm-06/check-validation-timing.cjs`. Optionally set `SDP_CHROMIUM_PATH` to its executable. The dry run supplies no measure of preference, uncertainty or perceived interruption. A voluntary study and spoken assistive output remain open.
+
+
+## Actual product follow-up — 2026-12-26 (candidate)
+
+[First PIMS transfer review](PIMS-PRODUCT-TRANSFER-2026-12-26.md): SDP-PAT-01/04 and RM-12/13 now have bounded actual product technical evidence, including two reproducible negative native control results and an ambiguous write-outcome characterization. H-C03/05/06/08 remain hypotheses; no U, manual native/assistive test or proof of lower effort. Retain both positive domain safeguards and negative findings; no owner approval or gate closure.
