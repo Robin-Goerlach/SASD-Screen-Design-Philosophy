@@ -1,5 +1,11 @@
 # Changelog
 
+## In progress — RM-14 candidate (2026-12-26)
+
+- [Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md) as proposed follow-on milestone: fixed scope, cross-page selection, immutable target/revision list, per-target results and local unresolved-ID lock; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-14 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
 ## In progress — RM-13 candidate (2026-12-26)
 
 - [Unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md) as proposed follow-on milestone: receipt/replay contract, local note mock, shared model; 15/15 new model tests, 6/6 new browser walkthroughs and 11/11 prior scripts successful.

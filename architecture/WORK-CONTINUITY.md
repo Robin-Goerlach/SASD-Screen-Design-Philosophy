@@ -70,3 +70,7 @@ The simulation calculates placement. Native monitor events, scaling and multi-wi
 ## Complementary unconfirmed operation outcome contract (RM-13)
 
 [Unconfirmed operation outcome](../guidelines/UNCERTAIN-OPERATION.md) extends draft and context continuity with immutable action ID, separate receipt lookup and explicitly permitted identical replay only. Synthetic candidate; atomic/durable effect and receipt, authorization and restart recovery remain product-service responsibilities.
+
+## Complementary selection and batch action contract (RM-14)
+
+[Explicit selection scope and safe batch actions](../guidelines/BATCH-SCOPE.md) extends stable identity to multiple records in one submitted search scope. Selection persists across pages and is cleared by filter change/refresh; confirmation binds exact IDs and revisions. Per-target results, unresolved IDs locked in the mock. Authorization, real processing and durable reconciliation remain product service responsibilities.

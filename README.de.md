@@ -28,7 +28,9 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Meilensteinkandidat:** [RM-12 — Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md). Technisch und dokumentarisch bearbeitet; 12 Modelltests und sechs neue Browserdurchgänge erfolgreich. Inhaberprüfung und native Erprobung offen.
 
-**Neuer Meilensteinkandidat:** [RM-13 — Unbestätigter Aktionsausgang](guidelines/UNCERTAIN-OPERATION.de.md). Technisch und dokumentarisch bearbeitet; 15 Modelltests und sechs neue Browserdurchgänge erfolgreich. Dauerhafter Dienst, native Erprobung und Inhaberprüfung offen.
+**Meilensteinkandidat:** [RM-13 — Unbestätigter Aktionsausgang](guidelines/UNCERTAIN-OPERATION.de.md). Technisch und dokumentarisch bearbeitet; 15 Modelltests und sechs neue Browserdurchgänge erfolgreich. Dauerhafter Dienst, native Erprobung und Inhaberprüfung offen.
+
+**Neuer Meilensteinkandidat:** [RM-14 — Expliziter Auswahlumfang und sichere Sammelaktionen](guidelines/BATCH-SCOPE.de.md). Technisch und dokumentarisch bearbeitet; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
 
 ## Dokumentation und Forschung
 
@@ -79,6 +81,8 @@ Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser ö
 - [Kontextintegrität bei asynchroner Suche und Archivierung](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — zusätzlich [Modellskript](examples/rm-12/context-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 - [Unbestätigter Aktionsausgang und identische Wiederzustellung](examples/rm-13/SASD-RM-13-Ungewisser-Speicherausgang.html) — zusätzlich [Modellskript](examples/rm-13/operation-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Expliziter Auswahlumfang und sichere Sammelaktionen](examples/rm-14/SASD-RM-14-Sammelaktionen.html) — zusätzlich [Modellskript](examples/rm-14/batch-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 ## Arbeitsmodell
 

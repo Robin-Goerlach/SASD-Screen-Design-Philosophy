@@ -70,3 +70,7 @@ Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung
 ## Ergänzender Vertrag bei unbestätigtem Aktionsausgang (RM-13)
 
 [Unbestätigter Aktionsausgang](../guidelines/UNCERTAIN-OPERATION.de.md) ergänzt Entwurfs- und Kontextkontinuität um unveränderliche Aktions-ID, getrennte Belegabfrage und nur ausdrücklich erlaubte identische Wiederzustellung. Synthetischer Kandidat; atomare/dauerhafte Wirkung und Beleg, Berechtigung und Neustartwiederaufnahme bleiben Produktdienstverantwortung.
+
+## Ergänzender Auswahl- und Sammelaktionsvertrag (RM-14)
+
+[Expliziter Auswahlumfang und sichere Sammelaktionen](../guidelines/BATCH-SCOPE.de.md) überträgt stabile Identität auf mehrere Datensätze im bestätigten Suchumfang. Die Auswahl ist seitenübergreifend, bei Filterwechsel/Refresh verworfen; Bestätigung bindet exakte IDs und Revisionen. Je Ziel getrennte Ergebnisse, ungeklärte IDs im Muster gesperrt. Berechtigungen, reale Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.

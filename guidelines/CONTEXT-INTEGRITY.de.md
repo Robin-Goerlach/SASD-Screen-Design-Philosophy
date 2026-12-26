@@ -92,3 +92,5 @@ Vorhandenen gezielten Workflow um exakten Testbranch und relevante Dateien erwei
 Nächste konkrete Praxisaufgabe: offener nativer RM-10-Windows-/Hilfsmitteldurchgang mit RM-11-Verfahren und diesem konkreten asynchronen Szenario. Kein Release 1.0; keine Originalaufgabe abgeschlossen. Spätere RM-Nummern bleiben bis zu konkretem Folgebedarf unbelegt.
 
 **Nachtrag RM-13:** [Unbestätigter Aktionsausgang](UNCERTAIN-OPERATION.de.md) vertieft die ungewisse Antwort aus CI-10 durch separates synthetisches Beleg-/Wiederzustellungsmodell (15/15 Modelltests, 6/6 Browserdurchgänge). Kein blindes Wiederholen; optional ausdrücklich identische Wiederzustellung nur bei geprüftem Dienstvertrag. Reale Persistenz und Dienstnachweis offen.
+
+**RM-14-Ergänzung:** [Expliziter Auswahlumfang und sichere Sammelaktionen](BATCH-SCOPE.de.md) erweitert die Zielbindung auf mehrere stabile IDs, mit Verwerfen der Auswahl bei Umfangsänderung und zielbezogenen Belegen. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Kein Rückschluss aus aktuellem Listenstand auf unbestätigten Aktionsausgang; dauerhafte Klärung offen.

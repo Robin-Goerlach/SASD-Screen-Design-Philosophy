@@ -92,3 +92,5 @@ The existing targeted workflow is extended for this exact test branch and releva
 Next concrete practical step: the pending RM-10 native Windows/assistive test with the RM-11 procedure and this specific async scenario. No release 1.0; no original task is closed. Later RM numbers remain unassigned until a concrete follow-on need.
 
 **RM-13 addendum:** [Unconfirmed operation outcome](UNCERTAIN-OPERATION.md) elaborates the uncertain reply in CI-10 with a separate synthetic receipt/replay model (15/15 model tests, 6/6 browser walkthroughs). No blind retry; optional explicit identical replay only under a verified service contract. Real persistence and service evidence pending.
+
+**RM-14 addendum:** [Explicit selection scope and safe batch actions](BATCH-SCOPE.md) extends target binding to multiple stable IDs, with scope-change selection invalidation and per-target receipts. 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. Current list state does not establish unconfirmed action outcome; durable reconciliation pending.

@@ -51,3 +51,7 @@ Use these candidates in a design review when there is a concrete task or frictio
 ## Complementary technical evidence for SDP-PAT-03 and SDP-PAT-04
 
 [RM-13 operation outcome](UNCERTAIN-OPERATION.md) distinguishes lost reply, confirmed success, definitive rejection and unresolved outcome; checks receipt lookup and explicit identical replay under the mock contract (15/15 model tests, 6/6 browser walkthroughs). No additional accepted pattern, production transaction guarantee or demonstrated trust/effort improvement.
+
+## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
+
+[RM-14 selection scope](BATCH-SCOPE.md) distinguishes matches, visible page, total selection and exact target confirmation. 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.

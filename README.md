@@ -28,7 +28,9 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Milestone candidate:** [RM-12 — context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md). Technical and documentary work completed; twelve model tests and six new browser walkthroughs passed. Owner review and native rehearsal pending.
 
-**New milestone candidate:** [RM-13 — unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md). Technical and documentary work completed; fifteen model tests and six new browser walkthroughs passed. Durable service/native rehearsal and owner review pending.
+**Milestone candidate:** [RM-13 — unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md). Technical and documentary work completed; fifteen model tests and six new browser walkthroughs passed. Durable service/native rehearsal and owner review pending.
+
+**New milestone candidate:** [RM-14 — Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. Owner and product/service/assistive review pending.
 
 ## Documentation and research
 
@@ -79,6 +81,8 @@ Download the examples as HTML files and open them locally in a browser.
 - [Context integrity during asynchronous search and archive](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — also download the [model script](examples/rm-12/context-model.js) into the same local directory.
 
 - [Unconfirmed operation outcome and identical redelivery](examples/rm-13/SASD-RM-13-Ungewisser-Speicherausgang.html) — also download the [model script](examples/rm-13/operation-model.js) into the same local directory.
+
+- [Explicit selection scope and safe batch actions](examples/rm-14/SASD-RM-14-Sammelaktionen.html) — also download the [model script](examples/rm-14/batch-model.js) into the same local directory.
 
 ## Working model
 

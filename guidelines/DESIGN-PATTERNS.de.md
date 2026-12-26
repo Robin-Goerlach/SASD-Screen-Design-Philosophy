@@ -51,3 +51,7 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 ## Ergänzender technischer Nachweis zu SDP-PAT-03 und SDP-PAT-04
 
 [RM-13-Aktionsausgang](UNCERTAIN-OPERATION.de.md) trennt verlorene Antwort, bestätigten Erfolg, endgültige Ablehnung und ungeklärten Zustand; prüft Belegabfrage und ausdrücklich identische Wiederzustellung unter Mustervertrag (15/15 Modelltests, 6/6 Browserdurchgänge). Kein weiteres angenommenes Muster, keine produktive Transaktionsgarantie oder nachgewiesene Vertrauens-/Aufwandsverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-03
+
+[RM-14-Auswahlumfang](BATCH-SCOPE.de.md) unterscheidet Treffer, sichtbare Seite, Gesamtauswahl und exakte Zielbestätigung. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
