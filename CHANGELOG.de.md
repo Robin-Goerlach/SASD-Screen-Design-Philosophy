@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-10-Reifeprüfung (26.12.2026)
+
+- [Reifeprüfung RM-10.01 bis RM-10.10](decisions/RM-10-READINESS.de.md) mit Grundsatzabdeckung, Evidenz- und Freigabeprüfung, priorisierten Folgearbeiten und D-32 als Entscheidungsvorschlag ergänzt.
+- Integrierten Prüfkandidaten aus main und offenen PRs #5–#10 ohne Änderung ihrer Branches oder Freigabe von 1.0 vorbereitet; ursprüngliche 74 Aufgaben weiter offen. Den wiederhergestellten RM-02-Editor per SHA-256 abgeglichen.
+- Alle acht Prüfscripte syntaktisch überprüft; Chromium-Neulauf wegen fehlender Browserdatei nicht möglich. Historische technische Nachweise nicht als neue Ergebnisse dargestellt.
+- Vier bereits geprüfte RM-08-Quellen mit stabilen IDs SRC-029–SRC-032 registriert (keine erneute Literaturprüfung); Einstieg und Übergabe aktualisiert.
+
 ## In Arbeit — RM-04
 
 - [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) mit Musterformular und Browserprüfung für Fehlersprung, Entwurfserhalt und Speicherstatus ergänzt.

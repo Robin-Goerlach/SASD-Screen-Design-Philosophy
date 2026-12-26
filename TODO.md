@@ -177,3 +177,7 @@ SDP-026: [Draft and return context](architecture/WORK-CONTINUITY.md) are specifi
 ## RM-04 progress — 2026-12-19
 
 SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked in the browser prototype. Spoken screen-reader feedback and workload comparison remain open. For SDP-021 and SDP-022, the mock form exercises keyboard-accessible help with a visible template source and explicit adoption. For SDP-023, the save button and form-scoped shortcut were checked. Other command paths, learnability and real shortcut conflicts remain open.
+
+## RM-10 status — 2026-12-26
+
+The [maturity review](decisions/RM-10-READINESS.md) documents ten subpackages RM-10.01 through RM-10.10. SDP-001 (joint Foundation review), SDP-042 (later standard decision) and all other original tasks remain open. D-32 is a proposal, not approval. Prioritized follow-up is linked, particularly fresh browser runs, real assistive technology/product checks, any separately authorized participant comparisons and explicit owner decision. No checkbox for any of the 74 existing tasks changed.

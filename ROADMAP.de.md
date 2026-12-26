@@ -238,6 +238,8 @@ Ein Kandidat für 1.0 ist diskussionsreif, wenn:
 
 Anschließend ausdrücklich entscheiden, ob SDP informative Philosophie bleibt, eigenständiger Standard wird oder ein Profil des Development Standard informiert. Geltungsbereich, Reifekriterien, Ausnahmen, Review- und Übergangsregeln vor jeder verbindlichen Anforderung festlegen. Ausdrückliche Freigabe des Projektinhabers einholen; 1.0 bedeutet an sich weder Zertifizierung, vollständige ISO-Konformität, universelle Gültigkeit, Abschluss aller 74 Aufgaben noch externe Ethikfreigabe.
 
+**Prüfstand 26.12.2026:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.de.md) sind dokumentarisch bearbeitet. Der integrierte Prüfkandidat bewahrt die offenen Vorgänger-PRs #5–#10; keine Annahme auf main oder Releasefreigabe wird dadurch behauptet. Geltungsbereich, Evidenz, Barrierefreiheit, Pflege und normative Abgrenzung sind bewertet. Der Inhaberentscheid und ausstehende Praxis-/Techniknachweise verhindern derzeit den vollständigen Abschluss von RM-10.
+
 ## 5. Eigenständige Forschungsstränge und Entscheidungsetappen
 
 Diese Stränge bleiben unabhängige Forschungsbereiche. Ihre geplanten Etappen geben keine Anwendungs- oder Sensorimplementierung frei. Auch ohne gebauten Prototyp können Ergebnisse in die Hauptroadmap zurückgeführt werden. Namen, Repositories, technische Stacks, Aufwand/Kosten und weitere Meilensteine erst nach gesonderter Diskussion auswählen.
@@ -418,3 +420,7 @@ Die [Foundation](PHILOSOPHY.de.md) mit SDP-P01–SDP-P13, die ursprünglichen En
 5. Ergebnisse in Guidelines, Review, Backlog und Entscheidungsübersicht zurückführen. Entscheiden, ob eine nützliche 0.2-Arbeitsfassung mit sichtbar ausstehender Evidenz bereitsteht, sonst eine weitere kleine Schleife durchführen.
 
 **Planungsbegründung:** Philosophie früh nutzbar machen, dabei alle zukünftigen Fragen bewahren und Forschungsambition von Implementierungsfreigabe trennen. Der 0.2-Vergleich bleibt als erste begrenzte Aktivität vorgeschlagen, weil er die zentrale Frage der Komplexitätsverlagerung unmittelbar und ohne Abhängigkeit von spezieller Hardware untersucht. Meilensteine, Reihenfolge und Bewertungsansatz sind Vorschläge, keine validierten oder verbindlichen Entscheidungen. An beobachtete Ergebnisse anpassen, statt die Arbeit zur Erfüllung dieses Dokuments zu zwingen.
+
+## 10. Aktualisierte Übergabe nach der RM-10-Reifeprüfung
+
+Die obige Übergabe zu RM-02 bleibt als historische Planung und konkrete offene Prüfung erhalten. Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) enthält den aktualisierten integrierten Arbeitsstand, Freigabekriterien und Folgearbeiten. Nächste Einzelaufgabe: Gesamtkandidaten prüfen und dann den Browser-Regressionslauf sowie manuellen RM-02-Fall nachholen. Alle 74 Originalaufgaben bleiben offen; keine neue verbindliche Vorgabe. RM-11–RM-18 sind mögliche zweite Phase erst nach entsprechender Entscheidung; sie sind hier noch keine freigegebenen Meilensteine.

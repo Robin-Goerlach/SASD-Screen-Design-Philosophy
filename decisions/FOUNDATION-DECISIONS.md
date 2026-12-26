@@ -81,3 +81,7 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 **Proposed working decision D-30 (RM-08).** Keep the static baseline with stable command positions and manual control. Carry the [RM-08 review](../guidelines/ADAPTIVE-WORKSPACES.md) into RM-09 as candidate guidance. Retain one explainable and reversible suggestion for controlled comparison. Automatic rearrangement, automatic appearance changes and behavior-based learning remain deferred. H-C07 and product adoption remain open.
 
 **Proposed working decision D-31 (RM-09).** Maintain five [candidate patterns](../guidelines/DESIGN-PATTERNS.md) with scoped evidence and bilingual revision notes. The [transfer review](../guidelines/PRODUCT-TRANSFER.md) prioritizes task-based product checks, separates toolkit and design-system roles, and verifies that the informative desktop proposal is still open. Product adoption, normative status and generator integration require separate decisions.
+
+## Proposed working decision D-32 — 2026-12-26
+
+[RM-10 maturity review](RM-10-READINESS.md): retain SDP as an independent informative philosophy for now. Documentary assessment RM-10.01–RM-10.10 is ready for review; 1.0 release criteria are proposed but not yet satisfied. Owner decision, practical and assistive checks, and a fresh browser run remain open. No normative change, product adoption, research with people or release authorized by this record. SDP-042 and SDP-001 remain open.

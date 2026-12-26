@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — RM-10 maturity review (2026-12-26)
+
+- Added [RM-10.01 through RM-10.10 maturity review](decisions/RM-10-READINESS.md) with principle coverage, evidence and release assessment, prioritized follow-up, and proposed decision D-32.
+- Prepared an integrated review candidate from main and open PRs #5–#10 without changing their branches or releasing 1.0; original 74 tasks remain open. Verified the restored RM-02 editor by SHA-256.
+- Checked all eight test scripts for syntax; a new Chromium run was unavailable due to a missing browser executable. Historical technical evidence is not reported as new results.
+- Registered four already-reviewed RM-08 sources as SRC-029–SRC-032 (not a fresh literature review); updated entry points and handover.
+
 ## Unreleased — RM-04
 
 - Added [input validation](guidelines/INPUT-VALIDATION.md) with a mock form and browser checks for error recovery, draft preservation and save status.

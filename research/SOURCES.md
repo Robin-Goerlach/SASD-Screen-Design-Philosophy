@@ -55,3 +55,16 @@ For systematic review, create a separate entry per source using the [literature 
 ## Full texts reviewed for RM-08
 
 The [RM-08 evidence table](../guidelines/ADAPTIVE-WORKSPACES.md#3-evidence-from-separate-research-areas) records the primary sources reviewed on 2026-12-22, including the author full text for SRC-010 and the limits of transfer from AUI, VIS and URT.
+
+### RM-10 — stable registration of the previously reviewed RM-08 sources
+
+The following IDs identify four of the five full texts already reviewed on 2026-12-22 in the linked RM-08 table. The fifth is SRC-010. No new reading of original publications was performed for this registration; the method, sample, findings and limits are the prior recorded assessment, not newly verified results.
+
+| ID | Source and previous access | Scope and limitation |
+|---|---|---|
+| SRC-029 | [Findlater and McGrenere, CHI 2004](https://www.cs.ubc.ca/labs/edapt/papers/findlater2004.pdf), full paper previously reviewed | Split menus, 27 retained participants, fixed menu faster than adaptive in that setup; most preferred manual configuration. Modern assistive workflows and single-suggestion design not tested. |
+| SRC-030 | [Findlater and McGrenere, CHI 2008](https://www.cs.ubc.ca/~joanna/papers/CHI2008_Findlater.pdf), full paper previously reviewed | 36 people, desktop/PDA displays and fixed control; higher adaptive accuracy helped especially on smaller displays but awareness of all items declined. Split menus and predefined accuracy limit transfer. |
+| SRC-031 | [Smartphones as a Light Measurement Tool, 2017](https://www.mdpi.com/2076-3417/7/6/616), full paper previously reviewed | Three phones and reference meter; sensor and calibration influenced error. No transfer of calibration to arbitrary webcams or workplaces. |
+| SRC-032 | [Slim et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11627531/), full paper previously reviewed | Five gaze tasks; 20 of 32 lab participants analyzable for all methods. Limited sensitivity of WebGazer for short/subtle effects; no evidence of control-level search classification. |
+
+Retain RES-002 and RES-003 as open: complete bibliographic records, independent source review, normative full-text access and transfer assessment are not established by assigning identifiers.

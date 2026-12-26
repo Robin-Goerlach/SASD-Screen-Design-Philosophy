@@ -55,3 +55,16 @@ Für systematische Auswertung je Quelle ein eigenes Blatt nach [Literaturvorlage
 ## Für RM-08 geprüfte Volltexte
 
 Die [Evidenztabelle zu RM-08](../guidelines/ADAPTIVE-WORKSPACES.de.md#3-befunde-aus-getrennten-forschungssträngen) dokumentiert die am 22.12.2026 geprüften Primärquellen einschließlich der vollständigen Autorenfassung zu SRC-010 sowie Übertragungsgrenzen für AUI, VIS und URT.
+
+### RM-10 — stabile Registrierung bereits geprüfter RM-08-Quellen
+
+Die folgenden IDs bezeichnen vier der fünf bereits am 22.12.2026 in der verlinkten RM-08-Tabelle ausgewerteten Volltexte. Die fünfte Quelle ist SRC-010. Für diese Registrierung wurden die Originalpublikationen nicht neu gelesen; Methode, Stichprobe, Befunde und Grenzen sind die zuvor dokumentierte Bewertung, keine neu verifizierten Ergebnisse.
+
+| ID | Quelle und vorheriger Zugriff | Geltungsbereich und Grenze |
+|---|---|---|
+| SRC-029 | [Findlater und McGrenere, CHI 2004](https://www.cs.ubc.ca/labs/edapt/papers/findlater2004.pdf), Volltext zuvor geprüft | Geteilte Menüs, 27 ausgewertete Teilnehmende, festes Menü im Aufbau schneller als adaptives; Mehrheit bevorzugte manuelle Konfiguration. Aktuelle assistive Arbeitsabläufe und einzelner Vorschlag nicht untersucht. |
+| SRC-030 | [Findlater und McGrenere, CHI 2008](https://www.cs.ubc.ca/~joanna/papers/CHI2008_Findlater.pdf), Volltext zuvor geprüft | 36 Personen, Desktop-/PDA-Anzeigen und feste Kontrollvariante; höhere adaptive Genauigkeit half besonders bei kleiner Anzeige, Überblick über alle Einträge nahm ab. Geteilte Menüs und vorgegebene Genauigkeit begrenzen Übertragbarkeit. |
+| SRC-031 | [Smartphones as a Light Measurement Tool, 2017](https://www.mdpi.com/2076-3417/7/6/616), Volltext zuvor geprüft | Drei Smartphones und Referenzmessgerät; Sensor und Kalibrierung beeinflussten Fehler. Keine Übertragung der Kalibrierung auf beliebige Webcams oder Arbeitsplätze. |
+| SRC-032 | [Slim et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11627531/), Volltext zuvor geprüft | Fünf Blickaufgaben; 20 von 32 Laborpersonen für sämtliche Methoden auswertbar. Begrenzte Empfindlichkeit von WebGazer für kurze/subtile Effekte; kein Nachweis zur Suchklassifikation auf Bedienelementebene. |
+
+RES-002 und RES-003 offen halten: Vollständige bibliographische Einträge, unabhängige Quellenprüfung, Zugriff auf normative Volltexte und Transferbewertung sind nicht allein durch Vergabe der Kennungen belegt.

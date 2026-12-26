@@ -238,6 +238,8 @@ A 1.0 candidate is ready for discussion when:
 
 Then explicitly choose whether SDP remains an informative philosophy, becomes a separate standard, or informs a profile of the Development Standard. Decide the scope, maturity criteria, exceptions, review and transition rules before making any binding requirement. Obtain the project owner's explicit approval; 1.0 does not itself mean certification, full ISO compliance, universal validity, completion of all 74 tasks or external ethics approval.
 
+**Review status 2026-12-26:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
+
 ## 5. Separate research paths and stage gates
 
 These paths remain independent research topics. Their planned stages do not authorize any application or sensor implementation. Results may be reported into the main roadmap even if no prototype is built. Only after a separate discussion should names, repositories, technical stacks, cost/effort and further milestones be chosen.
@@ -418,3 +420,7 @@ The [Foundation](PHILOSOPHY.md) with SDP-P01–SDP-P13, the original decisions a
 5. Return results to the guidelines, review, backlog and decision records. Decide whether a useful 0.2 working edition is ready, with pending evidence clearly visible; otherwise continue one small loop.
 
 **Planning rationale:** make the philosophy usable early, while preserving all future questions and separating research ambition from implementation authorization. The 0.2 comparison remains the proposed first narrow activity because it probes the central concern of complexity displacement directly without depending on specialized hardware. The milestones, ordering and evaluation approach are proposals, not validated or binding decisions. Refresh them from observed outcomes rather than forcing work to satisfy this document.
+
+## 10. Updated handover after the RM-10 maturity review
+
+The RM-02 handover above is retained as historical planning and a concrete pending check. The [maturity review](decisions/RM-10-READINESS.md) contains the updated integrated status, release criteria and follow-up. Next individual task: review the combined candidate, then repeat browser regression and the manual RM-02 case. All original 74 tasks remain open; no new binding requirement. RM-11–RM-18 are a possible second phase after an appropriate decision, not approved milestones here.

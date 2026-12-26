@@ -178,3 +178,7 @@ SDP-026: [Entwurf und Rückkehrkontext](architecture/WORK-CONTINUITY.de.md) sind
 ## Stand zu RM-04 — 2026-12-19
 
 SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im Browserprototyp geprüft. Gesprochene Screenreader-Rückmeldung und Belastungsvergleich stehen aus. Für SDP-021 und SDP-022 ist eine tastaturzugängliche Hilfe mit sichtbarer Vorlagenherkunft und ausdrücklicher Übernahme im Musterformular geprüft. Für SDP-023 ist Speichern über Schaltfläche und formularbezogenes Kürzel geprüft. Weitere Befehlswege, Lernbarkeit und reale Kürzelkonflikte stehen aus.
+
+## Stand RM-10 — 26.12.2026
+
+Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) dokumentiert zehn Teilpakete RM-10.01 bis RM-10.10. SDP-001 (gemeinsame Foundation-Prüfung), SDP-042 (Entscheidung über späteren Standard) und die übrigen Originalaufgaben bleiben offen. D-32 ist ein Entscheidungsvorschlag, keine Freigabe. Die priorisierten Folgearbeiten sind verknüpft; insbesondere neue Browserläufe, reale Hilfsmittel-/Produktprüfungen, gegebenenfalls freigegebene Teilnehmervergleiche und der ausdrückliche Inhaberentscheid. Keine Checkbox einer der 74 bestehenden Aufgaben wurde geändert.

@@ -22,6 +22,8 @@ A research-driven philosophy for designing powerful, usable and ergonomically so
 
 No blanket redesign obligation or binding new standard. Identified weaknesses can be improved directly; further changes fit suitable product cycles. Specific requirements belong to product projects. PIMS is an example, not a change order.
 
+**Current review candidate (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) covers main and open PRs #5–#10. Foundation 0.1, open research questions and informative status remain unchanged. No 1.0 release.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
@@ -30,6 +32,7 @@ Every active document has a complete English and German version. Both are mainta
 |---|---|---|
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |
+| RM-10 maturity review | [Readiness review](decisions/RM-10-READINESS.md) | [Reifeprüfung](decisions/RM-10-READINESS.de.md) |
 | Practical design | [Guidelines](guidelines/SCREEN-DESIGN.md) | [Gestaltungsempfehlungen](guidelines/SCREEN-DESIGN.de.md) |
 | Candidate patterns and transfer | [Design patterns](guidelines/DESIGN-PATTERNS.md) | [Gestaltungsmuster](guidelines/DESIGN-PATTERNS.de.md) |
 | Tasks and open questions | [Backlog](TODO.md) | [Backlog](TODO.de.md) |
@@ -62,6 +65,10 @@ Download the examples as HTML files and open them locally in a browser.
 - [Revision conflict and draft continuity](examples/rm-05/SASD-RM-05-Revisionskonflikt.html)
 
 - [Window recovery after a monitor change](examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html)
+
+- [Input validation, help and save path](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
+- [VAL-01 validation comparison](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
+- [Workspace density and quick access](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
 
 ## Working model
 
