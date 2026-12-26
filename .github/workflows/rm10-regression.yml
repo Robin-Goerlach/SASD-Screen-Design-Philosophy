@@ -1,12 +1,14 @@
-name: RM-10 one-time browser regression
+name: SDP targeted prototype regression
 on:
   push:
     branches:
       - test/rm-10-browser-regression-2026-12-26
+      - test/rm-12-context-integrity-2026-12-26
     paths:
       - '.github/workflows/rm10-regression.yml'
       - 'examples/**/check-*.cjs'
       - 'examples/**/*.html'
+      - 'examples/rm-12/*.js'
   workflow_dispatch:
 permissions:
   contents: read
