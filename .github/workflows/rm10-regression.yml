@@ -1,0 +1,56 @@
+name: SDP targeted prototype regression
+on:
+  push:
+    branches:
+      - test/rm-10-browser-regression-2026-12-26
+      - test/rm-12-context-integrity-2026-12-26
+      - test/rm-13-uncertain-operation-2026-12-26
+      - test/rm-14-batch-scope-2026-12-26
+      - test/rm-15-action-reversal-2026-12-26
+      - test/rm-16-job-control-2026-12-26
+      - test/rm-17-notice-management-2026-12-26
+      - test/rm-18-consolidation-2026-12-26
+    paths:
+      - '.github/workflows/rm10-regression.yml'
+      - 'examples/**/check-*.cjs'
+      - 'examples/**/*.html'
+      - 'examples/rm-12/*.js'
+      - 'examples/rm-13/*.js'
+      - 'examples/rm-14/*.js'
+      - 'examples/rm-15/*.js'
+      - 'examples/rm-16/*.js'
+      - 'examples/rm-17/*.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install isolated test dependency and Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/sdp-playwright" --no-save --ignore-scripts --no-package-lock playwright@1.62.1
+          node "$RUNNER_TEMP/sdp-playwright/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Run every prototype check
+        shell: bash
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/sdp-playwright/node_modules"
+          status=0
+          for script in examples/*/check-*.cjs; do
+            echo "::group::$script"
+            if node --check "$script" && node "$script"; then
+              echo "PASS: $script"
+            else
+              echo "FAIL: $script"
+              status=1
+            fi
+            echo "::endgroup::"
+          done
+          exit "$status"

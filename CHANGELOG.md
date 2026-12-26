@@ -1,5 +1,59 @@
 # Changelog
 
+## In progress — RM-18 closeout candidate (2026-12-26)
+
+- [Readiness review](decisions/RM-18-READINESS.md) across both phases; cumulative ancestry #12–#18, reconciled contract boundaries, D-32 and open RM-10 gates preserved.
+- [Product transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md) with 15 IDs, checks before implementation, merge and release, evidence status and platform boundaries.
+- Reproduced RM-12 gap: new action possible after uncertain outcome. Add session-local target block and visible status, handle absent reply safely; no durable reconciliation invented. Ten cross-contract model and six structural tests; 23/23 scripts passed in hosted run, RM-12 now 8/8 browser walkthroughs. Workflow extended only by exact branch.
+- All 74 original tasks open; no product change, participant research, normative approval, rename or 1.0.
+
+
+## In progress — RM-17 candidate (2026-12-26)
+
+- [Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md) as proposed follow-on milestone: information/warning/blocker state, distinct acknowledgement and resolution, scoped attention, revisions, explicit return and draft retention; 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-17 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-16 candidate (2026-12-26)
+
+- [Controlled interruption and resumption of long-running jobs](guidelines/JOB-CONTROL.md) as proposed follow-on milestone: fixed job scope, confirmed progress, cooperative pause/cancel, retained partial effects, read-only reconciliation without automatic resumption; 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. Initial narrow-layout failure and correction documented.
+- Extended existing targeted GitHub Actions workflow for exact RM-16 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-15 candidate (2026-12-26)
+
+- [Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md) as proposed follow-on milestone: receipt-bound single-target compensation with new revision and distinct command ID, conflict/rejection/uncertainty distinct; 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-15 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-14 candidate (2026-12-26)
+
+- [Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md) as proposed follow-on milestone: fixed scope, cross-page selection, immutable target/revision list, per-target results and local unresolved-ID lock; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed.
+- Extended existing targeted GitHub Actions workflow for exact RM-14 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-13 candidate (2026-12-26)
+
+- [Unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md) as proposed follow-on milestone: receipt/replay contract, local note mock, shared model; 15/15 new model tests, 6/6 new browser walkthroughs and 11/11 prior scripts successful.
+- Extended existing targeted GitHub Actions workflow for exact RM-13 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-12 candidate (2026-12-26)
+
+- [Context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md) as proposed follow-on milestone: state contract, local catalog, shared model, 12/12 model tests, 6/6 new browser walkthroughs and 9/9 older scripts successful.
+- Extended existing targeted GitHub Actions workflow for the exact RM-12 test branch; no schedule.
+- No product change, participant research, normative approval or 1.0; all 74 original tasks open.
+
+## In progress — RM-11 candidate (2026-12-26)
+
+- [Practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) as proposed follow-on milestone; five documentary subpackages, three review depths, seven workflow paths and eight paper cases. No new binding requirement or empirical validation; RM-10 gates remain.
+
+## In progress — RM-10 follow-up (2026-12-26)
+
+- Integrated PR #11; eleven branch heads fully included in main, none deleted.
+- [Follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) with portable RM-02 regression, GitHub Actions runs (first 8/9, corrected 9/9), PIMS source review and pending practical/ethics/release criteria.
+- No product change, participant research or 1.0 release; all 74 tasks remain open.
+
 ## Unreleased — RM-10 maturity review (2026-12-26)
 
 - Added [RM-10.01 through RM-10.10 maturity review](decisions/RM-10-READINESS.md) with principle coverage, evidence and release assessment, prioritized follow-up, and proposed decision D-32.

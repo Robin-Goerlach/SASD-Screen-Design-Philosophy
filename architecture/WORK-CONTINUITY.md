@@ -62,3 +62,27 @@ The presentation host restores window geometry independently of the active work 
 The [HTML simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) exposes seven configurations by keyboard. The [Playwright check](../examples/rm-05/check-window-recovery.cjs) passed at 1,100 and 320 CSS pixels. It compares target monitor and position after a disconnect, smaller area, valid negative position, overlapping replacement monitor, old layout, invalid size and unavailable configuration. Saved geometry and focus on the action were preserved. Run `node examples/rm-05/check-window-recovery.cjs` with Playwright and Chromium installed.
 
 The simulation calculates placement. Native monitor events, scaling and multi-window lifecycle remain product checks.
+
+## Complementary asynchronous context contract (RM-12)
+
+[Context integrity](../guidelines/CONTEXT-INTEGRITY.md) extends draft/revision continuity with request generations, stable action target binding and reload of current scope after a confirmed action. This is a technically checked synthetic candidate; atomic persistence, permissions and conflict handling remain product-service responsibilities.
+
+## Complementary unconfirmed operation outcome contract (RM-13)
+
+[Unconfirmed operation outcome](../guidelines/UNCERTAIN-OPERATION.md) extends draft and context continuity with immutable action ID, separate receipt lookup and explicitly permitted identical replay only. Synthetic candidate; atomic/durable effect and receipt, authorization and restart recovery remain product-service responsibilities.
+
+## Complementary selection and batch action contract (RM-14)
+
+[Explicit selection scope and safe batch actions](../guidelines/BATCH-SCOPE.md) extends stable identity to multiple records in one submitted search scope. Selection persists across pages and is cleared by filter change/refresh; confirmation binds exact IDs and revisions. Per-target results, unresolved IDs locked in the mock. Authorization, real processing and durable reconciliation remain product service responsibilities.
+
+## Complementary reversal contract (RM-15)
+
+[Safe reversal of confirmed actions](../guidelines/ACTION-REVERSAL.md) extends the action contract with a distinct receipt-bound domain action with expected revision and new outcome. No global rollback or replay on uncertainty. Authorization, downstream effects, atomic processing and durable reconciliation remain product service responsibilities.
+
+## Complementary job and progress contract (RM-16)
+
+[Controlled interruption and resumption of long-running jobs](../guidelines/JOB-CONTROL.md) extends continuity to longer jobs with stable identity and safe step boundaries. Pause/cancel requested is distinct from confirmed, result and progress stay attached to job. No promise of rollback or automatic resumption. Actual workers, durable checkpoints, authorization and lifecycle remain product service responsibilities.
+
+## Complementary notice and context contract (RM-17)
+
+[Context-sensitive notification, warning and error management](../guidelines/NOTICE-MANAGEMENT.md) extends continuity with stable condition identity, revision matching, target-scoped gate and explicit context navigation. Acknowledgement and deferral are not domain resolution; escalation restores attention. Route to affected project retains local drafts. Actual delivery, origin, authorization and durable reconciliation remain product service responsibilities.

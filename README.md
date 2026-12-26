@@ -22,7 +22,23 @@ A research-driven philosophy for designing powerful, usable and ergonomically so
 
 No blanket redesign obligation or binding new standard. Identified weaknesses can be improved directly; further changes fit suitable product cycles. Specific requirements belong to product projects. PIMS is an example, not a change order.
 
-**Current review candidate (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) covers main and open PRs #5–#10. Foundation 0.1, open research questions and informative status remain unchanged. No 1.0 release.
+**Current status (2026-12-26):** The [RM-10 maturity assessment](decisions/RM-10-READINESS.md) was integrated into main through PR #11. The [follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records 9/9 successful browser scripts after a test correction, bounded PIMS source review and remaining practical/release gates. Foundation 0.1 and the informative status remain unchanged. No 1.0 release.
+
+**Milestone candidate:** [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md). Documented; owner review and native rehearsal pending.
+
+**Milestone candidate:** [RM-12 — context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md). Technical and documentary work completed; twelve model tests and six new browser walkthroughs passed. Owner review and native rehearsal pending.
+
+**Milestone candidate:** [RM-13 — unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md). Technical and documentary work completed; fifteen model tests and six new browser walkthroughs passed. Durable service/native rehearsal and owner review pending.
+
+**Milestone candidate:** [RM-14 — Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. Owner and product/service/assistive review pending.
+
+**Milestone candidate:** [RM-15 — Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. Owner and product/service/assistive review pending.
+
+**Milestone candidate:** [RM-16 — Controlled interruption and resumption of long-running jobs](guidelines/JOB-CONTROL.md). Technical and documentary work completed; 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. Owner and product/service/assistive review pending.
+
+**New milestone candidate:** [RM-17 — Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md). Technical and documentary work completed; 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed. Owner and product/service/assistive review pending.
+
+**Second-phase closeout candidate:** [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md) with [15-check template](templates/PRODUCT-TRANSFER-CHECKLIST.md) for implementation, merge and release. 23/23 scripts passed; RM-12 uncertainty gap corrected. Technical/documentary candidate; owner review, integration, actual product/assistive evidence and release pending.
 
 ## Documentation and research
 
@@ -69,6 +85,18 @@ Download the examples as HTML files and open them locally in a browser.
 - [Input validation, help and save path](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
 - [VAL-01 validation comparison](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
 - [Workspace density and quick access](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
+
+- [Context integrity during asynchronous search and archive](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — also download the [model script](examples/rm-12/context-model.js) into the same local directory.
+
+- [Unconfirmed operation outcome and identical redelivery](examples/rm-13/SASD-RM-13-Ungewisser-Speicherausgang.html) — also download the [model script](examples/rm-13/operation-model.js) into the same local directory.
+
+- [Explicit selection scope and safe batch actions](examples/rm-14/SASD-RM-14-Sammelaktionen.html) — also download the [model script](examples/rm-14/batch-model.js) into the same local directory.
+
+- [Safe reversal of confirmed actions](examples/rm-15/SASD-RM-15-Aktionsruecknahme.html) — also download the [model script](examples/rm-15/reversal-model.js) into the same local directory.
+
+- [Controlled job processing](examples/rm-16/SASD-RM-16-Auftragssteuerung.html) — also download the [model script](examples/rm-16/job-model.js) into the same local directory.
+
+- [Context-sensitive notice management](examples/rm-17/SASD-RM-17-Meldungsmanagement.html) — also download the [model script](examples/rm-17/notice-model.js) into the same local directory.
 
 ## Working model
 

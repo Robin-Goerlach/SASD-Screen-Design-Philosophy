@@ -22,7 +22,23 @@ Eine forschungsgeleitete Philosophie für leistungsfähige, benutzbare und ergon
 
 Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Schwächen können sofort gezielt verbessert werden; weitere Verbesserungen werden in passenden Produktzyklen umgesetzt. Konkrete Anforderungen gehören in die Produktprojekte. PIMS ist hier ein Beispiel, kein Änderungsauftrag.
 
-**Aktueller Prüfkandidat (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) erfasst main und die offenen PRs #5–#10. Foundation 0.1, offene Forschungsfragen und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
+**Aktueller Stand (26.12.2026):** Die [RM-10-Reifeprüfung](decisions/RM-10-READINESS.de.md) wurde durch PR #11 in main integriert. Die [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert 9/9 erfolgreiche Browserskripte nach Testkorrektur, begrenzten PIMS-Quellcodereview und verbleibende Praxis-/Freigabekriterien. Foundation 0.1 und informative Ausrichtung bleiben unverändert. Kein Release 1.0.
+
+**Meilensteinkandidat:** [RM-11 — Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md). Dokumentarisch ausgearbeitet, Inhaberprüfung und native Erprobung offen.
+
+**Meilensteinkandidat:** [RM-12 — Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md). Technisch und dokumentarisch bearbeitet; 12 Modelltests und sechs neue Browserdurchgänge erfolgreich. Inhaberprüfung und native Erprobung offen.
+
+**Meilensteinkandidat:** [RM-13 — Unbestätigter Aktionsausgang](guidelines/UNCERTAIN-OPERATION.de.md). Technisch und dokumentarisch bearbeitet; 15 Modelltests und sechs neue Browserdurchgänge erfolgreich. Dauerhafter Dienst, native Erprobung und Inhaberprüfung offen.
+
+**Meilensteinkandidat:** [RM-14 — Expliziter Auswahlumfang und sichere Sammelaktionen](guidelines/BATCH-SCOPE.de.md). Technisch und dokumentarisch bearbeitet; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+
+**Meilensteinkandidat:** [RM-15 — Sichere Rücknahme bestätigter Aktionen](guidelines/ACTION-REVERSAL.de.md). Technisch und dokumentarisch bearbeitet; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+
+**Meilensteinkandidat:** [RM-16 — Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md). Technisch und dokumentarisch bearbeitet; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+
+**Neuer Meilensteinkandidat:** [RM-17 — Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md). Technisch und dokumentarisch bearbeitet; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Inhaberprüfung und Produkt-/Dienst-/Hilfsmittelnachweis offen.
+
+**Abschlusskandidat zweite Phase:** [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md) mit [15-Punkte-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) für Entwicklung, Merge und Release. 23/23 Prüfscripte bestanden; RM-12-Lücke bei ungewissem Ausgang korrigiert. Technischer/dokumentarischer Kandidat; Inhaberprüfung, Integration, reale Produkt-/Hilfsmittelnachweise und Freigabe offen.
 
 ## Dokumentation und Forschung
 
@@ -69,6 +85,18 @@ Die Beispiele lassen sich als HTML-Dateien herunterladen und lokal im Browser ö
 - [Eingabevalidierung, Hilfe und Speicherweg](examples/rm-04/SASD-RM-04-Eingabevalidierung.html)
 - [VAL-01-Validierungsvergleich](examples/rm-06/SASD-RM-06-Validierungsvergleich.html)
 - [Arbeitsbereichsdichte und Schnellzugriff](examples/rm-07/SASD-RM-07-Darstellungsdichte.html)
+
+- [Kontextintegrität bei asynchroner Suche und Archivierung](examples/rm-12/SASD-RM-12-Kontextintegritaet.html) — zusätzlich [Modellskript](examples/rm-12/context-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Unbestätigter Aktionsausgang und identische Wiederzustellung](examples/rm-13/SASD-RM-13-Ungewisser-Speicherausgang.html) — zusätzlich [Modellskript](examples/rm-13/operation-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Expliziter Auswahlumfang und sichere Sammelaktionen](examples/rm-14/SASD-RM-14-Sammelaktionen.html) — zusätzlich [Modellskript](examples/rm-14/batch-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Sichere Rücknahme bestätigter Aktionen](examples/rm-15/SASD-RM-15-Aktionsruecknahme.html) — zusätzlich [Modellskript](examples/rm-15/reversal-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Kontrollierte Auftragssteuerung](examples/rm-16/SASD-RM-16-Auftragssteuerung.html) — zusätzlich [Modellskript](examples/rm-16/job-model.js) in dasselbe lokale Verzeichnis herunterladen.
+
+- [Situationsgerechtes Meldungsmanagement](examples/rm-17/SASD-RM-17-Meldungsmanagement.html) — zusätzlich [Modellskript](examples/rm-17/notice-model.js) in dasselbe lokale Verzeichnis herunterladen.
 
 ## Arbeitsmodell
 

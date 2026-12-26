@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RM-13 · Ungewisser Speicherausgang (synthetische Prüfung)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 1rem/1.5 system-ui,sans-serif; margin: 0; color: #172436; background: #eef2f6; }
+    main { max-width: 62rem; margin: auto; padding: 1rem; }
+    h1 { font-size: 1.65rem; } h2 { font-size: 1.2rem; margin-top: 0; }
+    section, aside { background: white; border: 1px solid #c1ccda; padding: 1rem; margin: .8rem 0; border-radius: .5rem; min-width: 0; overflow-wrap: anywhere; }
+    .layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
+    .layout section { margin: 0; }
+    textarea { font: inherit; width: 100%; padding: .5rem; resize: vertical; }
+    button { font: inherit; padding: .55rem; background: #f3f6fa; color: #172436; border: 1px solid #52677e; border-radius: .3rem; text-align: left; }
+    button:enabled { cursor: pointer; } button:disabled { opacity: .63; }
+    .controls { display: flex; flex-wrap: wrap; gap: .55rem; }
+    :focus-visible { outline: 3px solid #185ca8; outline-offset: 3px; }
+    #operation-status { border-left: 4px solid #52677e; padding-left: .7rem; }
+    #operation { overflow-wrap: anywhere; }
+    ul { padding-left: 1.4rem; } li { margin: .5rem 0; }
+    [hidden] { display: none !important; }
+    @media (max-width: 43rem) { .layout { grid-template-columns: 1fr; gap: .8rem; } }
+    @media (max-width: 22rem) { main { padding: .65rem; } section, aside { padding: .65rem; } }
+    @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Prüfvermerk für Projekt P-101</h1>
+  <p>Synthetisches RM-13-Muster. Kein echter Dienst, keine Speicherung über die Sitzung hinaus. Zustellung und Fehler werden unten bewusst simuliert.</p>
+  <div class="layout">
+    <section aria-labelledby="entry-heading">
+      <h2 id="entry-heading" tabindex="-1">Vermerk erfassen</h2>
+      <form id="form">
+        <label for="draft">Vermerk</label>
+        <textarea id="draft" rows="4" required></textarea>
+        <div class="controls"><button id="submit" type="submit">Vermerk einmalig erfassen</button></div>
+      </form>
+      <p id="operation"></p>
+      <p id="operation-status" role="status" tabindex="-1"></p>
+      <div class="controls">
+        <button id="lookup" type="button" disabled>Status der Aktion prüfen</button>
+        <button id="replay" type="button" disabled>Dieselbe Aktion erneut zustellen</button>
+        <button id="new" type="button" disabled>Neuen Vermerk beginnen</button>
+      </div>
+    </section>
+    <section aria-labelledby="history-heading">
+      <h2 id="history-heading">Bestätigte Vermerke</h2>
+      <p id="history-status">Keine bestätigte Aktion in dieser Ansicht.</p>
+      <ul id="history"></ul>
+    </section>
+  </div>
+  <aside aria-labelledby="control-heading">
+    <h2 id="control-heading" tabindex="-1">Prüfsteuerung – synthetischer Dienst</h2>
+    <p>Nur zum Testen: Eine Antwort kann ausbleiben, obwohl der Dienst den Vermerk bereits gespeichert hat. Dienstzustand unten ist Test-Orakel, keine Produktfunktion.</p>
+    <p id="pending"></p>
+    <div class="controls">
+      <button id="deliver" type="button" disabled>Antwort zustellen</button>
+      <button id="lost-before" type="button" disabled>Verbindung vor Ausführung verloren</button>
+      <button id="lost-after" type="button" disabled>Ausgeführt, Antwort verloren</button>
+      <button id="reject" type="button" disabled>Ausdrücklich ablehnen</button>
+      <button id="wrong" type="button" disabled>Unpassende Antwort zustellen</button>
+      <label><input id="grant" type="checkbox" checked> Dienst erlaubt identische Wiederzustellung unter Testvertrag</label>
+      <button id="reset" type="button">Synthetischen Test zurücksetzen</button>
+    </div>
+    <p id="service-state" role="status"></p>
+  </aside>
+</main>
+<script src="operation-model.js"></script>
+<script>
+"use strict";
+const { OperationModel, MockService } = SdpOperationModel;
+let model, service, sequence, confirmed;
+const $ = id => document.getElementById(id);
+const show = (id, value) => { $(id).textContent = value; };
+
+function render() {
+  const active = document.activeElement;
+  $("draft").readOnly = model.state !== "draft";
+  if ($("draft").value !== model.draft) $("draft").value = model.draft;
+  $("submit").disabled = !model.canSubmit;
+  $("lookup").disabled = model.state !== "uncertain";
+  $("replay").disabled = model.state !== "uncertain" || !model.replayAllowed;
+  $("new").disabled = !["committed", "rejected"].includes(model.state);
+  show("operation", model.operation ? "Aktion " + model.operation.id + " · Ziel " + model.operation.target : "");
+  const messages = {
+    draft: "Entwurf noch nicht gesendet.",
+    sending: "Aktion läuft. Ausgang noch nicht bestätigt.",
+    checking: "Aktionsstatus wird geprüft; keine neue Aktion ausgelöst.",
+    uncertain: model.replayAllowed
+      ? "Ausgang weiterhin nicht bestätigt. Der Dienst erlaubt nur die identische Wiederzustellung derselben Aktion. Kein automatischer Versuch."
+      : "Ausgang ungewiss. Nicht erneut als neuen Vermerk erfassen; Aktionsstatus prüfen. Bleibt er ungeklärt, die Aktions-ID zur Klärung verwenden.",
+    committed: "Bestätigt: Vermerk " + (model.result?.entryId ?? "") + " erfasst.",
+    rejected: "Ausdrücklich abgelehnt: " + (model.result?.reason ?? "") + ". Eingabe bleibt erhalten.",
+  };
+  if ($("operation-status").textContent !== messages[model.state]) show("operation-status", messages[model.state]);
+  if (model.state === "committed") confirmed.set(model.operation.id, { id: model.result.entryId, text: model.operation.text });
+  $("history").replaceChildren();
+  for (const [operationId, entry] of confirmed) {
+    const li = document.createElement("li"); li.textContent = entry.id + " · " + entry.text + " (" + operationId + ")";
+    $("history").append(li);
+  }
+  show("history-status", confirmed.size + " bestätigte Vermerke in dieser Ansicht.");
+  const r = model.request;
+  show("pending", r ? "Ausstehend: " + r.kind + " #" + r.token + " · " + r.operation.id : "Keine ausstehende Zustellung.");
+  $("deliver").disabled = !r;
+  $("lost-before").disabled = !r;
+  $("lost-after").disabled = !r || r.kind === "lookup";
+  $("reject").disabled = !r || r.kind === "lookup";
+  $("wrong").disabled = !r;
+  show("service-state", "Test-Orakel: " + service.entries.length + " gespeicherte Vermerke im künstlichen Dienst.");
+  // A control disabled by its own action must not strand keyboard focus.
+  if (active instanceof HTMLButtonElement && active.disabled) {
+    if (r) $("control-heading").focus();
+    else $("operation-status").focus();
+  }
+}
+
+function settle(kind) {
+  const r = model.request;
+  if (!r) return;
+  let response = null;
+  if (kind === "deliver") response = r.kind === "lookup" ? service.lookup(r) : service.send(r);
+  if (kind === "lost-after" && r.kind !== "lookup") service.send(r);
+  if (kind === "reject" && r.kind !== "lookup") response = service.send(r, true);
+  if (kind === "wrong") response = { ...r.operation, id: "OP-FREMD", state: "committed", entryId: "V-FREMD" };
+  model.receive(r, response);
+  render(); $("operation-status").focus();
+}
+function reset() {
+  sequence = 0;
+  model = new OperationModel(() => "OP-" + String(++sequence).padStart(3, "0"));
+  service = new MockService(); confirmed = new Map();
+  $("grant").checked = true; render(); $("draft").focus();
+}
+$("draft").addEventListener("input", () => { model.edit($("draft").value); render(); });
+$("form").addEventListener("submit", e => { e.preventDefault(); model.submit(); render(); });
+$("lookup").addEventListener("click", () => { model.lookup(); render(); });
+$("replay").addEventListener("click", () => { model.replay(); render(); });
+$("new").addEventListener("click", () => { model.newDraft(); render(); $("draft").focus(); });
+for (const kind of ["deliver", "lost-before", "lost-after", "reject", "wrong"]) $(kind).addEventListener("click", () => settle(kind));
+$("grant").addEventListener("change", () => { service.replayAvailable = $("grant").checked; render(); });
+$("reset").addEventListener("click", reset);
+reset();
+</script>
+</body>
+</html>

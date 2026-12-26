@@ -43,3 +43,6 @@ A local German-language HTML mock editor implements synthetic cases X and Y. Bot
 - **Pending:** The execution environment did not permit opening the local file in a real browser. A manual walkthrough at matching window sizes, narrow layout, keyboard navigation and announcements with a real screen reader, and a stopwatch rehearsal remain open. No human timings, workload ratings or preferences were collected. DOM events and simulated times do not establish usability or transfer to native desktop toolkits.
 
 Tested file reference: [SASD-RM-02-Mustereditor.html](../examples/rm-02/SASD-RM-02-Mustereditor.html), SHA-256 `97dafc02799ea37b5eaf8c9512fa0d4f017e17fcb55de27440c6835a31c40df7`.
+
+
+**Addendum 2026-12-26:** [RM-10 follow-up](RM-10-FOLLOWUP-2026-12-26.md): portable script restored; corrected Chromium run X/A, X/B and Y/A, Y/B successful. Native AX and focus check replaces role selector; actual assistive/manual review and participant study remain open.

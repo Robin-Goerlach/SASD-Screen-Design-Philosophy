@@ -43,3 +43,31 @@ Use these candidates in a design review when there is a concrete task or frictio
 - **Example and counterexample.** A compact list reduces spacing while retaining the same entries, command path and filter. Pinning creates a second route, but in the RM-07 example that route takes two additional Tab presses from the note. Moving the original button or applying a stale suggestion after changing records breaks the stable route.
 - **Accessibility and architecture.** Preserve reading order, focus, accessible labels and commands in enlarged text and system colors. Keep presentation preferences separate from the record and access policy. Revalidate deferred context signals at the next safe transition and fall back to Static when no valid rule applies.
 - **Evidence and revision.** The [RM-07 browser example](WORKSPACE-PREFERENCES.md) checks preference persistence, scoped reset and keyboard behavior (H-C09). The [RM-08 research and paper cases](ADAPTIVE-WORKSPACES.md) qualify a suggestion as a design candidate (H-C07). Actual assistive output, acceptance and a measurable adaptive benefit remain open.
+
+## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-04
+
+[RM-12 context integrity](CONTEXT-INTEGRITY.md) checks delayed replies, stable action identity, revision conflicts and restoration of the current scope in a synthetic catalog. 12/12 model tests and 6/6 new browser walkthroughs passed. Complementary candidate, not an accepted sixth pattern or evidence of native ergonomics or real service security.
+
+## Complementary technical evidence for SDP-PAT-03 and SDP-PAT-04
+
+[RM-13 operation outcome](UNCERTAIN-OPERATION.md) distinguishes lost reply, confirmed success, definitive rejection and unresolved outcome; checks receipt lookup and explicit identical replay under the mock contract (15/15 model tests, 6/6 browser walkthroughs). No additional accepted pattern, production transaction guarantee or demonstrated trust/effort improvement.
+
+## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
+
+[RM-14 selection scope](BATCH-SCOPE.md) distinguishes matches, visible page, total selection and exact target confirmation. 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
+
+[RM-15 reversal](ACTION-REVERSAL.md) distinguishes cancellation, confirmed archive and separate reactivation with a new revision. 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## Complementary technical evidence for SDP-PAT-03 and SDP-PAT-04
+
+[RM-16 job control](JOB-CONTROL.md) distinguishes progress and success, requested/fulfilled stop intent and preserves job/results across pause and resumption. 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## Complementary technical evidence for SDP-PAT-02 and SDP-PAT-03
+
+[RM-17 notice management](NOTICE-MANAGEMENT.md) distinguishes information, warnings and blockers, preserves essential states and restores attention on escalation. 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## RM-18 cross-pattern consolidation
+
+The [contract review](../decisions/RM-18-READINESS.md) clarifies boundaries: SDP-PAT-01/04 preserve context without changing confirmed identity, SDP-PAT-03 separates state from receipt and cancellation from compensation, SDP-PAT-02/05 retain important status and stable accessible defaults. Use the [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md); no sixth pattern or evidence of product benefit added.

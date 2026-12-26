@@ -62,3 +62,27 @@ Der Präsentationshost stellt Fenstergeometrie und aktiven Arbeitskontext getren
 In der [HTML-Simulation](../examples/rm-05/SASD-RM-05-Fensterwiederherstellung.html) kann der Ablauf für sieben vorbereitete Konfigurationen per Tastatur ausgelöst werden. Die [Playwright-Prüfung](../examples/rm-05/check-window-recovery.cjs) bestand bei 1.100 und 320 CSS-Pixeln. Sie vergleicht Zielmonitor und Position nach Trennung, Verkleinerung, gültiger negativer Position, Ersatzmonitor, altem Layout, ungültiger Größe und ausstehender Konfiguration. Die gespeicherten Werte und der Fokus auf der Aktion blieben erhalten. Wiederholbar mit `node examples/rm-05/check-window-recovery.cjs` bei installiertem Playwright und Chromium.
 
 Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung und Lebenszyklus mehrerer Fenster bleiben Prüfaufgaben des Produkts.
+
+## Ergänzender asynchroner Kontextvertrag (RM-12)
+
+[Kontextintegrität](../guidelines/CONTEXT-INTEGRITY.de.md) ergänzt die Entwurfs-/Revisionskontinuität um Anfragegenerationen, stabile Aktionszielbindung und Neuladen des aktuellen Umfangs nach einer bestätigten Aktion. Dies ist ein technisch geprüfter synthetischer Kandidat; atomare Persistenz, Rechte und Konfliktbehandlung bleiben Verantwortung des Produktdienstes.
+
+## Ergänzender Vertrag bei unbestätigtem Aktionsausgang (RM-13)
+
+[Unbestätigter Aktionsausgang](../guidelines/UNCERTAIN-OPERATION.de.md) ergänzt Entwurfs- und Kontextkontinuität um unveränderliche Aktions-ID, getrennte Belegabfrage und nur ausdrücklich erlaubte identische Wiederzustellung. Synthetischer Kandidat; atomare/dauerhafte Wirkung und Beleg, Berechtigung und Neustartwiederaufnahme bleiben Produktdienstverantwortung.
+
+## Ergänzender Auswahl- und Sammelaktionsvertrag (RM-14)
+
+[Expliziter Auswahlumfang und sichere Sammelaktionen](../guidelines/BATCH-SCOPE.de.md) überträgt stabile Identität auf mehrere Datensätze im bestätigten Suchumfang. Die Auswahl ist seitenübergreifend, bei Filterwechsel/Refresh verworfen; Bestätigung bindet exakte IDs und Revisionen. Je Ziel getrennte Ergebnisse, ungeklärte IDs im Muster gesperrt. Berechtigungen, reale Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.
+
+## Ergänzender Rücknahmevertrag (RM-15)
+
+[Sichere Rücknahme bestätigter Aktionen](../guidelines/ACTION-REVERSAL.de.md) ergänzt den Aktionsvertrag um eine beleggebundene eigenständige Fachaktion mit erwarteter Revision und neuem Ergebnis. Keine globale Rücksetzung oder Wiederholung bei Ungewissheit. Rechteprüfung, Folgeeffekte, atomare Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.
+
+## Ergänzender Auftrags- und Fortschrittsvertrag (RM-16)
+
+[Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](../guidelines/JOB-CONTROL.de.md) überträgt Kontinuität auf länger laufende Aufträge mit stabiler Identität und sicheren Schrittgrenzen. Pause/Abbruch angefordert ist von bestätigt getrennt, Ergebnis und Fortschritt bleiben am Auftrag. Keine Zusicherung von Rollback oder automatischer Fortsetzung. Echter Worker, dauerhafte Checkpoints, Berechtigungen und Lebenszyklus bleiben Produktdienstverantwortung.
+
+## Ergänzender Meldungs- und Kontextvertrag (RM-17)
+
+[Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](../guidelines/NOTICE-MANAGEMENT.de.md) ergänzt Kontinuität um stabile Bedingungsidentität, Revisionsabgleich, zielbezogene Sperre und explizite Kontextnavigation. Kenntnisnahme und Zurückstellen sind keine fachliche Klärung; neue Eskalation stellt Aufmerksamkeit her. Weg zu betroffenem Projekt erhält lokale Entwürfe. Tatsächliche Zustellung, Herkunft, Berechtigung und dauerhafte Klärung bleiben Produktdienstverantwortung.

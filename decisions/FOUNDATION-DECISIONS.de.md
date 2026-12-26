@@ -85,3 +85,22 @@ Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../gu
 ## Vorgeschlagene Arbeitsentscheidung D-32 — 26.12.2026
 
 [RM-10-Reifeprüfung](RM-10-READINESS.de.md): SDP vorerst als eigenständige informative Philosophie erhalten. Die dokumentarische Bewertung RM-10.01–RM-10.10 liegt zur Prüfung vor; Freigabekriterien für 1.0 sind vorgeschlagen, aber noch nicht erfüllt. Inhaberentscheid, praktische und assistive Überprüfung und aktueller Browserlauf stehen aus. Keine normative Änderung, keine Produktübernahme, keine Forschung mit Menschen und kein Release durch diese Dokumentation freigegeben. SDP-042 und SDP-001 bleiben offen.
+
+
+**Nachtrag 26.12.2026 zu D-32:** PR #11 integriert; [Nachprüfung](../research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis (9/9), PIMS-Quellcodereview und verbleibende Grenzen. Keine Änderung des Vorschlagsstatus.
+
+**RM-11-Arbeitsvorschlag:** [Review- und Evidenzpraxis](../guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) aus offenen RM-10-Praxis- und Pflegefragen entwickelt, als freiwilliger Kandidat, nicht als angenommener Standard. Zuordnung, Verantwortlichkeit und tatsächliche Nutzung zur Prüfung durch Inhaber offen.
+
+**RM-12-Arbeitsvorschlag:** [Kontextintegrität](../guidelines/CONTEXT-INTEGRITY.de.md) aus Risikohypothese asynchroner Antworten abgeleitet. Bloßen Abbruch und serielle Sperre als Alternativen erwogen; ausgewählten Kandidaten aus Anfragegeneration, stabiler Identität und ausdrücklicher Aktionsbindung technisch geprüft. Ergebnis synthetisch, kein nachgewiesener PIMS-Fehler, keine Pflichtvorgabe; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-13-Arbeitsvorschlag:** [Unbestätigter Aktionsausgang](../guidelines/UNCERTAIN-OPERATION.de.md) aus ungewisser Antwort nach Schreiben in RM-12 abgeleitet. Alternativen erwogen; synthetischen Kandidaten aus unveränderlicher Aktionsabsicht, maßgeblichem Beleg und ausdrücklich begrenzter identischer Wiederzustellung technisch geprüft. Keine produktive Exactly-once-Garantie, keine Pflichtvorgabe; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-14-Arbeitsvorschlag:** [Expliziter Auswahlumfang und sichere Sammelaktionen](../guidelines/BATCH-SCOPE.de.md) aus SDP-027 und RM-12/RM-13 abgeleitet. Alternativen geprüft; synthetischer Kandidat mit expliziter seitenübergreifender Auswahl im selben Umfang, ohne filterübergreifende Sammlung oder „alle Treffer“. Unveränderliche Ziel-/Revisionsliste und getrennte Ergebnisse; keine verbindliche Anforderung, reale Transaktionsgarantie oder dauerhafte Klärung; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-15-Arbeitsvorschlag:** [Sichere Rücknahme bestätigter Aktionen](../guidelines/ACTION-REVERSAL.de.md) aus RM-13/RM-14 abgeleitet. Alternativen geprüft; synthetischer Kandidat mit beleggebundener Einzelziel-Kompensation, neuer Revision, separatem Ergebnis. Kein globaler Undo-Stapel, keine verbindliche Anforderung oder reale Dienst-/Transaktionsgarantie; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-16-Arbeitsvorschlag:** [Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](../guidelines/JOB-CONTROL.de.md) aus RM-13/RM-14/RM-15 abgeleitet. Alternativen geprüft; synthetischer Kandidat mit kooperativer Pause/Abbruch an sicheren Einheitengrenzen, bestätigtem Fortschritt, lesender Klärung und expliziter Fortsetzung. Kein verbindlicher Hintergrunddienst, keine tatsächliche Jobsicherheits-/Persistenzgarantie; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-17-Arbeitsvorschlag:** [Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](../guidelines/NOTICE-MANAGEMENT.de.md) aus RM-12/RM-13/RM-16 abgeleitet. Alternativen geprüft; synthetischer Kandidat mit stabiler Bedingungsidentität, getrenntem Zustand und Kenntnisnahme, revisionsgebundener Klärung und kontextbezogener Kanalwahl. Keine verbindliche Meldungsrichtlinie, tatsächlich nachgewiesene Entlastung oder echte Dienstgarantie; Inhaberprüfung offen. D-32 unverändert.
+
+**RM-18-Arbeitsvorschlag (Ergänzung D-32):** [Konsolidierung und Reifeprüfung](RM-18-READINESS.de.md) mit geprüfter kumulativer Historie, Vertragsvergleich, gezielter RM-12-Korrektur und [Transferprüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md). 23/23 Prüfscripte bestanden, aber kein tatsächlicher P-/U-Nachweis, keine Verbindlichkeitsänderung oder 1.0. Foundation 0.1 bewahren; Inhaber entscheidet Merge, Status, Namen und etwaiges Release.

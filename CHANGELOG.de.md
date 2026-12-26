@@ -1,5 +1,59 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-18-Abschlusskandidat (26.12.2026)
+
+- [Reifeprüfung](decisions/RM-18-READINESS.de.md) für beide Phasen; kumulative Abstammung #12–#18, erhobene Vertragsgrenzen, D-32 und offene RM-10-Gates bewahrt.
+- [Produkttransfer-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) mit 15 IDs, Prüfschritten vor Implementierung, Merge und Release, Nachweisstatus und Plattformgrenzen.
+- RM-12-Mangel reproduziert: erneute Aktion bei ungewissem Ausgang möglich. Sitzungslokale Zielsperre und sichtbaren Status ergänzen, fehlende Antwort sicher behandeln; keine dauerhafte Klärung erfunden. Zehn übergreifende Modell- und sechs Strukturtests; 23/23 Prüfscripte im gehosteten Lauf erfolgreich, RM-12 nun 8/8 Browserdurchgänge. Workflow nur um exakten Branch ergänzt.
+- Alle 74 Originalaufgaben offen; keine Produktänderung, Personenforschung, normative Freigabe, Namensänderung oder 1.0.
+
+
+## In Arbeit — RM-17-Kandidat (26.12.2026)
+
+- [Situationsgerechtes Benachrichtigungs-, Warnungs- und Fehlermanagement](guidelines/NOTICE-MANAGEMENT.de.md) als vorgeschlagener Folgemeilenstein: Informations-/Warnungs-/Sperrstatus, getrennte Kenntnisnahme und Klärung, kontextbezogene Aufmerksamkeit, Revisionen, explizite Rückkehr und Erhalt von Entwürfen; 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-17-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-16-Kandidat (26.12.2026)
+
+- [Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md) als vorgeschlagener Folgemeilenstein: fester Auftragsumfang, bestätigter Fortschritt, kooperative Pause/Abbruch, Erhalt von Teilwirkungen, lesende Klärung ohne automatische Fortsetzung; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Ersten schmalen Layoutfehler und Korrektur dokumentiert.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-16-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-15-Kandidat (26.12.2026)
+
+- [Sichere Rücknahme bestätigter Aktionen](guidelines/ACTION-REVERSAL.de.md) als vorgeschlagener Folgemeilenstein: beleggebundene Einzelziel-Kompensation mit neuer Revision und eigener Auftrags-ID, Konflikt/Ablehnung/Ungewissheit getrennt; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-15-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-14-Kandidat (26.12.2026)
+
+- [Expliziter Auswahlumfang und sichere Sammelaktionen](guidelines/BATCH-SCOPE.de.md) als vorgeschlagener Folgemeilenstein: fester Geltungsbereich, seitenübergreifende Auswahl, unveränderliche Ziel-/Revisionsliste, zielbezogene Ergebnisse und lokale Sperre ungeklärter IDs; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-14-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-13-Kandidat (26.12.2026)
+
+- [Unbestätigter Aktionsausgang](guidelines/UNCERTAIN-OPERATION.de.md) als vorgeschlagener Folgemeilenstein: Beleg-/Wiederzustellungsvertrag, lokales Prüfvermerkmuster, gemeinsames Modell; 15/15 neue Modelltests, 6/6 neue Browserdurchgänge und 11/11 bisherige Skripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-13-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-12-Kandidat (26.12.2026)
+
+- [Kontextintegrität bei asynchroner Arbeit](guidelines/CONTEXT-INTEGRITY.de.md) als vorgeschlagener Folgemeilenstein: Zustandsvertrag, lokaler Katalog, gemeinsames Modell, 12/12 Modelltests, 6/6 neue Browserdurchgänge und 9/9 ältere Skripte erfolgreich.
+- Vorhandenen gezielten GitHub-Actions-Workflow für den exakten RM-12-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
+## In Arbeit — RM-11-Kandidat (26.12.2026)
+
+- [Praxisnaher Design-Review und Evidenzübergabe](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) als vorgeschlagener Folgemeilenstein; fünf dokumentarische Teilpakete, drei Prüftiefen, sieben Arbeitsablaufpfade und acht Papierfälle. Keine neue verbindliche Vorgabe oder empirische Validierung; RM-10-Gates bleiben bestehen.
+
+## In Arbeit — RM-10-Nachprüfung (26.12.2026)
+
+- PR #11 integriert; elf Branch-Heads vollständig in main enthalten, keine Löschung.
+- [Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) mit portabler RM-02-Regression, GitHub-Actions-Läufen (erster 8/9, korrigierter 9/9), PIMS-Quellcodereview sowie offenen Praxis-/Ethik-/Freigabekriterien.
+- Keine Produktänderung, keine Personenforschung, kein Release 1.0; alle 74 Aufgaben weiter offen.
+
 ## In Arbeit — RM-10-Reifeprüfung (26.12.2026)
 
 - [Reifeprüfung RM-10.01 bis RM-10.10](decisions/RM-10-READINESS.de.md) mit Grundsatzabdeckung, Evidenz- und Freigabeprüfung, priorisierten Folgearbeiten und D-32 als Entscheidungsvorschlag ergänzt.

@@ -238,7 +238,9 @@ A 1.0 candidate is ready for discussion when:
 
 Then explicitly choose whether SDP remains an informative philosophy, becomes a separate standard, or informs a profile of the Development Standard. Decide the scope, maturity criteria, exceptions, review and transition rules before making any binding requirement. Obtain the project owner's explicit approval; 1.0 does not itself mean certification, full ISO compliance, universal validity, completion of all 74 tasks or external ethics approval.
 
-**Review status 2026-12-26:** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
+**Review status 2026-12-26 (before merge):** [RM-10.01–RM-10.10](decisions/RM-10-READINESS.md) have been addressed in the documentary assessment. The integrated review candidate preserves open predecessor PRs #5–#10; no acceptance on main or release approval is implied. Scope, evidence, accessibility, maintenance and normative boundary have been assessed. The owner decision and pending practical/technical evidence currently prevent full closure of RM-10.
+
+**Follow-up 2026-12-26:** PR #11 merged; 9/9 browser scripts passed after test correction; PIMS source review completed. [Findings, limits and open gates](research/RM-10-FOLLOWUP-2026-12-26.md). Next practical task: Windows and actual assistive-technology rehearsal. No 1.0 approval.
 
 ## 5. Separate research paths and stage gates
 
@@ -423,4 +425,36 @@ The [Foundation](PHILOSOPHY.md) with SDP-P01–SDP-P13, the original decisions a
 
 ## 10. Updated handover after the RM-10 maturity review
 
-The RM-02 handover above is retained as historical planning and a concrete pending check. The [maturity review](decisions/RM-10-READINESS.md) contains the updated integrated status, release criteria and follow-up. Next individual task: review the combined candidate, then repeat browser regression and the manual RM-02 case. All original 74 tasks remain open; no new binding requirement. RM-11–RM-18 are a possible second phase after an appropriate decision, not approved milestones here.
+The RM-02 handover above is retained as historical planning and a concrete pending check. The [maturity review](decisions/RM-10-READINESS.md) and [follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) contain the integrated status, release criteria and follow-up. Next practical task: Windows and actual assistive-technology rehearsal. All original 74 tasks remain open; no new binding requirement.
+
+## 11. Second phase — proposed RM-11
+
+Under the instruction to continue development, [RM-11 — practical design review and evidence handover](guidelines/REVIEW-EVIDENCE-PRACTICE.md) is added as a completed documentary candidate: RM-11.01 review depth, RM-11.02 evidence record, RM-11.03 interaction paths, RM-11.04 eight paper cases, RM-11.05 handover and maintenance. Owner review of the assignment and native rehearsal pending; no bypass of RM-10 gates. RM-12 is proposed in the follow-on step; RM-13 is proposed in the follow-on step; RM-14 is proposed in the follow-on step; RM-15 is proposed in the follow-on step; RM-16 is proposed in the follow-on step; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 12. Second phase — proposed RM-12
+
+[RM-12 — context integrity during asynchronous work](guidelines/CONTEXT-INTEGRITY.md) addresses the risk hypothesis from RM-10 and RM-11. RM-12.01 problem/alternatives, RM-12.02 state contract, RM-12.03 synthetic mock, RM-12.04 reproducible checks, RM-12.05 handover. Technical/documentary work completed: 12/12 model tests including six response orders each, 6/6 new browser walkthroughs, 9/9 older browser scripts passed again in the hosted run. No actual PIMS change or confirmed PIMS defect. Owner and native assistive/product review remain open. RM-10 gates and Foundation 0.1 unchanged; RM-13 is proposed in the follow-on step; RM-14 is proposed in the follow-on step; RM-15 is proposed in the follow-on step; RM-16 is proposed in the follow-on step; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 13. Second phase — proposed RM-13
+
+[RM-13 — unconfirmed operation outcome](guidelines/UNCERTAIN-OPERATION.md) elaborates on the uncertain write reply from RM-12. RM-13.01 problem/alternatives, RM-13.02 action/receipt contract, RM-13.03 synthetic mock, RM-13.04 reproducible checks, RM-13.05 handover. Technical/documentary work completed: 15/15 new model tests, 6/6 new browser walkthroughs and 11/11 prior scripts passed again in the hosted run. No real transaction/exactly-once guarantee, product change or native assistive test. Owner review and durable service/product evidence pending. RM-10 gates and Foundation 0.1 unchanged; RM-14 is proposed in the follow-on step; RM-15 is proposed in the follow-on step; RM-16 is proposed in the follow-on step; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 14. Second phase — proposed RM-14
+
+[RM-14 — Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md) follows SDP-027 and RM-12/RM-13: RM-14.01 problem/alternatives, RM-14.02 selection/action contract, RM-14.03 synthetic mock, RM-14.04 reproducible checks, RM-14.05 handover. Technical/documentary work completed: 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. No real authorization, transaction or durable reconciliation guarantee, product change or native assistive test. Owner review and actual product/service evidence pending. RM-10 gates and Foundation 0.1 unchanged; RM-15 is proposed in the follow-on step; RM-16 is proposed in the follow-on step; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 15. Second phase — proposed RM-15
+
+[RM-15 — Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md) follows RM-13/RM-14: RM-15.01 problem/alternatives, RM-15.02 receipt/reversal contract, RM-15.03 synthetic mock, RM-15.04 reproducible checks, RM-15.05 handover. Technical/documentary work completed: 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. No real authorization, transaction or durable reconciliation guarantee, product change or native assistive test. Owner review and actual product/service evidence pending. RM-10 gates and Foundation 0.1 unchanged; RM-16 is proposed in the follow-on step; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 16. Second phase — proposed RM-16
+
+[RM-16 — Controlled interruption and resumption of long-running jobs](guidelines/JOB-CONTROL.md) follows RM-13/RM-14/RM-15: RM-16.01 problem/alternatives, RM-16.02 job/progress contract, RM-16.03 synthetic mock, RM-16.04 reproducible checks, RM-16.05 handover. Technical/documentary work completed: 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. No real scheduling, authorization, persistence or resumption guarantee, product change or native assistive test. Owner review and actual product/service evidence pending. RM-10 gates and Foundation 0.1 unchanged; RM-17 is proposed in the follow-on step; RM-18 is proposed in the follow-on step.
+
+## 17. Second phase — proposed RM-17
+
+[RM-17 — Context-sensitive notification, warning and error management](guidelines/NOTICE-MANAGEMENT.md) follows RM-12/RM-13/RM-16: RM-17.01 problem/alternatives, RM-17.02 notice/attention contract, RM-17.03 synthetic mock, RM-17.04 reproducible checks, RM-17.05 handover. Technical/documentary work completed: 24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed. No real notice delivery, authorization, persistence or burden-reduction guarantee, product change or native assistive test. Owner review and actual product/service evidence pending. RM-10 gates and Foundation 0.1 unchanged; RM-18 is proposed in the follow-on step.
+
+## 18. Second phase — proposed RM-18 closeout
+
+[RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md): RM-18.01 lineage/scope and original tasks, RM-18.02 contract comparison and correction, RM-18.03 [practical transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md), RM-18.04 regression and audit, RM-18.05 maturity/next step. Technical/documentary work completed: 23/23 check scripts, including ten new contract and six structure tests; RM-12 unresolved-target safeguard corrected and two additional browser walkthroughs passed. This is a reviewable cumulative candidate, not an accepted release. Foundation 0.1, all original 74 open tasks and RM-10 gates unchanged. Owner review/integration and actual PIMS/native assistive walkthrough remain next; no RM-19 defined.

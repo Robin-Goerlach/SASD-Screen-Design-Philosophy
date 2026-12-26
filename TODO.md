@@ -181,3 +181,22 @@ SDP-020 and SDP-028: [input validation](guidelines/INPUT-VALIDATION.md) checked 
 ## RM-10 status — 2026-12-26
 
 The [maturity review](decisions/RM-10-READINESS.md) documents ten subpackages RM-10.01 through RM-10.10. SDP-001 (joint Foundation review), SDP-042 (later standard decision) and all other original tasks remain open. D-32 is a proposal, not approval. Prioritized follow-up is linked, particularly fresh browser runs, real assistive technology/product checks, any separately authorized participant comparisons and explicit owner decision. No checkbox for any of the 74 existing tasks changed.
+
+
+After integration: [RM-10 follow-up](research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence and pending practical/owner criteria; all 74 checkboxes unchanged.
+
+[RM-11 candidate](guidelines/REVIEW-EVIDENCE-PRACTICE.md) supplements optional evidence handover; no new obligation and no change to original tasks.
+
+[RM-12 candidate](guidelines/CONTEXT-INTEGRITY.md) adds technical evidence relevant to SDP-024, SDP-026 and SDP-027 (12/12 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Native product/assistive evidence pending.
+
+[RM-13 candidate](guidelines/UNCERTAIN-OPERATION.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026 and SDP-028 (15/15 model tests, 6/6 browser walkthroughs); none of these or any other original tasks closed. Durable service and actual ergonomic/assistive evidence pending.
+
+[RM-14 candidate](guidelines/BATCH-SCOPE.md) adds technical evidence relevant to SDP-024, SDP-026, SDP-027 and SDP-028 (16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-15 candidate](guidelines/ACTION-REVERSAL.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-16 candidate](guidelines/JOB-CONTROL.md) adds technical evidence relevant to SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-17 candidate](guidelines/NOTICE-MANAGEMENT.md) adds technical evidence relevant to SDP-020, SDP-021, SDP-024, SDP-025, SDP-026, SDP-027 and SDP-028 (24/24 new model tests, 6/6 new browser walkthroughs and 19/19 prior check scripts passed); none of these or any other original tasks closed. Actual product/service, ergonomic and assistive evidence pending.
+
+[RM-18 closeout candidate](decisions/RM-18-READINESS.md) consolidates the earlier evidence against unchanged IDs and adds [product transfer checks](templates/PRODUCT-TRANSFER-CHECKLIST.md). 23/23 scripts passed, including RM-12 uncertainty safeguard. No original task closes; actual product/assistive evidence, owner and research decisions remain.

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RM-12 · Kontextintegrität (synthetische Prüfung)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 1rem/1.5 system-ui, sans-serif; color: #172436; background: #eef2f6; margin: 0; }
+    main { max-width: 70rem; margin: auto; padding: 1rem; }
+    h1 { font-size: 1.65rem; }
+    h2 { font-size: 1.2rem; margin-top: 0; }
+    section, aside { background: white; border: 1px solid #c1ccda; padding: 1rem; margin: .8rem 0; border-radius: .5rem; min-width: 0; overflow-wrap: anywhere; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+    .layout section { margin: 0; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+    input[type=search] { flex: 1 1 12rem; min-width: 0; max-width: 100%; }
+    button, input { font: inherit; padding: .5rem; }
+    button { color: #172436; background: #f3f6fa; border: 1px solid #52677e; border-radius: .3rem; text-align: left; }
+    button:enabled { cursor: pointer; }
+    button:disabled { opacity: .63; }
+    :focus-visible { outline: 3px solid #185ca8; outline-offset: 3px; }
+    ul { padding-left: 1.4rem; }
+    li { margin: .45rem 0; }
+    [aria-current=true] { border-width: 3px; font-weight: bold; }
+    #detail-content { display: grid; grid-template-columns: max-content 1fr; gap: .4rem .8rem; }
+    dt { font-weight: bold; } dd { margin: 0; min-width: 0; }
+    #confirmation { padding: .7rem; border: 2px solid #855b16; }
+    [hidden] { display: none !important; }
+    #queue button { max-width: 100%; overflow-wrap: anywhere; }
+    @media (max-width: 43rem) { .layout { grid-template-columns: 1fr; gap: .8rem; } }
+    @media (max-width: 22rem) { main { padding: .65rem; } section, aside { padding: .65rem; } #detail-content { grid-template-columns: 1fr; gap: .2rem; } }
+    @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Projektkatalog</h1>
+  <p>Synthetisches RM-12-Muster: Antworten werden in der Prüfsteuerung gezielt zugestellt. Keine echten Daten, Verbindung oder Speicherung.</p>
+  <section aria-labelledby="scope-heading">
+    <h2 id="scope-heading">Suche und Geltungsbereich</h2>
+    <form id="search-form">
+      <label for="query">Kennung oder Name</label>
+      <div class="controls">
+        <input type="search" id="query" autocomplete="off">
+        <label><input id="include-archived" type="checkbox"> Archivierte einbeziehen</label>
+        <button type="submit">Suchen</button>
+      </div>
+    </form>
+    <p id="scope"></p>
+    <p id="list-status" role="status"></p>
+  </section>
+  <div class="layout">
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Ergebnisse</h2>
+      <ul id="results"></ul>
+    </section>
+    <section aria-labelledby="details-heading">
+      <h2 id="details-heading">Ausgewählter Datensatz</h2>
+      <p id="selection-status" role="status"></p>
+      <dl id="detail-content" hidden>
+        <dt>Kennung</dt><dd id="detail-id"></dd>
+        <dt>Name</dt><dd id="detail-name"></dd>
+        <dt>Notiz</dt><dd id="detail-note"></dd>
+        <dt>Revision</dt><dd id="detail-revision"></dd>
+        <dt>Zustand</dt><dd id="detail-state"></dd>
+      </dl>
+      <button id="prepare" type="button" disabled>Archivieren / reaktivieren</button>
+      <div id="confirmation" hidden>
+        <p id="confirm-text"></p>
+        <div class="controls">
+          <button type="button" id="cancel">Abbrechen</button>
+          <button type="button" id="confirm">Bestätigen</button>
+        </div>
+      </div>
+      <p id="operation-status" role="status"></p>
+      <p id="unresolved-status" role="status"></p>
+    </section>
+  </div>
+  <aside aria-labelledby="test-heading">
+    <h2 id="test-heading">Prüfsteuerung – simulierte Zustellung</h2>
+    <p>Antworten in beliebiger Reihenfolge zustellen. Nur dieses Muster simuliert Verzögerungen und Konkurrenz.</p>
+    <ul id="queue"></ul>
+    <div class="controls">
+      <button id="revise" type="button">Revision P-101 von außen erhöhen</button>
+      <button id="reset" type="button">Muster zurücksetzen</button>
+    </div>
+    <p id="stored-state"></p>
+  </aside>
+</main>
+<script src="context-model.js"></script>
+<script>
+"use strict";
+const { ContextModel, MockService } = SdpContextModel;
+let model, service, queue;
+const $ = id => document.getElementById(id);
+const show = (id, value) => { $(id).textContent = value; };
+const actionName = archive => archive ? "archivieren" : "reaktivieren";
+function enqueue(request) {
+  if (request) queue.set(request.token, { request, snapshot: request.kind === "mutation" ? null : service.read(request) });
+}
+function deliver(token, fail) {
+  const entry = queue.get(token);
+  if (!entry) return;
+  queue.delete(token);
+  const r = entry.request;
+  if (r.kind === "search") enqueue(model.receiveSearch(r, fail ? { ok: false } : entry.snapshot).next);
+  else if (r.kind === "detail") model.receiveDetail(r, fail ? { ok: false } : entry.snapshot);
+  else enqueue(model.receiveMutation(r, fail ? { ok: false } : service.write(r)).next);
+  // Return focus to the persistent test heading if its delivery button vanished.
+  render();
+  $("test-heading").focus();
+}
+function render() {
+  const active = document.activeElement;
+  const previousSelectionFocus = active?.dataset?.record;
+  show("scope", "Aktiv: " + (model.query || "alle Suchbegriffe") + " · " + (model.includeArchived ? "auch archivierte" : "nur aktive"));
+  show("list-status", model.listStatus === "loading" ? "Suche läuft; vorherige Ergebnisse nicht aktiv." :
+    model.listStatus === "error" ? "Suche fehlgeschlagen. Bitte erneut suchen." :
+    model.listStatus === "ready" ? model.list.length + " Treffer" : "Keine aktive Suche.");
+  $("results").replaceChildren();
+  for (const r of model.list) {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.dataset.record = r.id;
+    b.textContent = r.id + " · " + r.name + (r.archived ? " · archiviert" : "");
+    if (r.id === model.selectedId) b.setAttribute("aria-current", "true");
+    b.addEventListener("click", () => { enqueue(model.select(r.id)); render(); });
+    li.append(b); $("results").append(li);
+  }
+  show("selection-status", model.detailStatus === "loading" ? "Lade " + model.selectedId + "; Aktion gesperrt." :
+    model.detailStatus === "error" ? "Details zu " + model.selectedId + " nicht verfügbar; Aktion gesperrt." :
+    model.detailStatus === "ready" ? "Details zu " + model.selectedId + (model.unresolved.has(model.selectedId) ? "; Aktion gesperrt: Ergebnis ungewiss." : "") : "Kein Datensatz ausgewählt.");
+  $("detail-content").hidden = !model.detail;
+  for (const [field, value] of Object.entries({
+    id: model.detail?.id, name: model.detail?.name, note: model.detail?.note,
+    revision: model.detail?.revision, state: model.detail ? (model.detail.archived ? "Archiviert" : "Aktiv") : "",
+  })) show("detail-" + field, value ?? "");
+  $("prepare").disabled = !model.canAct;
+  show("prepare", model.detail ? (model.detail.archived ? "Reaktivieren" : "Archivieren") : "Archivieren / reaktivieren");
+  $("confirmation").hidden = !model.confirmation;
+  show("confirm-text", model.confirmation ? model.confirmation.id + " (Revision " + model.confirmation.revision + ") " + actionName(model.confirmation.archive) + "?" : "");
+  const op = model.operationResult;
+  show("operation-status", model.operation ? "Aktion für " + model.operation.id + " läuft." : !op ? "" :
+    op.status === "success" ? op.id + (op.archive ? " archiviert." : " reaktiviert.") :
+    op.status === "conflict" ? op.id + ": Revisionskonflikt. Keine Änderung durch diese Aktion. Neu prüfen." :
+    op.id + ": Ergebnis nicht bestätigt. Zustand neu prüfen; nicht automatisch wiederholen.");
+  show("unresolved-status", model.unresolved.size ? "Gesperrt wegen ungewissem Ergebnis: " + [...model.unresolved].join(", ") + ". Nur im Muster: keine Belegabfrage; Zurücksetzen verwirft die Testdaten." : "");
+  $("queue").replaceChildren();
+  for (const [token, { request: r }] of queue) {
+    const li = document.createElement("li"), success = document.createElement("button"), fail = document.createElement("button");
+    success.type = fail.type = "button"; success.id = "deliver-" + token; fail.id = "fail-" + token;
+    const label = r.kind === "search" ? "Suche " + (r.query || "alle") : (r.kind === "detail" ? "Details " : "Aktion ") + r.id;
+    success.textContent = "Zustellen #" + token + " · " + label;
+    fail.textContent = "Fehler #" + token + " · " + label;
+    success.addEventListener("click", () => deliver(token, false));
+    fail.addEventListener("click", () => deliver(token, true));
+    li.append(success, " ", fail); $("queue").append(li);
+  }
+  show("stored-state", [...service.records.values()].map(r => r.id + ": Rev " + r.revision + ", " + (r.archived ? "archiviert" : "aktiv")).join(" · "));
+  // Replacing a result row must not eject keyboard focus into the document.
+  if (previousSelectionFocus) [...$("results").querySelectorAll("button")].find(b => b.dataset.record === previousSelectionFocus)?.focus();
+}
+function start() {
+  model = new ContextModel(); service = new MockService(); queue = new Map();
+  $("query").value = ""; $("include-archived").checked = false;
+  enqueue(model.search("", false)); render();
+}
+$("test-heading").tabIndex = -1;
+$("search-form").addEventListener("submit", event => {
+  event.preventDefault(); enqueue(model.search($("query").value, $("include-archived").checked)); render();
+});
+$("prepare").addEventListener("click", () => { model.prepare(); render(); if (model.confirmation) $("cancel").focus(); });
+$("cancel").addEventListener("click", () => { model.cancel(); render(); $("prepare").focus(); });
+$("confirm").addEventListener("click", () => { enqueue(model.confirm()); render(); $("details-heading").focus(); });
+$("details-heading").tabIndex = -1;
+$("revise").addEventListener("click", () => { service.revise("P-101"); render(); });
+$("reset").addEventListener("click", start);
+start();
+</script>
+</body>
+</html>

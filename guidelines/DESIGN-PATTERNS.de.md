@@ -43,3 +43,31 @@ Diese Muster dienen der Entwurfsprüfung bei einer konkreten Aufgabe oder einem 
 - **Beispiel und Gegenbeispiel.** Eine kompakte Liste verkürzt Abstände bei gleichen Einträgen, Befehlswegen und Filtern. Anheften schafft einen zweiten Zugang, erfordert im RM-07-Muster aber zwei zusätzliche Tab-Schritte ab der Notiz. Das Verschieben der ursprünglichen Schaltfläche oder ein veralteter Vorschlag nach Datensatzwechsel unterbricht den vertrauten Weg.
 - **Zugänglichkeit und Architektur.** Lesereihenfolge, Fokus, Beschriftungen und Befehle auch bei größerer Schrift und Systemfarben erhalten. Darstellungspräferenzen von Datensätzen und Zugriffsregeln trennen. Aufgeschobene Kontextsignale beim nächsten geeigneten Übergang neu bewerten und ohne gültige Regel zur statischen Ansicht zurückkehren.
 - **Evidenz und Revision.** Das [RM-07-Browsermuster](WORKSPACE-PREFERENCES.de.md) prüft Speicherung, gezieltes Zurücksetzen und Tastaturbedienung (H-C09). Die [RM-08-Forschung und Papierfälle](ADAPTIVE-WORKSPACES.de.md) stufen den Vorschlag als Entwurfskandidaten ein (H-C07). Tatsächliche Hilfsmittelausgabe, Akzeptanz und messbarer Anpassungsnutzen bleiben offen.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-04
+
+[RM-12-Kontextintegrität](CONTEXT-INTEGRITY.de.md) prüft in einem synthetischen Katalog verspätete Antworten, stabile Aktionsidentität, Revisionskonflikte und aktuelle Geltungsbereichswiederherstellung. 12/12 Modelltests und 6/6 neue Browserdurchgänge bestanden. Ergänzender Kandidat, kein sechstes angenommenes Muster und kein Nachweis nativer Ergonomie oder realer Dienstsicherheit.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-03 und SDP-PAT-04
+
+[RM-13-Aktionsausgang](UNCERTAIN-OPERATION.de.md) trennt verlorene Antwort, bestätigten Erfolg, endgültige Ablehnung und ungeklärten Zustand; prüft Belegabfrage und ausdrücklich identische Wiederzustellung unter Mustervertrag (15/15 Modelltests, 6/6 Browserdurchgänge). Kein weiteres angenommenes Muster, keine produktive Transaktionsgarantie oder nachgewiesene Vertrauens-/Aufwandsverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-03
+
+[RM-14-Auswahlumfang](BATCH-SCOPE.de.md) unterscheidet Treffer, sichtbare Seite, Gesamtauswahl und exakte Zielbestätigung. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-01 und SDP-PAT-03
+
+[RM-15-Rücknahme](ACTION-REVERSAL.de.md) unterscheidet Abbruch, bestätigte Archivierung und eigenständige Reaktivierung mit neuer Revision. 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-03 und SDP-PAT-04
+
+[RM-16-Auftragssteuerung](JOB-CONTROL.de.md) unterscheidet Fortschritt und Erfolg, ausstehende/erfüllte Stoppabsicht und bewahrt Auftrag/Ergebnisse bei Pause und Fortsetzung. 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## Ergänzender technischer Nachweis zu SDP-PAT-02 und SDP-PAT-03
+
+[RM-17-Meldungsmanagement](NOTICE-MANAGEMENT.de.md) unterscheidet Informationen, Warnungen und Sperren, erhält notwendige Zustände und stellt Aufmerksamkeit nach Eskalation wieder her. 24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich. Kein weiteres angenommenes Muster, keine produktive Dienstgarantie oder nachgewiesene Ergonomieverbesserung.
+
+## RM-18 patternübergreifende Konsolidierung
+
+Die [Vertragsprüfung](../decisions/RM-18-READINESS.de.md) klärt Grenzen: SDP-PAT-01/04 bewahren Kontext ohne bestätigte Identität zu ändern, SDP-PAT-03 trennt Zustand vom Beleg und Abbruch von Kompensation, SDP-PAT-02/05 erhalten wichtige Status und stabile barrierefreie Vorgaben. [Transferprüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md) nutzen; kein sechstes Pattern oder Produktnutzen-Nachweis ergänzt.

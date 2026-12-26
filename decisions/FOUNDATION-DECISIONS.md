@@ -85,3 +85,22 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 ## Proposed working decision D-32 — 2026-12-26
 
 [RM-10 maturity review](RM-10-READINESS.md): retain SDP as an independent informative philosophy for now. Documentary assessment RM-10.01–RM-10.10 is ready for review; 1.0 release criteria are proposed but not yet satisfied. Owner decision, practical and assistive checks, and a fresh browser run remain open. No normative change, product adoption, research with people or release authorized by this record. SDP-042 and SDP-001 remain open.
+
+
+**Addendum 2026-12-26 to D-32:** PR #11 integrated; [follow-up](../research/RM-10-FOLLOWUP-2026-12-26.md) records new technical evidence (9/9), PIMS source review and remaining limitations. Proposal status unchanged.
+
+**RM-11 working proposal:** [Review and evidence practice](../guidelines/REVIEW-EVIDENCE-PRACTICE.md) developed from open RM-10 practical and maintenance questions as an optional candidate, not an accepted standard. Assignment, responsibility and actual use pending owner review.
+
+**RM-12 working proposal:** [Context integrity](../guidelines/CONTEXT-INTEGRITY.md) derived from the asynchronous-response risk hypothesis. Considered cancellation-only and serial blocking alternatives; technically tested the selected request-generation, stable-identity and explicit-action-binding candidate. Synthetic evidence, no demonstrated PIMS defect or binding requirement; owner review pending. D-32 unchanged.
+
+**RM-13 working proposal:** [Unconfirmed operation outcome](../guidelines/UNCERTAIN-OPERATION.md) derived from the uncertain write reply in RM-12. Alternatives considered; technically tested synthetic candidate based on immutable intent, authoritative receipt and explicitly bounded identical replay. No production exactly-once guarantee or binding requirement; owner review pending. D-32 unchanged.
+
+**RM-14 working proposal:** [Explicit selection scope and safe batch actions](../guidelines/BATCH-SCOPE.md) derived from SDP-027 and RM-12/RM-13. Alternatives considered; synthetic candidate with explicit cross-page selection within one scope, no cross-filter collection or select-all-matching. Immutable target/revision list and distinct results; no binding requirement, actual transaction guarantee or durable reconciliation; owner review pending. D-32 unchanged.
+
+**RM-15 working proposal:** [Safe reversal of confirmed actions](../guidelines/ACTION-REVERSAL.md) derived from RM-13/RM-14. Alternatives considered; synthetic candidate with receipt-bound single-target compensation, new revision, separate outcome. No global undo stack, binding requirement or actual service/transaction guarantee; owner review pending. D-32 unchanged.
+
+**RM-16 working proposal:** [Controlled interruption and resumption of long-running jobs](../guidelines/JOB-CONTROL.md) derived from RM-13/RM-14/RM-15. Alternatives considered; synthetic candidate with cooperative pause/cancel at safe unit boundaries, confirmed progress, read-only reconciliation and explicit resumption. No binding background service, actual job-safety or persistence guarantee; owner review pending. D-32 unchanged.
+
+**RM-17 working proposal:** [Context-sensitive notification, warning and error management](../guidelines/NOTICE-MANAGEMENT.md) derived from RM-12/RM-13/RM-16. Alternatives considered; synthetic candidate with stable condition identity, separate state and acknowledgement, revision-bound resolution and contextual channel routing. No binding notice policy, demonstrated burden reduction or actual service guarantee; owner review pending. D-32 unchanged.
+
+**RM-18 working proposal (D-32 addendum):** [consolidation and readiness](RM-18-READINESS.md) with verified cumulative history, contract comparison, targeted RM-12 correction and [transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md). 23/23 scripts passed, but no actual P/U evidence, binding change or 1.0. Keep Foundation 0.1; owner decides merge, status, naming and any release.

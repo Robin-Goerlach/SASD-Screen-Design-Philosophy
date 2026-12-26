@@ -182,3 +182,22 @@ SDP-020 und SDP-028: [Eingabevalidierung](guidelines/INPUT-VALIDATION.de.md) im 
 ## Stand RM-10 — 26.12.2026
 
 Die [Reifeprüfung](decisions/RM-10-READINESS.de.md) dokumentiert zehn Teilpakete RM-10.01 bis RM-10.10. SDP-001 (gemeinsame Foundation-Prüfung), SDP-042 (Entscheidung über späteren Standard) und die übrigen Originalaufgaben bleiben offen. D-32 ist ein Entscheidungsvorschlag, keine Freigabe. Die priorisierten Folgearbeiten sind verknüpft; insbesondere neue Browserläufe, reale Hilfsmittel-/Produktprüfungen, gegebenenfalls freigegebene Teilnehmervergleiche und der ausdrückliche Inhaberentscheid. Keine Checkbox einer der 74 bestehenden Aufgaben wurde geändert.
+
+
+Nach Integration: [RM-10-Nachprüfung](research/RM-10-FOLLOWUP-2026-12-26.de.md) dokumentiert neuen technischen Nachweis und offene Praxis-/Inhaberkriterien; alle 74 Checkboxen unverändert.
+
+[RM-11-Kandidat](guidelines/REVIEW-EVIDENCE-PRACTICE.de.md) ergänzt freiwillige Evidenzübergabe; keine neue Pflicht, keine Änderung der Originalaufgaben.
+
+[RM-12-Kandidat](guidelines/CONTEXT-INTEGRITY.de.md) ergänzt technischen Nachweis für SDP-024, SDP-026 und SDP-027 (12/12 Modelltests, 6/6 Browserdurchgänge); keine dieser oder anderer Originalaufgaben abgeschlossen. Nativer Produkt-/Hilfsmittelnachweis offen.
+
+[RM-13-Kandidat](guidelines/UNCERTAIN-OPERATION.de.md) ergänzt technischen Nachweis für SDP-024, SDP-025, SDP-026 und SDP-028 (15/15 Modelltests, 6/6 Browserdurchgänge); keine dieser oder anderer Originalaufgaben abgeschlossen. Dauerhafter Dienst und tatsächliche Ergonomie-/Hilfsmittelnachweise offen.
+
+[RM-14-Kandidat](guidelines/BATCH-SCOPE.de.md) ergänzt technischen Nachweis für SDP-024, SDP-026, SDP-027 und SDP-028 (16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 13/13 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.
+
+[RM-15-Kandidat](guidelines/ACTION-REVERSAL.de.md) ergänzt technischen Nachweis für SDP-024, SDP-025, SDP-026, SDP-027 und SDP-028 (16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.
+
+[RM-16-Kandidat](guidelines/JOB-CONTROL.de.md) ergänzt technischen Nachweis für SDP-024, SDP-025, SDP-026, SDP-027 und SDP-028 (20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.
+
+[RM-17-Kandidat](guidelines/NOTICE-MANAGEMENT.de.md) ergänzt technischen Nachweis für SDP-020, SDP-021, SDP-024, SDP-025, SDP-026, SDP-027 und SDP-028 (24/24 neue Modelltests, 6/6 neue Browserdurchgänge und 19/19 bisherige Prüfscripte erfolgreich); keine dieser oder anderer Originalaufgaben abgeschlossen. Echte Produkt-/Dienst-, Ergonomie- und Hilfsmittelnachweise offen.
+
+[RM-18-Abschlusskandidat](decisions/RM-18-READINESS.de.md) konsolidiert die bisherigen Nachweise bei unveränderten IDs und ergänzt [Produkttransferprüfungen](templates/PRODUCT-TRANSFER-CHECKLIST.de.md). 23/23 Prüfscripte bestanden einschließlich RM-12-Sicherung bei Ungewissheit. Keine Originalaufgabe abgeschlossen; tatsächliche Produkt-/Hilfsmittelnachweise, Inhaber- und Forschungsentscheidungen bleiben offen.
