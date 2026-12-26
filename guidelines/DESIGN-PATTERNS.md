@@ -59,3 +59,7 @@ Use these candidates in a design review when there is a concrete task or frictio
 ## Complementary technical evidence for SDP-PAT-01 and SDP-PAT-03
 
 [RM-15 reversal](ACTION-REVERSAL.md) distinguishes cancellation, confirmed archive and separate reactivation with a new revision. 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.
+
+## Complementary technical evidence for SDP-PAT-03 and SDP-PAT-04
+
+[RM-16 job control](JOB-CONTROL.md) distinguishes progress and success, requested/fulfilled stop intent and preserves job/results across pause and resumption. 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. No additional accepted pattern, production service guarantee or demonstrated ergonomic improvement.

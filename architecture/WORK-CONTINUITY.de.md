@@ -78,3 +78,7 @@ Die Simulation positioniert keine nativen Fenster. Monitorereignisse, Skalierung
 ## Ergänzender Rücknahmevertrag (RM-15)
 
 [Sichere Rücknahme bestätigter Aktionen](../guidelines/ACTION-REVERSAL.de.md) ergänzt den Aktionsvertrag um eine beleggebundene eigenständige Fachaktion mit erwarteter Revision und neuem Ergebnis. Keine globale Rücksetzung oder Wiederholung bei Ungewissheit. Rechteprüfung, Folgeeffekte, atomare Verarbeitung und dauerhafte Klärung bleiben Produktdienstverantwortung.
+
+## Ergänzender Auftrags- und Fortschrittsvertrag (RM-16)
+
+[Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](../guidelines/JOB-CONTROL.de.md) überträgt Kontinuität auf länger laufende Aufträge mit stabiler Identität und sicheren Schrittgrenzen. Pause/Abbruch angefordert ist von bestätigt getrennt, Ergebnis und Fortschritt bleiben am Auftrag. Keine Zusicherung von Rollback oder automatischer Fortsetzung. Echter Worker, dauerhafte Checkpoints, Berechtigungen und Lebenszyklus bleiben Produktdienstverantwortung.

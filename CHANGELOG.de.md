@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## In Arbeit — RM-16-Kandidat (26.12.2026)
+
+- [Kontrollierte Unterbrechung und Wiederaufnahme länger laufender Aufträge](guidelines/JOB-CONTROL.de.md) als vorgeschlagener Folgemeilenstein: fester Auftragsumfang, bestätigter Fortschritt, kooperative Pause/Abbruch, Erhalt von Teilwirkungen, lesende Klärung ohne automatische Fortsetzung; 20/20 neue Modelltests, 6/6 neue Browserdurchgänge und 17/17 bisherige Prüfscripte erfolgreich. Ersten schmalen Layoutfehler und Korrektur dokumentiert.
+- Vorhandenen gezielten GitHub-Actions-Workflow für exakten RM-16-Testbranch ergänzt; kein Zeitplan.
+- Keine Produktänderung, Personenforschung, normative Freigabe oder 1.0; alle 74 Originalaufgaben offen.
+
 ## In Arbeit — RM-15-Kandidat (26.12.2026)
 
 - [Sichere Rücknahme bestätigter Aktionen](guidelines/ACTION-REVERSAL.de.md) als vorgeschlagener Folgemeilenstein: beleggebundene Einzelziel-Kompensation mit neuer Revision und eigener Auftrags-ID, Konflikt/Ablehnung/Ungewissheit getrennt; 16/16 neue Modelltests, 6/6 neue Browserdurchgänge und 15/15 bisherige Prüfscripte erfolgreich.

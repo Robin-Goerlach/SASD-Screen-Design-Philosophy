@@ -32,7 +32,9 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Milestone candidate:** [RM-14 — Explicit selection scope and safe batch actions](guidelines/BATCH-SCOPE.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 13/13 prior check scripts passed. Owner and product/service/assistive review pending.
 
-**New milestone candidate:** [RM-15 — Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. Owner and product/service/assistive review pending.
+**Milestone candidate:** [RM-15 — Safe reversal of confirmed actions](guidelines/ACTION-REVERSAL.md). Technical and documentary work completed; 16/16 new model tests, 6/6 new browser walkthroughs and 15/15 prior check scripts passed. Owner and product/service/assistive review pending.
+
+**New milestone candidate:** [RM-16 — Controlled interruption and resumption of long-running jobs](guidelines/JOB-CONTROL.md). Technical and documentary work completed; 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. Owner and product/service/assistive review pending.
 
 ## Documentation and research
 
@@ -87,6 +89,8 @@ Download the examples as HTML files and open them locally in a browser.
 - [Explicit selection scope and safe batch actions](examples/rm-14/SASD-RM-14-Sammelaktionen.html) — also download the [model script](examples/rm-14/batch-model.js) into the same local directory.
 
 - [Safe reversal of confirmed actions](examples/rm-15/SASD-RM-15-Aktionsruecknahme.html) — also download the [model script](examples/rm-15/reversal-model.js) into the same local directory.
+
+- [Controlled job processing](examples/rm-16/SASD-RM-16-Auftragssteuerung.html) — also download the [model script](examples/rm-16/job-model.js) into the same local directory.
 
 ## Working model
 

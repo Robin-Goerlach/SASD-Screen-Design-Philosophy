@@ -78,3 +78,7 @@ The simulation calculates placement. Native monitor events, scaling and multi-wi
 ## Complementary reversal contract (RM-15)
 
 [Safe reversal of confirmed actions](../guidelines/ACTION-REVERSAL.md) extends the action contract with a distinct receipt-bound domain action with expected revision and new outcome. No global rollback or replay on uncertainty. Authorization, downstream effects, atomic processing and durable reconciliation remain product service responsibilities.
+
+## Complementary job and progress contract (RM-16)
+
+[Controlled interruption and resumption of long-running jobs](../guidelines/JOB-CONTROL.md) extends continuity to longer jobs with stable identity and safe step boundaries. Pause/cancel requested is distinct from confirmed, result and progress stay attached to job. No promise of rollback or automatic resumption. Actual workers, durable checkpoints, authorization and lifecycle remain product service responsibilities.

@@ -86,3 +86,5 @@ The existing workflow is extended for this exact branch and files; no schedule o
 RM-15.01–RM-15.05 technically and documentarily completed; owner review and actual product/service/assistive rehearsal pending.
 
 For later isolated product review use [RM-11 practice](REVIEW-EVIDENCE-PRACTICE.md): pick a genuinely reversible action, identify side effects, test changed revision and authorization, missing or misleading replies, durable receipt/reconciliation, real native keyboard/focus and spoken feedback. No participant study, telemetry, personal data or independent validation; [ethics](../ethics/RESEARCH-ETHICS.md) applies to separate human research. Existing RM-10 gates remain. Next practical step: the outstanding native Windows/assistive rehearsal plus authorized integration tests for relevant candidate paths. RM-16–RM-18 not yet defined.
+
+**RM-16 addendum:** [Controlled interruption and resumption of long-running jobs](JOB-CONTROL.md) distinguishes stopping future units from compensation of confirmed partial effects. 20/20 new model tests, 6/6 new browser walkthroughs and 17/17 prior check scripts passed. No automatic rollback or real durable job control.
